@@ -1,0 +1,132 @@
+{
+  "id": "warm_sandstone_demo",
+  "name": "暖砂岩考古白盒(示例画风)",
+  "desc": "示例自定义画风卡带：偏暖赭石与砂岩建筑模型色盘，可通过「贴图/画风 -> 导入画风 JSON」直接体验一键换肤。",
+  "paper2d": {
+    "paperBg": "#f2eadb",
+    "paperInnerBg": "#6a645d",
+    "darkBg": "#24211e",
+    "darkInnerBg": "#1b1816",
+    "gridMajor": "rgba(116, 94, 68, 0.24)",
+    "gridMinor": "rgba(116, 94, 68, 0.09)",
+    "inkLine": "#524334",
+    "frameBorder": "#8c7253",
+    "axisTagBg": "#9c6b3b",
+    "axisTagText": "#fffaf2",
+    "shadowColor": "rgba(56, 42, 28, 0.24)"
+  },
+  "stage3d": {
+    "paperBg": [
+      0.955,
+      0.922,
+      0.86
+    ],
+    "paperFog": [
+      0.955,
+      0.922,
+      0.86
+    ],
+    "darkBg": [
+      0.175,
+      0.16,
+      0.148
+    ],
+    "darkFog": [
+      0.225,
+      0.205,
+      0.19
+    ],
+    "innerPaperBg": [
+      0.38,
+      0.35,
+      0.33
+    ],
+    "innerDarkBg": [
+      0.12,
+      0.11,
+      0.1
+    ],
+    "sunDir": [
+      -0.5,
+      0.84,
+      0.36
+    ],
+    "lineColor": [
+      0.28,
+      0.22,
+      0.16
+    ],
+    "shadowColor": [
+      0.22,
+      0.17,
+      0.13
+    ]
+  },
+  "materials": {
+    "concrete": {
+      "label": "砂岩石板地",
+      "hex": "#d9cbb4",
+      "op": "slab_grid",
+      "grid": 4,
+      "wear": 0.22,
+      "hiRes": true
+    },
+    "concrete_unreach": {
+      "label": "外延荒地",
+      "hex": "#c8b99f",
+      "op": "slab_grid",
+      "grid": 4,
+      "wear": 0.28,
+      "hiRes": true
+    },
+    "gravel": {
+      "label": "细砂砾地",
+      "hex": "#cbb898",
+      "op": "speckle",
+      "density": 0.65,
+      "wear": 0.26
+    },
+    "brick": {
+      "label": "风化红砂砖",
+      "hex": "#b47254",
+      "op": "masonry",
+      "rows": 14,
+      "cols": 7,
+      "mortar": 0.22,
+      "wear": 0.3,
+      "hiRes": true
+    },
+    "plaster_wall": {
+      "label": "暖石灰抹墙",
+      "hex": "#cfbda0",
+      "op": "plaster_damp",
+      "damp": 0.24,
+      "wear": 0.25,
+      "hiRes": true
+    },
+    "plaster_dark": {
+      "label": "深砂岩墙体",
+      "hex": "#b19e82",
+      "op": "plaster_damp",
+      "damp": 0.28,
+      "wear": 0.28,
+      "hiRes": true
+    },
+    "roof_slate": {
+      "label": "陶瓦坡顶",
+      "hex": "#9b6d54",
+      "op": "ribbed",
+      "step": 14,
+      "contrast": 0.24,
+      "wear": 0.25,
+      "hiRes": true
+    },
+    "foliage_poplar": {
+      "label": "橄榄绿冠",
+      "hex": "#76845c",
+      "op": "organic_dab",
+      "leaf": true,
+      "wear": 0.28
+    }
+  }
+}
