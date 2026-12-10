@@ -1,14 +1,14 @@
 # Game Scene Anchor Workbench V2.2
 # 通用 2D/3D 游戏场景视觉锚点工作台 V2.2
 
-[![Pure Offline](https://img.shields.io/badge/Offline-Single%20HTML%20File-2f483e)](./game_room_workbench_universal_v2_2.html)
+[![Pure Offline](https://img.shields.io/badge/Offline-Single%20HTML%20File-2f483e)](./game_room_workbench_universal_v2_3.html)
 [![Zero Dependencies](https://img.shields.io/badge/Dependencies-Zero%20CDN%20%7C%20WebGL%201.0-4e6e61)](#quick-start)
 [![License: MIT](https://img.shields.io/badge/License-MIT-9a7b4f.svg)](./LICENSE)
 
 **[简体中文](#简体中文) | [English](#english)**
 
 > **Live Demo（在线直接体验）**：`https://lamzhao0315.github.io/game-scene-anchor-workbench/`  
-> *(开启 GitHub Pages 后直接生效，无需下载安装；亦可下载单文件 `game_room_workbench_universal_v2_2.html` 断网双击使用)*
+> *(开启 GitHub Pages 后直接生效，无需下载安装；亦可下载单文件 `game_room_workbench_universal_v2_3.html` 断网双击使用)*
 
 ---
 
@@ -41,9 +41,9 @@
 ### 10 秒快速体验
 
 1. **方式一（在线免下载）**：直接访问本仓库的 GitHub Pages 在线地址。
-2. **方式二（本地纯离线）**：下载仓库中的 `game_room_workbench_universal_v2_2.html`，用 Chrome / Edge / Firefox 双击打开。
+2. **方式二（本地纯离线）**：下载仓库中的 `game_room_workbench_universal_v2_3.html`，用 Chrome / Edge / Firefox 双击打开。
 3. **体验随附示例（`examples/` 目录）**：
-   * 点击顶栏 **`📂 导入/读档`**，选择 `examples/example_room_gallery_courtyard_v2_2.json`，即可加载示例展厅与庭院场景（试试切换顶栏的「双态对照」、3D 栏的「低切」与左侧「体检/环视」的 N1–N4 1.65m 环视）。
+   * 点击顶栏 **`📂 导入/读档`**，选择 `examples/example_room_gallery_courtyard_v2_3.json`，即可加载示例展厅与庭院场景（试试切换顶栏的「双态对照」、3D 栏的「低切」与左侧「体检/环视」的 N1–N4 1.65m 环视）。
    * 切到左侧 **`贴图/画风`** → 点击 **`📂 导入画风 JSON`**，选择 `examples/example_theme_warm_sandstone.json`，一键切换暖砂岩自定义画风。
    * 切到左侧 **`组件库`** → 点击 **`＋ AI微型配方导入`**，粘贴 `examples/example_recipe_kiosk.json` 的内容并点击注册，即可向场景投放复合 3D 报亭组件。
 
@@ -65,10 +65,10 @@
 | 文件 / 目录 | 说明 |
 | :--- | :--- |
 | `index.html` | GitHub Pages 在线运行入口（与单文件离线版内容完全一致） |
-| `game_room_workbench_universal_v2_2.html` | 纯离线单文件空白底座 V2.2（推荐下载后长期固定复用） |
-| `docs/通用2D_3D游戏场景视觉锚点工作台_V2.2_用户使用说明书.docx` | 面向人类使用者的图文排版 Word 操作手册（零代码门槛） |
-| `docs/workbench_v2_2_universal_ai_manual.md` | 面向 AI / Agent 吸收的完整技术与接口说明书（坐标系、JSON 规范、材质键与已知事项） |
-| `examples/example_room_gallery_courtyard_v2_2.json` | 通用示例场景存档（含双态对照、低切墙体、门洞体检、1.65m 环视节点与收藏机位） |
+| `game_room_workbench_universal_v2_3.html` | 纯离线单文件空白底座 V2.2（推荐下载后长期固定复用） |
+| `docs/通用2D_3D游戏场景视觉锚点工作台_V2.3_用户使用说明书.docx` | 面向人类使用者的图文排版 Word 操作手册（零代码门槛） |
+| `docs/workbench_v2_3_universal_ai_manual.md` | 面向 AI / Agent 吸收的完整技术与接口说明书（坐标系、JSON 规范、材质键与已知事项） |
+| `examples/example_room_gallery_courtyard_v2_3.json` | 通用示例场景存档（含双态对照、低切墙体、门洞体检、1.65m 环视节点与收藏机位） |
 | `examples/example_theme_warm_sandstone.json` | 自定义画风卡带示例（暖砂岩考古白盒） |
 | `examples/example_recipe_kiosk.json` | AI 微型组件配方示例（小型值班报亭） |
 | `LICENSE` | MIT 开源协议 |
@@ -77,7 +77,7 @@
 
 ### 已知限制说明（V2.2）
 
-为保证开放透明，以下两处 V2.2 已知行为在 `docs/workbench_v2_2_universal_ai_manual.md` 中已有明确登记（不影响常规工程存档与核心编辑体验）：
+为保证开放透明，以下两处 V2.2 已知行为在 `docs/workbench_v2_3_universal_ai_manual.md` 中已有明确登记（不影响常规工程存档与核心编辑体验）：
 * 皮肤包（`skin_pack.json`）导入时，若导出前去纸底容差设为 `0`，读回会回退为默认容差 `38`。
 * AI 交接包主要用于发给 AI 审校布局与体检，其内层 `scene` 未包含 `importedObjs`、`activeFloorId`、`soloFloorId`、`boundary`；日常完整备份请使用顶栏 **`💾 存档`**。
 
@@ -118,9 +118,9 @@ Never rewrite HTML for a new room again. Open the same single-file browser studi
 ### Quick Start
 
 1. **Try Online (GitHub Pages)**: Visit `https://lamzhao0315.github.io/game-scene-anchor-workbench/` (once GitHub Pages is enabled).
-2. **Run Offline**: Download `game_room_workbench_universal_v2_2.html` and double-click to open it in any modern desktop browser.
+2. **Run Offline**: Download `game_room_workbench_universal_v2_3.html` and double-click to open it in any modern desktop browser.
 3. **Load Bundled Examples (`examples/`)**:
-   * Click **`📂 导入/读档`** (Import/Load) in the top bar and open `examples/example_room_gallery_courtyard_v2_2.json` to load the example gallery and courtyard scene (try the top-bar dual-state comparison, the 3D-bar low cut, and the N1–N4 1.65m look-around under the left-side audit / look-around panel).
+   * Click **`📂 导入/读档`** (Import/Load) in the top bar and open `examples/example_room_gallery_courtyard_v2_3.json` to load the example gallery and courtyard scene (try the top-bar dual-state comparison, the 3D-bar low cut, and the N1–N4 1.65m look-around under the left-side audit / look-around panel).
    * Open the **`贴图/画风`** (Textures/Themes) tab → click **`📂 导入画风 JSON`** and load `examples/example_theme_warm_sandstone.json` to switch to the warm sandstone custom theme in one step.
    * Open the **`组件库`** (Component Library) tab → click **`＋ AI微型配方导入`** and paste `examples/example_recipe_kiosk.json`, then click Register to place the composite 3D kiosk in the scene.
 
@@ -142,10 +142,10 @@ This workbench follows these collaboration rules: **lock the whitebox before the
 | File / directory | Description |
 | :--- | :--- |
 | `index.html` | GitHub Pages entry point (identical to the single-file offline version) |
-| `game_room_workbench_universal_v2_2.html` | Pure-offline single-file blank base V2.2 (recommended for download and long-term reuse) |
-| `docs/通用2D_3D游戏场景视觉锚点工作台_V2.2_用户使用说明书.docx` | Illustrated Word manual for human users (no coding required) |
-| `docs/workbench_v2_2_universal_ai_manual.md` | Full technical and interface manual for AI / agents (coordinate system, JSON schema, material keys, and known issues) |
-| `examples/example_room_gallery_courtyard_v2_2.json` | Generic example scene save (dual-state comparison, low-cut walls, door-clearance audit, 1.65m look-around nodes, and bookmarked cameras) |
+| `game_room_workbench_universal_v2_3.html` | Pure-offline single-file blank base V2.2 (recommended for download and long-term reuse) |
+| `docs/通用2D_3D游戏场景视觉锚点工作台_V2.3_用户使用说明书.docx` | Illustrated Word manual for human users (no coding required) |
+| `docs/workbench_v2_3_universal_ai_manual.md` | Full technical and interface manual for AI / agents (coordinate system, JSON schema, material keys, and known issues) |
+| `examples/example_room_gallery_courtyard_v2_3.json` | Generic example scene save (dual-state comparison, low-cut walls, door-clearance audit, 1.65m look-around nodes, and bookmarked cameras) |
 | `examples/example_theme_warm_sandstone.json` | Custom theme-cartridge example (warm sandstone archaeological whitebox) |
 | `examples/example_recipe_kiosk.json` | AI micro-component recipe example (small duty kiosk) |
 | `LICENSE` | MIT License |
@@ -154,7 +154,7 @@ This workbench follows these collaboration rules: **lock the whitebox before the
 
 ### Known Limitations (V2.2)
 
-For transparency, the following two known V2.2 behaviors are already recorded in `docs/workbench_v2_2_universal_ai_manual.md`. They do not affect ordinary project saves or core editing:
+For transparency, the following two known V2.2 behaviors are already recorded in `docs/workbench_v2_3_universal_ai_manual.md`. They do not affect ordinary project saves or core editing:
 
 * When importing a skin pack (`skin_pack.json`), if the paper-background removal tolerance was set to `0` before export, the loaded value falls back to the default tolerance `38`.
 * The AI handoff package is mainly for sending layout and audit results to an AI. Its inner `scene` does not include `importedObjs`, `activeFloorId`, `soloFloorId`, or `boundary`. For a complete everyday backup, use **`💾 存档`** in the top bar.

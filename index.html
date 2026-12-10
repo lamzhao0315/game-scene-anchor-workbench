@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>通用 2D/3D 游戏场景视觉锚点工作台 V2.2（纯离线空白底座）</title>
+<title>通用 2D/3D 游戏场景视觉锚点工作台 V2.3（纯离线空白底座）</title>
 <style>
 :root {
   --bg-app: #181b1d;
@@ -404,6 +404,36 @@ input[type="checkbox"] { accent-color: var(--accent-bright); cursor: pointer; }
   background: rgba(127, 154, 140, 0.12); border: 1px solid #4a6357; border-radius: 4px;
   padding: 7px 9px; margin-bottom: 8px; font-size: 11px; color: #d6e6dd; line-height: 1.55;
 }
+.guide-tabs {
+  display: flex; gap: 6px; margin-bottom: 10px; border-bottom: 1px solid var(--border); padding-bottom: 8px;
+}
+.guide-tab-btn {
+  flex: 1; background: var(--bg-panel-2); color: var(--text-dim); border: 1px solid var(--border);
+  border-radius: 4px; padding: 6px 8px; font-size: 11px; cursor: pointer; font-family: var(--font-ui);
+}
+.guide-tab-btn:hover { color: var(--text-main); border-color: var(--border-light); }
+.guide-tab-btn.active { background: #30403a; border-color: #5b786c; color: #e8f2ec; font-weight: 600; }
+.guide-table { width: 100%; border-collapse: collapse; font-size: 11px; }
+.guide-table th, .guide-table td {
+  border: 1px solid var(--border); padding: 5px 8px; text-align: left;
+}
+.guide-table th { background: #1a211f; color: var(--accent-bright); }
+.guide-kbd {
+  display: inline-block; padding: 1px 5px; background: #141719; border: 1px solid var(--border-light);
+  border-radius: 3px; font-family: var(--font-mono); font-size: 10px; color: #e4efe9;
+}
+.stack-bar {
+  background: rgba(127, 154, 140, 0.10); border: 1px solid #485e53; border-radius: 4px;
+  padding: 6px 7px; margin-bottom: 8px;
+}
+.stack-pills { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 5px; }
+.stack-pill {
+  background: var(--bg-panel-2); border: 1px solid var(--border); color: var(--text-main);
+  border-radius: 3px; padding: 2px 6px; font-size: 10px; cursor: pointer; max-width: 100%;
+  overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+}
+.stack-pill:hover { border-color: var(--accent-bright); }
+.stack-pill.active { background: #35463f; border-color: #7eb097; color: #eff7f2; font-weight: 600; }
 </style>
 </head>
 <body>
@@ -413,7 +443,7 @@ input[type="checkbox"] { accent-color: var(--accent-bright); cursor: pointer; }
     <div class="brand">
       <span class="brand-badge" id="brand-badge">ROOM · 01</span>
       <div>
-        <div class="brand-title" id="brand-title">通用 2D/3D 视觉锚点工作台 V2.2</div>
+        <div class="brand-title" id="brand-title">通用 2D/3D 视觉锚点工作台 V2.3</div>
         <div class="brand-sub" id="brand-sub">纯离线通用空底座 · 支持导入蓝图/画风/贴图</div>
       </div>
     </div>
@@ -481,7 +511,13 @@ input[type="checkbox"] { accent-color: var(--accent-bright); cursor: pointer; }
     <!-- Tab 1: Component Library -->
     <div class="dock-body" id="ltab-lib">
       <div class="info-callout" id="lib-quick-tip" style="margin-bottom:8px;font-size:10px">
-        💡 <b>空白画室起稿指南：</b>直接点下方积木即可投放到 2D 画面中央；也可以点顶栏 <b>「📂 导入/读档」</b> 直接载入 AI 生成的房间初始布局 JSON。
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:3px">
+          <b>💡 快速上手提示</b>
+          <button class="btn btn-xs" id="btn-dismiss-tip" style="padding:0 5px;font-size:10px" title="收起此提示">✕</button>
+        </div>
+        <div>① 点下方积木投放到 2D 中央，或点顶栏 <b>📂 导入/读档</b> 载入房间 JSON。</div>
+        <div>② 物件叠放被雾气罩住？<b>原地再点一次</b>可穿透切换，或点 2D 栏 <b>🔓 雾区可拖</b> 锁住雾区。</div>
+        <div style="margin-top:5px"><button class="btn btn-xs btn-accent" id="btn-tip-open-guide" style="width:100%">📖 打开完整操作与避坑指南</button></div>
       </div>
 
       <div class="panel-sec" id="sec-lib-prim">
@@ -712,6 +748,7 @@ input[type="checkbox"] { accent-color: var(--accent-bright); cursor: pointer; }
             <button data-tool2d="pan" title="抓纸平移画布 (H 或 右键/中键拖拽)">✋ 平移</button>
           </div>
           <button class="btn btn-xs btn-toggle" id="btn-lock-ground" title="锁定地坪后左键不会误拖地坪">🔓 地坪可拖</button>
+          <button class="btn btn-xs btn-toggle" id="btn-lock-fog" title="锁定雾区/异化层后左键直接穿透雾气，轻松选中底下的路灯与道具">🔓 雾区可拖</button>
           <div class="seg" id="seg-2d-paper" title="切换2D工程图纸底色">
             <button data-paper2d="paper" class="active">米白图纸</button>
             <button data-paper2d="dark">暗色护眼</button>
@@ -741,7 +778,7 @@ input[type="checkbox"] { accent-color: var(--accent-bright); cursor: pointer; }
       <div class="vp-canvas-wrap" id="wrap-2d">
         <canvas id="canvas-2d"></canvas>
         <div class="vp-hud-badge" id="hud-2d-coord">X: 0.00m  Y: 0.00m  |  缩放: 100%</div>
-        <div class="vp-hud-right">2D 平面 · 拖虚线外框调画布 · 右键抓纸平移</div>
+        <div class="vp-hud-right" id="hud-2d-hint">2D 平面 · 重叠处再点穿透切换 · 拖虚线框调画布 · 右键平移</div>
       </div>
     </section>
 
@@ -904,35 +941,83 @@ input[type="checkbox"] { accent-color: var(--accent-bright); cursor: pointer; }
   </div>
 </div>
 
-<!-- Modal: Beginner 1-Minute Quick Guide -->
+<!-- Modal: Beginner 1-Minute Quick Guide (V2.3 Tabbed) -->
 <div class="modal-backdrop" id="modal-guide">
-  <div class="modal-box" style="width:650px">
+  <div class="modal-box" style="width:680px">
     <div class="modal-head">
-      <h3>？ 1 分钟上手指南（通用游戏房间 6 步工作流）</h3>
+      <h3>？ 操作指南与高频避坑速查（工作台 V2.3）</h3>
       <button class="btn btn-xs" data-close-modal="modal-guide">✕ 关闭</button>
     </div>
     <div class="modal-body">
-      <div class="guide-step">
-        <h4>① 起稿：空白搭建或导入 AI 初始蓝图</h4>
-        <p>点顶栏 <b>「＋ 加新组件」</b> 可直接在左侧点击投放地坪、墙体、门洞标记、节点和道具；也可以让 AI 根据你的房间需求输出一份初始布局 JSON，点顶栏 <b>「📂 导入/读档」</b> 直接加载到画布上。</p>
+      <div class="guide-tabs" id="guide-tabs">
+        <button class="guide-tab-btn active" data-gtab="flow">① 6 步标准工作流</button>
+        <button class="guide-tab-btn" data-gtab="tips">② 重叠选择与避坑技巧</button>
+        <button class="guide-tab-btn" data-gtab="keys">③ 快捷键速查表</button>
       </div>
-      <div class="guide-step">
-        <h4>② 调骨：自由改尺寸、延展地坪与添加小组件</h4>
-        <p>• <b>调画布范围</b>：点画布空白处，直接拖动 2D 虚线外框四条边，或在右侧输数字。<br>
-        • <b>地坪拉长/退缩</b>：选中地坪后可在右侧按 0.5m / 1m / 2m 四向延展或退缩；怕误拖就点 2D 栏 <b>「🔓 地坪可拖」</b> 锁住它。<br>
-        • <b>加专属小模型</b>：点左侧 <b>「＋ AI微型配方导入」</b> 粘贴 AI 写的组合配方，或直接拖入外部 <code>.obj</code> 模型。</p>
+
+      <div id="gtab-flow">
+        <div class="guide-step">
+          <h4>第 1 步 · 备好底座（先定骨、再定皮）</h4>
+          <p>开新房间点顶栏 <b>「↺ 清空重置」</b>；若项目已有共用画风或材质皮肤包，先切到左侧 <b>「贴图/画风」</b> 导入复用。</p>
+        </div>
+        <div class="guide-step">
+          <h4>第 2 步 · 起稿建房（AI 蓝图或手工投放）</h4>
+          <p>点顶栏 <b>「📂 导入/读档」</b> 直接载入 AI 输出的初始布局 JSON；或点 <b>「＋ 加新组件」</b> 在左侧手工投放地坪、墙体、门洞与节点。</p>
+        </div>
+        <div class="guide-step">
+          <h4>第 3 步 · 主创调骨（白盒定比例与视线）</h4>
+          <p>在 2D 拖拽/拉伸角点调尺寸，在 3D 切入 <b>1.65m 节点环视</b> 检视手感。缺少特殊道具时，点左侧 <b>「＋ AI微型配方导入」</b> 或直接拖入外部 <code>.obj</code> 低模，无需改写 HTML。</p>
+        </div>
+        <div class="guide-step">
+          <h4>第 4 步 · 回传校准（按需循环）</h4>
+          <p>点顶栏 <b>「⇄ AI交接」→「📦 一键导出交接包给 AI」</b> 审校穿模与门洞净空；把 AI 返回的补丁 JSON 贴回弹窗，一键归位（支持 <code>Ctrl+Z</code> 撤销）。</p>
+        </div>
+        <div class="guide-step">
+          <h4>第 5 步 · 统一定皮（结构锁定后再按需贴图）</h4>
+          <p>切到左侧 <b>「贴图/画风」</b> 拖入 AI 贴图集（支持 3×3 / 2×2 / 4×4 / 单图），点缩略图自由指派为 <b>2D 去底贴片</b> 或 <b>2D+3D 平铺材质</b>，并点 <b>「⬇ 导出皮肤包」</b> 跨房复用。</p>
+        </div>
+        <div class="guide-step">
+          <h4>第 6 步 · 轻量化锁版存档 &amp; 按需出图</h4>
+          <p>点顶栏 <b>「✎ 房间/备注」</b> 写好房号，点 <b>「💾 存档」</b> 保存最终工程 JSON。需临时审图或后期进引擎时，再点 <b>「⬇ 导出/截图」</b> 导出高清 PNG 或 Godot 4 <code>.obj</code>。</p>
+        </div>
       </div>
-      <div class="guide-step">
-        <h4>③ 回传校准（按需）</h4>
-        <p>点顶栏 <b>「⇄ AI交接」→「📦 一键导出交接包给 AI」</b> 发给 AI 审校穿模、门洞净空与动线；AI 返回补丁 JSON 后，贴回弹窗点「一键应用补丁」即可自动归位（支持 Ctrl+Z 撤销）。</p>
+
+      <div id="gtab-tips" style="display:none">
+        <div class="guide-step">
+          <h4>🎯 两个物件叠放 / 路灯被雾气罩住点不到怎么办？</h4>
+          <p>• <b>自动优先小物件</b>：V2.3 点选时自动让普通实体与小物件优先于大面积雾区。<br>
+          • <b>原地再点穿透切换</b>：同一位置叠放多个物件时，<b>原地再点一次左键</b>即可在叠放列表中依次循环切换，右侧属性栏顶部也会直接列出「同位置叠放物件」一键切换。<br>
+          • <b>一键锁雾区 / 锁地坪</b>：点 2D 工具栏 <b>「🔓 雾区可拖」</b> 或 <b>「🔓 地坪可拖」</b>，锁定后鼠标左键直接穿透，绝不误触。<br>
+          • <b>大纲精准定位</b>：也可在左侧 <b>「楼层/大纲」</b> 按名称搜索或按分类筛选，双击直接聚焦。</p>
+        </div>
+        <div class="guide-step">
+          <h4>🧱 为什么把建筑高度 H 改大了，3D 里看起来没变高？</h4>
+          <p>该建筑勾选了「参与前景低切」且 3D 栏开着 <b>「低切:开」</b>。选中它后看右侧属性栏的黄色提醒框，点 <b>「一键解除本建筑低切」</b> 或关掉全局低切即可按真实高度显示。</p>
+        </div>
+        <div class="guide-step">
+          <h4>🖼️ 实时 3D 没开阴影，导出大图会有阴影吗？</h4>
+          <p>会。实时预览默认关阴影以保证流畅帧率；点击 <b>「📷 精细截图」</b> 或导出高清 3D 图时，系统会自动离屏开启 512 材质 + 2048 级软阴影 + 接地暗角（AO）。</p>
+        </div>
+        <div class="guide-step">
+          <h4>📐 2D 画布外框怎么调？导出的图太大或太小怎么办？</h4>
+          <p>直接把鼠标移到 2D 画面外围的<b>金色虚线框</b>四条边上拖动即可调整范围；或点空白处，在右侧点 <b>「紧贴地坪自适应」</b>。</p>
+        </div>
       </div>
-      <div class="guide-step">
-        <h4>④ 定皮：可视化切图指派 &amp; 复用皮肤包</h4>
-        <p>结构定稿后切到左侧 <b>「贴图/画风」</b> 页，拖入 AI 生成的贴图集（支持 3×3 / 2×2 / 4×4 / 单图）。点任意缩略图可自由指派为 <b>2D 整件去纸底贴片</b> 或 <b>2D+3D 通用平铺材质</b>；也可以选中单个物件在最右侧属性栏拖单张图换皮。点 <b>「⬇ 导出皮肤包」</b> 即可跨房间复用。</p>
-      </div>
-      <div class="guide-step">
-        <h4>⑤ 出图 &amp; 进引擎</h4>
-        <p>在 3D 视口自由转好角度可点 <b>「📌 收藏机位」</b>。点 <b>「⬇ 导出/截图」</b> 即可自主选范围/机位，导出 3200px 级 2D 工程大图、高清 3D 视觉锚点图与 Godot 4 轴序白盒 <code>.obj</code>。</p>
+
+      <div id="gtab-keys" style="display:none">
+        <table class="guide-table">
+          <thead><tr><th style="width:34%">快捷键 / 鼠标</th><th style="width:22%">生效区域</th><th>功能说明</th></tr></thead>
+          <tbody>
+            <tr><td><span class="guide-kbd">Ctrl+Z</span> / <span class="guide-kbd">Ctrl+Y</span></td><td>全局</td><td>撤销 / 重做（最多 50 步，Mac 用 Cmd）</td></tr>
+            <tr><td><span class="guide-kbd">左键原地再点</span></td><td>2D 视口</td><td>同位置有多个重叠物件时，穿透循环切换选中</td></tr>
+            <tr><td><span class="guide-kbd">Shift + 左键</span></td><td>2D / 大纲</td><td>多选多个物件（用于一起拖动、打组或存为预设）</td></tr>
+            <tr><td><span class="guide-kbd">右键 / 中键拖拽</span></td><td>2D &amp; 3D</td><td>抓纸平移画布 / 平移 3D 观察目标（<span class="guide-kbd">Space+左键</span> 亦可）</td></tr>
+            <tr><td><span class="guide-kbd">V</span> / <span class="guide-kbd">H</span></td><td>2D 视口</td><td>切换「↖ 选择」模式 / 「✋ 平移」模式</td></tr>
+            <tr><td><span class="guide-kbd">W A S D</span> + <span class="guide-kbd">Q E</span></td><td>3D 轨道</td><td>水平漫游平移 + 目标点垂直下降/上升</td></tr>
+            <tr><td><span class="guide-kbd">F</span></td><td>全局 / 3D</td><td>镜头一键聚焦到当前选中物件中心</td></tr>
+            <tr><td><span class="guide-kbd">Delete</span> / <span class="guide-kbd">Esc</span></td><td>全局</td><td>删除选中物件 / 退出 1.65m 环视与弹窗</td></tr>
+          </tbody>
+        </table>
       </div>
     </div>
     <div class="modal-foot">
@@ -1357,7 +1442,9 @@ const APP = {
   proj3d: 'persp',
   liveShadows: false,
   lockGround: false,
+  lockFog: false,
   groundStep: 1.0,
+  lastPickStack: [],
 
   tool2d: 'select',
   drag3d: 'orbit',
@@ -1954,7 +2041,10 @@ const LAZY_TEX_ENGINE = (function() {
   function importSkinPackObj(data, onDone) {
     if (!data || !Array.isArray(data.sheets)) { if (onDone) onDone(false, '无效的皮肤包格式'); return; }
     if (data.dePaperEnabled !== undefined) APP.dePaperEnabled = !!data.dePaperEnabled;
-    if (data.dePaperTolerance !== undefined) APP.dePaperTolerance = Number(data.dePaperTolerance) || 38;
+    if (data.dePaperTolerance !== undefined) {
+      const tol = Number(data.dePaperTolerance);
+      APP.dePaperTolerance = Number.isFinite(tol) ? tol : 38;
+    }
 
     sheets = []; matOverrides = {}; shapeSprites = {}; entitySprites = {}; entityMats = {};
     const pending = [];
@@ -5127,11 +5217,18 @@ const EDITOR_2D = (function() {
     return null;
   }
 
+  let lastClickInfo = null;
+
+  function isFogLikeItem(it) {
+    return it && (it.category === 'anomaly' || it.shape === 'fog_volume' || it.shape === 'fog_wall' || it.shape === 'fog_curtain');
+  }
+
   function pickResizeHandle(sx, sy) {
     if (APP.selectedIds.length !== 1) return null;
     const found = findEntityById(APP.selectedIds[0]);
     if (!found || found.kind === 'node' || found.kind === 'door') return null;
     if (found.kind === 'ground' && APP.lockGround) return null;
+    if (found.kind === 'item' && isFogLikeItem(found.obj) && APP.lockFog) return null;
     const rect = canvas.getBoundingClientRect();
     const isDual = (APP.vpMode === '2d' && APP.worldState === 'dual');
     const vw = isDual ? rect.width * 0.5 : rect.width;
@@ -5143,39 +5240,66 @@ const EDITOR_2D = (function() {
     return null;
   }
 
-  function pickEntityAt(wx, wy) {
+  // V2.3 Smart Multi-Layer Picker: returns ALL hit entities sorted by priority
+  // Priority: 0=Nodes, 1=Doors, 2=Regular Props/Fences/Buildings (smallest 2D area first so lamps/trees beat big blocks),
+  //           3=Fog/Anomaly zones (skipped if APP.lockFog), 4=Grounds (skipped if APP.lockGround)
+  function pickAllEntitiesAt(wx, wy) {
     const effWorld = APP.worldState === 'inner' ? 'inner' : 'surface';
+    const hits = [];
+    const padSmall = Math.max(0.18, 6 / Math.max(4, APP.cam2d.zoom));
+
     if (APP.showNodes) {
+      const nodeRad = Math.max(0.55, 10 / Math.max(4, APP.cam2d.zoom));
       for (const nd of APP.scene.nodes) {
         if (getFloorVisibility(nd.floorId) === 'hidden') continue;
-        if (Math.hypot(wx - nd.x, wy - nd.y) <= Math.max(0.55, 10 / APP.cam2d.zoom)) return { kind: 'node', obj: nd };
+        const dist = Math.hypot(wx - nd.x, wy - nd.y);
+        if (dist <= nodeRad) hits.push({ kind: 'node', obj: nd, prio: 0, area: dist, order: 0 });
       }
     }
-    // Check Doors for direct selection & drag in 2D
-    for (const dr of APP.scene.doors) {
+    for (let i = 0; i < APP.scene.doors.length; i++) {
+      const dr = APP.scene.doors[i];
       const mx = dr.orient === 'NS' ? dr.x : (dr.x1 + dr.x2) * 0.5;
       const my = dr.orient === 'NS' ? (dr.y1 + dr.y2) * 0.5 : dr.y;
       const halfSpan = dr.orient === 'NS' ? Math.abs(dr.y2 - dr.y1) * 0.5 : Math.abs(dr.x2 - dr.x1) * 0.5;
-      const hitTol = Math.max(0.45, 9 / APP.cam2d.zoom);
-      if (dr.orient === 'NS') {
-        if (Math.abs(wx - mx) <= hitTol && Math.abs(wy - my) <= halfSpan + hitTol) return { kind: 'door', obj: dr };
-      } else {
-        if (Math.abs(wy - my) <= hitTol && Math.abs(wx - mx) <= halfSpan + hitTol) return { kind: 'door', obj: dr };
-      }
+      const hitTol = Math.max(0.45, 9 / Math.max(4, APP.cam2d.zoom));
+      const hitDoor = dr.orient === 'NS'
+        ? (Math.abs(wx - mx) <= hitTol && Math.abs(wy - my) <= halfSpan + hitTol)
+        : (Math.abs(wy - my) <= hitTol && Math.abs(wx - mx) <= halfSpan + hitTol);
+      if (hitDoor) hits.push({ kind: 'door', obj: dr, prio: 1, area: halfSpan * 2, order: i });
     }
     for (let i = APP.scene.items.length - 1; i >= 0; i--) {
       const it = APP.scene.items[i];
       if (!isVisibleInWorld(it, effWorld) || getFloorVisibility(it.floorId) === 'hidden') continue;
-      if (wx >= it.x && wx <= it.x + it.w && wy >= it.y && wy <= it.y + it.d) return { kind: 'item', obj: it };
+      const fogLike = isFogLikeItem(it);
+      if (fogLike && APP.lockFog) continue;
+      // Slightly generous hit pad for tiny objects like street lamps (0.4x0.4m) so they are easy to click
+      const extraPad = (!fogLike && Math.min(it.w, it.d) <= 1.0) ? padSmall : 0;
+      if (wx >= it.x - extraPad && wx <= it.x + it.w + extraPad && wy >= it.y - extraPad && wy <= it.y + it.d + extraPad) {
+        hits.push({
+          kind: 'item',
+          obj: it,
+          prio: fogLike ? 3 : 2,
+          area: Math.max(0.01, it.w * it.d),
+          order: APP.scene.items.length - i
+        });
+      }
     }
     if (!APP.lockGround) {
       for (let i = APP.scene.grounds.length - 1; i >= 0; i--) {
         const g = APP.scene.grounds[i];
         if (!isVisibleInWorld(g, effWorld) || getFloorVisibility(g.floorId) === 'hidden') continue;
-        if (wx >= g.x && wx <= g.x + g.w && wy >= g.y && wy <= g.y + g.d) return { kind: 'ground', obj: g };
+        if (wx >= g.x && wx <= g.x + g.w && wy >= g.y && wy <= g.y + g.d) {
+          hits.push({ kind: 'ground', obj: g, prio: 4, area: Math.max(0.01, g.w * g.d), order: APP.scene.grounds.length - i });
+        }
       }
     }
-    return null;
+    hits.sort((a, b) => (a.prio - b.prio) || (a.area - b.area) || (a.order - b.order));
+    return hits;
+  }
+
+  function pickEntityAt(wx, wy) {
+    const hits = pickAllEntitiesAt(wx, wy);
+    return hits.length ? hits[0] : null;
   }
 
   function bindEvents() {
@@ -5208,18 +5332,42 @@ const EDITOR_2D = (function() {
         return;
       }
 
-      // 3. Entity pick & drag
-      const hit = pickEntityAt(wx, wy);
-      if (hit) {
+      // 3. Entity pick & drag (V2.3: Smart Priority + Same-Spot Click-Through Cycling)
+      const hits = pickAllEntitiesAt(wx, wy);
+      if (hits.length) {
+        const hitIds = hits.map(h => h.obj.id);
+        const sameSpot = !!(lastClickInfo && !lastClickInfo.dragged && Math.hypot(sx - lastClickInfo.sx, sy - lastClickInfo.sy) <= 6);
+        let chosenIdx = 0;
+
+        if (!e.shiftKey && hits.length > 1) {
+          if (sameSpot) {
+            const curPos = APP.selectedIds.length === 1 ? hitIds.indexOf(APP.selectedIds[0]) : -1;
+            chosenIdx = curPos >= 0 ? (curPos + 1) % hits.length : 0;
+          } else {
+            chosenIdx = 0;
+          }
+        }
+        const hit = hits[chosenIdx];
+        APP.lastPickStack = hits.length > 1 ? hits.map(h => ({ id: h.obj.id, kind: h.kind, name: h.obj.name || h.obj.id })) : [];
+        lastClickInfo = { sx, sy, dragged: false };
+
         let selectList = [hit.obj.id];
         if (!e.shiftKey) {
           const grp = APP.scene.groups.find(g => g.memberIds.includes(hit.obj.id));
           if (grp) selectList = grp.memberIds.slice();
-          if (!APP.selectedIds.includes(hit.obj.id)) APP.selectedIds = selectList;
+          APP.selectedIds = selectList;
         } else {
           if (APP.selectedIds.includes(hit.obj.id)) APP.selectedIds = APP.selectedIds.filter(id => id !== hit.obj.id);
           else APP.selectedIds.push(hit.obj.id);
         }
+
+        if (!e.shiftKey && hits.length > 1) {
+          setStatus(`已选中「${hit.obj.name || hit.obj.id}」(同处叠放 ${chosenIdx + 1}/${hits.length} · 原地再点左键或看右侧顶部可切换)`);
+          if (sameSpot) showToast(`已穿透切换至「${hit.obj.name || hit.obj.id}」(${chosenIdx + 1}/${hits.length})`);
+        } else {
+          setStatus(`已选中「${hit.obj.name || hit.obj.id}」`);
+        }
+
         refreshSelectionUI();
         const origMap = {};
         for (const sid of APP.selectedIds) {
@@ -5230,6 +5378,8 @@ const EDITOR_2D = (function() {
         }
         dragState = { mode: 'move', startWx: wx, startWy: wy, origMap, snapshotBefore: deepClone(APP.scene), moved: false };
       } else {
+        lastClickInfo = null;
+        APP.lastPickStack = [];
         if (!e.shiftKey) {
           APP.selectedIds = [];
           refreshSelectionUI();
@@ -5319,6 +5469,7 @@ const EDITOR_2D = (function() {
     window.addEventListener('mouseup', () => {
       if (!dragState) return;
       if ((dragState.mode === 'move' || dragState.mode === 'resize' || dragState.mode === 'canvas_bound') && dragState.moved) {
+        if (lastClickInfo) lastClickInfo.dragged = true;
         APP.undoStack.push(dragState.snapshotBefore);
         if (APP.undoStack.length > APP.MAX_UNDO) APP.undoStack.shift();
         APP.redoStack.length = 0;
@@ -5696,13 +5847,21 @@ const IO_TOOLS = (function() {
       texture_skin_summary: LAZY_TEX_ENGINE.getAssignmentSummaryForAI(),
       camera_bookmarks: APP.scene.cameraBookmarks || [],
       scene: {
+        roomMeta: APP.scene.roomMeta,
+        canvasBounds: APP.scene.canvasBounds,
+        frameNotes: APP.scene.frameNotes,
         floors: APP.scene.floors,
+        activeFloorId: APP.scene.activeFloorId,
+        soloFloorId: APP.scene.soloFloorId,
+        boundary: APP.scene.boundary,
         grounds: APP.scene.grounds,
         doors: APP.scene.doors,
         items: APP.scene.items,
         nodes: APP.scene.nodes,
         groups: APP.scene.groups,
-        customPresets: APP.scene.customPresets
+        customPresets: APP.scene.customPresets,
+        importedObjs: APP.scene.importedObjs || {},
+        cameraBookmarks: APP.scene.cameraBookmarks || []
       }
     }, null, 2);
   }
@@ -6452,6 +6611,26 @@ function renderInspector() {
   const found = findEntityById(APP.selectedIds[0]);
   if (!found) return;
   const o = found.obj;
+  const stackItems = (APP.lastPickStack && APP.lastPickStack.length > 1 && APP.lastPickStack.some(s => s.id === o.id))
+    ? APP.lastPickStack.filter(s => !!findEntityById(s.id))
+    : [];
+  const stackBarHTML = stackItems.length > 1 ? `
+    <div class="stack-bar">
+      <div style="font-size:10px;color:var(--accent-bright);font-weight:600">📑 同位置叠放物件（点击直达切换）</div>
+      <div class="stack-pills">
+        ${stackItems.map(s => `<button class="stack-pill ${s.id === o.id ? 'active' : ''}" data-stack-pick="${s.id}" title="${s.name}">${s.name}</button>`).join('')}
+      </div>
+    </div>
+  ` : '';
+  function wireStackPills() {
+    body.querySelectorAll('[data-stack-pick]').forEach(btn => {
+      btn.onclick = () => {
+        APP.selectedIds = [btn.dataset.stackPick];
+        refreshSelectionUI();
+        requestRenderAll();
+      };
+    });
+  }
   const floorOpts = APP.scene.floors.map(f => `<option value="${f.id}" ${o.floorId === f.id ? 'selected' : ''}>${f.name}</option>`).join('');
   const matKeys = Object.keys(BUILTIN_THEMES.matte_gouache.materials);
   const palOpts = matKeys.map(k => `<option value="${k}" ${(o.color || o.material) === k ? 'selected' : ''}>${getPal(k).label} (${k})</option>`).join('');
@@ -6461,7 +6640,7 @@ function renderInspector() {
     const span = isNS ? Math.abs((o.y2 || 0) - (o.y1 || 0)) : Math.abs((o.x2 || 0) - (o.x1 || 0));
     const midX = isNS ? (o.x || 0) : ((o.x1 || 0) + (o.x2 || 0)) * 0.5;
     const midY = isNS ? ((o.y1 || 0) + (o.y2 || 0)) * 0.5 : (o.y || 0);
-    body.innerHTML = `
+    body.innerHTML = stackBarHTML + `
       <div class="panel-sec">
         <div class="panel-sec-title"><span>🚪 门洞净空标记 · ${o.id}</span></div>
         <div class="frow"><label>门洞名称</label><input type="text" id="inp-door-name" value="${o.name}" /></div>
@@ -6519,13 +6698,14 @@ function renderInspector() {
       el.oninput = applyDoorGeom;
       el.onchange = () => { applyDoorGeom(); if (sn) { APP.undoStack.push(sn); if (APP.undoStack.length > APP.MAX_UNDO) APP.undoStack.shift(); APP.redoStack.length = 0; updateUndoButtons(); sn = null; } };
     });
+    wireStackPills();
     document.getElementById('ins-focus').onclick = focusSelected;
     document.getElementById('ins-del').onclick = deleteSelectedEntities;
     return;
   }
 
   if (found.kind === 'node') {
-    body.innerHTML = `
+    body.innerHTML = stackBarHTML + `
       <div class="panel-sec">
         <div class="panel-sec-title"><span>移动节点 · ${o.id}</span></div>
         <div class="frow-grid-3">
@@ -6544,6 +6724,7 @@ function renderInspector() {
     bindNumericProp('inp-x', o, 'x'); bindNumericProp('inp-y', o, 'y'); bindNumericProp('inp-z', o, 'z');
     document.getElementById('inp-floor').onchange = e => { pushUndo('切换节点楼层'); o.floorId = e.target.value; APP.glMeshDirty = true; requestRenderAll(); };
     document.getElementById('inp-inner-dis').onchange = e => { pushUndo('切换节点里态停用'); o.innerDisabled = e.target.checked; refreshAllUI(); };
+    wireStackPills();
     document.getElementById('ins-enter-fpv').onclick = () => enterFPVNode(o.id);
     document.getElementById('ins-del').onclick = deleteSelectedEntities;
     return;
@@ -6664,7 +6845,7 @@ function renderInspector() {
     `;
   }
 
-  body.innerHTML = `
+  body.innerHTML = stackBarHTML + `
     <div class="panel-sec">
       <div class="panel-sec-title">
         <span>${found.kind === 'ground' ? '地坪区块' : '场景构件'}</span>
@@ -6711,6 +6892,7 @@ function renderInspector() {
     </div>
   `;
 
+  wireStackPills();
   document.getElementById('inp-name').onchange = e => { pushUndo('修改名称'); o.name = e.target.value; refreshAllUI(); };
   bindNumericProp('inp-x', o, 'x'); bindNumericProp('inp-y', o, 'y'); bindNumericProp('inp-z', o, 'z');
   bindNumericProp('inp-w', o, 'w', 0.1); bindNumericProp('inp-d', o, 'd', 0.1); bindNumericProp('inp-h', o, 'h', 0.05, true);
@@ -6948,7 +7130,7 @@ function syncRoomBrandUI() {
   const s = document.getElementById('brand-sub');
   if (b) b.textContent = `ROOM · ${m.room_id || '01'}`;
   if (t) t.textContent = `${m.room_name || '01 空白场景'} · 2D/3D 工作台`;
-  if (s) s.textContent = `${m.project || '未命名游戏项目'} · 通用纯离线底座 V2.2`;
+  if (s) s.textContent = `${m.project || '未命名游戏项目'} · 通用纯离线底座 V2.3`;
 }
 
 function refreshAllUI() {
@@ -7245,12 +7427,42 @@ function bindUIControls() {
   document.querySelectorAll('#seg-2d-tool button').forEach(b => {
     b.onclick = () => { APP.tool2d = b.dataset.tool2d; document.querySelectorAll('#seg-2d-tool button').forEach(x => x.classList.toggle('active', x === b)); document.getElementById('canvas-2d').style.cursor = APP.tool2d === 'pan' ? 'grab' : 'default'; };
   });
+  function update2DHudHint() {
+    const el = document.getElementById('hud-2d-hint');
+    if (!el) return;
+    const locks = [];
+    if (APP.lockGround) locks.push('地坪已锁');
+    if (APP.lockFog) locks.push('雾区已锁');
+    const lockTxt = locks.length ? ` [${locks.join('·')}]` : '';
+    el.textContent = `2D 平面${lockTxt} · 重叠处再点穿透切换 · 拖虚线框调画布 · 右键平移`;
+  }
   document.getElementById('btn-lock-ground').onclick = e => {
     APP.lockGround = !APP.lockGround;
     e.target.classList.toggle('on', APP.lockGround);
     e.target.textContent = APP.lockGround ? '🔒 地坪已锁' : '🔓 地坪可拖';
+    update2DHudHint();
     showToast(APP.lockGround ? '已锁定地坪（左键不再误拖地坪）' : '已解锁地坪');
   };
+  document.getElementById('btn-lock-fog').onclick = e => {
+    APP.lockFog = !APP.lockFog;
+    e.target.classList.toggle('on', APP.lockFog);
+    e.target.textContent = APP.lockFog ? '🔒 雾区已锁' : '🔓 雾区可拖';
+    update2DHudHint();
+    showToast(APP.lockFog ? '已锁定雾区（左键直接穿透雾气，方便编辑底层物件）' : '已解锁雾区');
+  };
+  document.querySelectorAll('#guide-tabs .guide-tab-btn').forEach(btn => {
+    btn.onclick = () => {
+      document.querySelectorAll('#guide-tabs .guide-tab-btn').forEach(b => b.classList.toggle('active', b === btn));
+      ['flow', 'tips', 'keys'].forEach(k => {
+        const p = document.getElementById('gtab-' + k);
+        if (p) p.style.display = (btn.dataset.gtab === k) ? 'block' : 'none';
+      });
+    };
+  });
+  const btnDismissTip = document.getElementById('btn-dismiss-tip');
+  if (btnDismissTip) btnDismissTip.onclick = () => { const t = document.getElementById('lib-quick-tip'); if (t) t.style.display = 'none'; };
+  const btnTipGuide = document.getElementById('btn-tip-open-guide');
+  if (btnTipGuide) btnTipGuide.onclick = () => openModal('modal-guide');
   document.querySelectorAll('#seg-2d-paper button').forEach(b => {
     b.onclick = () => { APP.paper2dStyle = b.dataset.paper2d; document.querySelectorAll('#seg-2d-paper button').forEach(x => x.classList.toggle('active', x === b)); requestRenderAll(); };
   });
@@ -7528,7 +7740,7 @@ window.addEventListener('DOMContentLoaded', () => {
 
   applyViewportMode();
   refreshAllUI();
-  setStatus('就绪 · 通用 2D/3D 视觉锚点工作台 V2.2（纯离线空白底座 · 支持蓝图/画风/贴图自由导入）');
+  setStatus('就绪 · 通用 2D/3D 视觉锚点工作台 V2.3（支持重叠穿透点选与雾区锁定 · 点右上角「？指南」查看速查）');
 });
 </script>
 </body>
