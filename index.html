@@ -846,8 +846,8 @@ html.light #manage66{color-scheme:light}
     </div>
 
     <div class="seg" id="seg-world">
-      <button data-world="surface" class="active">表态</button>
-      <button data-world="inner">里态</button>
+      <button data-world="surface" class="active">状态 1</button>
+      <button data-world="inner">状态 2</button>
       <button data-world="dual" title="单平面图下左右对照双态">双态对照</button>
     </div>
 
@@ -1236,7 +1236,7 @@ html.light #manage66{color-scheme:light}
     </div>
     <div class="modal-body">
       <div style="margin-bottom:10px;padding:7px 10px;background:#161a1c;border:1px solid var(--border);border-radius:4px;font-size:11px;color:var(--text-dim)">
-        标牌开关：<b id="exp-label-state" style="color:var(--accent-bright)">叠字版</b> ｜ 世界态：<b id="exp-world-state" style="color:var(--accent-bright)">表态</b> ｜ 画风：<b id="exp-theme-state" style="color:var(--accent-bright)">哑光淡彩白盒</b>
+        标牌开关：<b id="exp-label-state" style="color:var(--accent-bright)">叠字版</b> ｜ 世界态：<b id="exp-world-state" style="color:var(--accent-bright)">状态 1</b> ｜ 画风：<b id="exp-theme-state" style="color:var(--accent-bright)">哑光淡彩白盒</b>
       </div>
       <div class="export-grid">
         <div class="export-card">
@@ -1424,8 +1424,8 @@ html.light #manage66{color-scheme:light}
       </div>
       <div class="frow"><label style="width:82px">大图主标题</label><input type="text" id="note-title" /></div>
       <div class="frow"><label style="width:82px">副标题说明</label><input type="text" id="note-sub" /></div>
-      <div class="frow"><label style="width:82px">左栏表态标题</label><input type="text" id="note-left-title" /></div>
-      <div class="frow"><label style="width:82px">右栏里态标题</label><input type="text" id="note-right-title" /></div>
+      <div class="frow"><label style="width:82px">左栏状态 1 标题</label><input type="text" id="note-left-title" /></div>
+      <div class="frow"><label style="width:82px">右栏状态 2 标题</label><input type="text" id="note-right-title" /></div>
       <div style="margin-top:8px">
         <div style="font-size:11px;color:var(--accent-bright);margin-bottom:4px">一、空间分区与图标代号（每行一条）</div>
         <textarea class="notes-box" id="note-col1"></textarea>
@@ -1728,8 +1728,8 @@ function createBlankFrameNotes() {
   return {
     title: '未命名房间 — 2D/3D 视觉锚点平面结构图',
     subtitle: '通用 2D/3D 视觉锚点工作台 V3.3 R6 · 同坐标双态对照 · 纯离线白盒底座',
-    leftTitle: '【左栏 · 表态】主空间结构与动线',
-    rightTitle: '【右栏 · 里态】状态切换对照',
+    leftTitle: '【左栏 · 状态 1】主空间结构与动线',
+    rightTitle: '【右栏 · 状态 2】状态切换对照',
     col1: [
       '• 空间分区：可在左侧「组件库」投放地坪、建筑墙体与关卡道具',
       '• 也可点顶栏「导入布局」直接加载 AI 生成的房间初始蓝图 JSON',
@@ -4618,7 +4618,7 @@ const WEBGL_ENGINE = (function() {
     const notes = APP.scene.frameNotes || {};
     const rm = APP.scene.roomMeta || {};
     const titleStr = ((notes.title || rm.room_name || '未命名房间').split('—')[0].trim()) + '  [视觉锚点定版立体图]';
-    const effWorld = APP.worldState === 'inner' ? '里态' : '表态';
+    const effWorld = APP.worldState === 'inner' ? '状态 2' : '状态 1';
 
     ctx.fillStyle = isPaper ? '#2c2924' : '#e4ebe7';
     ctx.font = 'bold 36px "PingFang SC","Microsoft YaHei",sans-serif';
@@ -5344,7 +5344,7 @@ const EDITOR_2D = (function() {
     // Corner state badge (live view only)
     if (APP.showLabels && !hideRulers) {
       c.save();
-      const badge = isInner ? '里态' : '表态 · 主结构';
+      const badge = isInner ? '状态 2' : '状态 1 · 主结构';
       c.fillStyle = isInner ? 'rgba(92,42,34,0.88)' : 'rgba(42,58,50,0.88)';
       c.fillRect(viewX + 34 * sf, viewY + 24 * sf, 86 * sf, 20 * sf);
       c.fillStyle = '#f4f0e8';
@@ -5495,8 +5495,8 @@ const EDITOR_2D = (function() {
     c.fillStyle = '#332f29';
     c.font = 'bold 24px "PingFang SC","Microsoft YaHei",sans-serif';
     c.textAlign = 'center';
-    c.fillText(notes.leftTitle || '【左栏 · 表态】', leftX + mapW * 0.5, 192);
-    c.fillText(notes.rightTitle || '【右栏 · 里态】', rightX + mapW * 0.5, 192);
+    c.fillText(notes.leftTitle || '【左栏 · 状态 1】', leftX + mapW * 0.5, 192);
+    c.fillText(notes.rightTitle || '【右栏 · 状态 2】', rightX + mapW * 0.5, 192);
 
     // Exact shared camera for 1:1 coordinate alignment
     const spanX = Math.max(8, wb.maxX - wb.minX);
@@ -5605,8 +5605,8 @@ const EDITOR_2D = (function() {
     const nodeLines = [];
     for (let i = 0; i < APP.scene.nodes.length; i += 2) {
       const nA = APP.scene.nodes[i], nB = APP.scene.nodes[i + 1];
-      const sA = `${nA.id}(${nA.x.toFixed(1)},${nA.y.toFixed(1)})${nA.innerDisabled ? '[里停]' : ''}`;
-      const sB = nB ? `  |  ${nB.id}(${nB.x.toFixed(1)},${nB.y.toFixed(1)})${nB.innerDisabled ? '[里停]' : ''}` : '';
+      const sA = `${nA.id}(${nA.x.toFixed(1)},${nA.y.toFixed(1)})${nA.innerDisabled ? '[状态2停]' : ''}`;
+      const sB = nB ? `  |  ${nB.id}(${nB.x.toFixed(1)},${nB.y.toFixed(1)})${nB.innerDisabled ? '[状态2停]' : ''}` : '';
       nodeLines.push('• ' + sA + sB);
     }
     nodeLines.push(`• 共 ${APP.scene.nodes.length} 处节点 · 均按 1.65m 眼高 360° 校验`);
@@ -6031,7 +6031,7 @@ const AUDIT_ENGINE = (function() {
       let status = 'green', note = '畅通';
       if (clipping) { status = 'red'; note = `穿模(${hitName} ${minObs.toFixed(2)}m)`; }
       else if (!inReach) { status = 'yellow'; note = '位于不可达区'; }
-      else if (effWorld === 'inner' && nd.innerDisabled) { status = 'yellow'; note = '里态停用'; }
+      else if (effWorld === 'inner' && nd.innerDisabled) { status = 'yellow'; note = '状态 2 停用'; }
       return { id: nd.id, x: nd.x, y: nd.y, status, note, minObs: Math.round(minObs * 100) / 100 };
     });
 
@@ -6545,7 +6545,7 @@ function refreshCameraDropdowns() {
     }
     html += '<optgroup label="内置预设视角">' + BUILTIN_CAM_PRESETS.map(p => `<option value="preset:${p.key}">${p.label}</option>`).join('') + '</optgroup>';
     if (APP.scene.nodes.length) {
-      html += '<optgroup label=" 节点 1.65m 眼高站位">' + APP.scene.nodes.map(n => `<option value="fpv:${n.id}">站位 ${n.id}${n.innerDisabled ? '[里停]' : ''}</option>`).join('') + '</optgroup>';
+      html += '<optgroup label=" 节点 1.65m 眼高站位">' + APP.scene.nodes.map(n => `<option value="fpv:${n.id}">站位 ${n.id}${n.innerDisabled ? '[状态2停]' : ''}</option>`).join('') + '</optgroup>';
     }
     expSel.innerHTML = html;
     if ([...expSel.options].some(o => o.value === curExp)) expSel.value = curExp;
@@ -6688,7 +6688,7 @@ function enterFPVNode(nodeId) {
   refreshSelectionUI();
   requestRenderAll();
   const isDis = APP.worldState === 'inner' && nd.innerDisabled;
-  showToast(`已进入 ${nd.id} 眼高 1.65m 360° 环视` + (isDis ? '（此节点里态停用）' : ''));
+  showToast(`已进入 ${nd.id} 眼高 1.65m 360° 环视` + (isDis ? '（此节点状态 2 停用）' : ''));
 }
 
 function updateFPVBanner() {
@@ -6698,7 +6698,7 @@ function updateFPVBanner() {
   if (sel) sel.value = APP.cam3d.fpvNodeId || '';
   if (APP.cam3d.fpvNodeId) {
     const nd = APP.scene.nodes.find(n => n.id === APP.cam3d.fpvNodeId);
-    const disTag = (APP.worldState === 'inner' && nd && nd.innerDisabled) ? ' [里态停用]' : '';
+    const disTag = (APP.worldState === 'inner' && nd && nd.innerDisabled) ? ' [状态 2 停用]' : '';
     if (txt) txt.textContent = ` 眼高 1.65m 360° 环视 · ${APP.cam3d.fpvNodeId}${disTag}`;
     if (ban) ban.classList.add('show');
   } else {
@@ -6879,7 +6879,7 @@ function renderOutliner() {
   if (filt === 'all' || filt === 'ground') APP.scene.grounds.forEach(g => rows.push({ id: g.id, name: g.name, tag: g.reachable ? '地坪' : '延伸' }));
   for (const it of APP.scene.items) {
     if (filt !== 'all' && it.category !== filt) continue;
-    rows.push({ id: it.id, name: it.name, tag: it.category === 'building' ? '建筑' : (it.category === 'fence' ? '围栏' : (it.category === 'anomaly' ? '里态' : '构件')) });
+    rows.push({ id: it.id, name: it.name, tag: it.category === 'building' ? '建筑' : (it.category === 'fence' ? '围栏' : (it.category === 'anomaly' ? '状态 2' : '构件')) });
   }
   if (filt === 'all' || filt === 'door') APP.scene.doors.forEach(d => rows.push({ id: d.id, name: d.name, tag: '门洞' }));
   if (filt === 'all' || filt === 'node') APP.scene.nodes.forEach(n => rows.push({ id: n.id, name: `${n.id} (${n.x},${n.y})`, tag: n.innerDisabled ? '备停' : '节点' }));
@@ -7147,7 +7147,7 @@ function renderInspectorBase() {
           <div class="mini-field"><span>Z (底高)</span><input type="number" step="0.1" id="inp-z" value="${(o.z || 0).toFixed(2)}" /></div>
         </div>
         <div class="frow"><label>归属楼层</label><select id="inp-floor">${floorOpts}</select></div>
-        <div class="frow"><label><input type="checkbox" id="inp-inner-dis" ${o.innerDisabled ? 'checked' : ''} /> 里态停用 [里停]</label></div>
+        <div class="frow"><label><input type="checkbox" id="inp-inner-dis" ${o.innerDisabled ? 'checked' : ''} /> 状态 2 停用 [状态2停]</label></div>
         <div style="display:flex;gap:5px;margin-top:8px">
           <button class="btn btn-sm btn-accent" id="ins-enter-fpv" style="flex:1"> 进入 1.65m 环视</button>
           <button class="btn btn-sm btn-danger" id="ins-del">删除</button>
@@ -7156,7 +7156,7 @@ function renderInspectorBase() {
     `;
     bindNumericProp('inp-x', o, 'x'); bindNumericProp('inp-y', o, 'y'); bindNumericProp('inp-z', o, 'z');
     document.getElementById('inp-floor').onchange = e => { pushUndo('切换节点楼层'); o.floorId = e.target.value; APP.glMeshDirty = true; requestRenderAll(); };
-    document.getElementById('inp-inner-dis').onchange = e => { pushUndo('切换节点里态停用'); o.innerDisabled = e.target.checked; refreshAllUI(); };
+    document.getElementById('inp-inner-dis').onchange = e => { pushUndo('切换节点状态 2 停用'); o.innerDisabled = e.target.checked; refreshAllUI(); };
     wireStackPills();
     document.getElementById('ins-enter-fpv').onclick = () => enterFPVNode(o.id);
     document.getElementById('ins-del').onclick = deleteSelectedEntities;
@@ -7312,8 +7312,8 @@ function renderInspectorBase() {
       <div class="frow"><label>归属楼层</label><select id="inp-floor">${floorOpts}</select></div>
       <div class="frow"><label>世界状态</label><select id="inp-ws">
         <option value="both" ${(o.worldState || 'both') === 'both' ? 'selected' : ''}>双态共有</option>
-        <option value="surface" ${o.worldState === 'surface' ? 'selected' : ''}>仅表态可见</option>
-        <option value="inner" ${o.worldState === 'inner' ? 'selected' : ''}>仅里态可见</option>
+        <option value="surface" ${o.worldState === 'surface' ? 'selected' : ''}>仅状态 1 可见</option>
+        <option value="inner" ${o.worldState === 'inner' ? 'selected' : ''}>仅状态 2 可见</option>
       </select></div>
     </div>
     ${extraHTML}
@@ -7552,7 +7552,7 @@ function refreshFPVNodeLists() {
   if (sel) {
     const cur = APP.cam3d.fpvNodeId || '';
     sel.innerHTML = '<option value="">轨道模式</option>' + APP.scene.nodes.filter(usable53).map(n =>
-      `<option value="${n.id}" ${cur === n.id ? 'selected' : ''}>环视:${n.id}${n.innerDisabled ? '[里停]' : ''}</option>`
+      `<option value="${n.id}" ${cur === n.id ? 'selected' : ''}>环视:${n.id}${n.innerDisabled ? '[状态2停]' : ''}</option>`
     ).join('');
   }
 }
@@ -7995,7 +7995,7 @@ function bindUIControls() {
 
   document.getElementById('btn-open-export').onclick = () => {
     document.getElementById('exp-label-state').textContent = APP.showLabels ? '叠字版' : '无字净图';
-    document.getElementById('exp-world-state').textContent = APP.worldState === 'inner' ? '里态' : (APP.worldState === 'dual' ? '双态对照' : '表态');
+    document.getElementById('exp-world-state').textContent = APP.worldState === 'inner' ? '状态 2' : (APP.worldState === 'dual' ? '双态对照' : '状态 1');
     document.getElementById('exp-theme-state').textContent = ACTIVE_THEME.name;
     refreshCameraDropdowns();
     openModal('modal-export');
@@ -8748,7 +8748,7 @@ function tick(now){
  let turn=clamp(delta(P.face,aim),-dt*7,dt*7);P.face+=turn;
  let hz=Math.min(cfg.cadence,P.speed/cfg.stride);
  P.phase+=(hz*dt+Math.abs(turn)*.28)*PI;P.motion+=(clamp(P.speed/.9+Math.abs(turn)*2,0,1)-P.motion)*Math.min(1,dt*12);
- $('walkhud').textContent=(paused54?'暂停 · ':'')+(APP.worldState==='inner'?'里态':'表态')+' · '+(cfg.mode==='node'?'节点':'自由')+' · '+(cfg.view==='third'?'第三人称':'第一人称')+'  |  '+P.speed.toFixed(2)+' m/s · '+hz.toFixed(1)+' 步/s · Z '+P.z.toFixed(2)+' m'+(!cfg.collision&&cfg.mode==='free'?' · 碰撞关闭':hit?' · 受阻 '+hit.why:'');
+ $('walkhud').textContent=(paused54?'暂停 · ':'')+(APP.worldState==='inner'?'状态 2':'状态 1')+' · '+(cfg.mode==='node'?'节点':'自由')+' · '+(cfg.view==='third'?'第三人称':'第一人称')+'  |  '+P.speed.toFixed(2)+' m/s · '+hz.toFixed(1)+' 步/s · Z '+P.z.toFixed(2)+' m'+(!cfg.collision&&cfg.mode==='free'?' · 碰撞关闭':hit?' · 受阻 '+hit.why:'');
  mapDraw();WEBGL_ENGINE.render();frame=requestAnimationFrame(tick)
 }
 
@@ -8777,7 +8777,7 @@ function strict51(s){
   if(!o||typeof o!=='object')fail('发现空构件或节点');
   if(o.worldState!=null&&!['both','surface','inner'].includes(o.worldState))fail('形态无效 '+o.id+' · '+o.worldState);
   if(o.floorId&&!floors.has(o.floorId))fail(o.id+' 的楼层不存在 '+o.floorId);
-  if(o.innerDisabled!=null&&typeof o.innerDisabled!=='boolean')fail(o.id+' 的里态停用标记不是布尔值');
+  if(o.innerDisabled!=null&&typeof o.innerDisabled!=='boolean')fail(o.id+' 的状态 2 停用标记不是布尔值');
   if(o.parts!=null&&!Array.isArray(o.parts))fail(o.id+' 的配方无效')
  }
  const marks=new Set();
@@ -8881,22 +8881,22 @@ function show51(){
  const metric=(title,n)=>'<div><span>'+title+'</span><b>'+n+'</b></div>';
  const note=(a)=>a.length?'<ul>'+a.map(v=>'<li>'+esc(v)+'</li>').join('')+'</ul>':'';
  const state=w=>{let m=r.states[w];if(!m)return '';
- return '<div class="state51"><b>'+(w==='surface'?'表态':'里态')+'</b><span>'+m.nodes.length+' 个启用节点 · '+m.doors+' 个门洞</span></div>'+note(m.unwalkable.map(a=>a.id+' 站位受限 · '+a.why))};
+ return '<div class="state51"><b>'+(w==='surface'?'状态 1':'状态 2')+'</b><span>'+m.nodes.length+' 个启用节点 · '+m.doors+' 个门洞</span></div>'+note(m.unwalkable.map(a=>a.id+' 站位受限 · '+a.why))};
  let list=d?[d.added+' 项新增',d.changed+' 项变更',d.removed+' 项移除'].join('　'):'未导入文件，当前为新建工程';
  const originalOK=isProject51(src)&&!src.raw.skin;
  dlg.innerHTML=`<div class="top51"><h2 id="reviewTitle51">工程核对</h2><button class="btn" id="close51" autofocus>关闭</button></div>
  <div class="body51"><div class="file51">${esc(r.room)} · ${esc(r.source||'新建工程')}</div>
  <div class="caption51">${esc(r.format)}</div>
- <div class="stats51">${metric('物件合计',s.items)+metric('表态含共有',s.surface)+metric('里态含共有',s.inner)+metric('双态共有',s.both)}</div>
- <div class="counts51">仅表态 ${s.surfaceOnly}　仅里态 ${s.innerOnly}　地坪 ${s.grounds}　楼层 ${s.floors}　节点 ${s.nodes}　门 ${s.doors}　书签 ${s.bookmarks}<br>组合构件 ${s.recipes}　配方子件 ${s.parts}　路径 ${s.routes}　图集 ${r.sheets}　贴图指派 ${r.assignments}</div>
- ${live?'':'<div class="foot51" style="margin-top:10px">'+button('surface51','查看表态')+button('inner51','查看里态')+button('dual51','平面对照')+'</div>'}
+ <div class="stats51">${metric('物件合计',s.items)+metric('状态 1 含共有',s.surface)+metric('状态 2 含共有',s.inner)+metric('双态共有',s.both)}</div>
+ <div class="counts51">仅状态 1 ${s.surfaceOnly}　仅状态 2 ${s.innerOnly}　地坪 ${s.grounds}　楼层 ${s.floors}　节点 ${s.nodes}　门 ${s.doors}　书签 ${s.bookmarks}<br>组合构件 ${s.recipes}　配方子件 ${s.parts}　路径 ${s.routes}　图集 ${r.sheets}　贴图指派 ${r.assignments}</div>
+ ${live?'':'<div class="foot51" style="margin-top:10px">'+button('surface51','查看状态 1')+button('inner51','查看状态 2')+button('dual51','平面对照')+'</div>'}
  <section><h3>字段核对</h3>
  <div class="flag51 ${r.error||r.notes.length||d?.removed?'warn51':''}">${r.error?esc(r.error):d&&!d.added&&!d.changed&&!d.removed?'当前场景与导入时的原始场景逐字段一致':list}</div>
  ${note(r.notes)}
  ${d?.paths.length?'<details><summary>查看差异路径'+(d.truncated?'（前 200 项）':'')+'</summary>'+note(d.paths)+'</details>':''}
  <p>比较范围为 scene，包含编辑和补入的默认字段。文件格式标识、保存时间、当前镜头、画风与贴图包单独保存。</p></section>
  <section><h3>双态站位</h3>${state('surface')}${state('inner')}
- <p>里态停用　${esc(s.disabled.join('、')||'无')}<br>站位按当前角色尺寸与支撑规则检查，不代表两点之间可以直达。</p></section>
+ <p>状态 2 停用　${esc(s.disabled.join('、')||'无')}<br>站位按当前角色尺寸与支撑规则检查，不代表两点之间可以直达。</p></section>
  <section><h3>保存选项</h3><p>顶部「存档」输出 V3.2 轻量工程。「完整备份」另含图片、画风与角色配置。${originalOK?'原格式副本沿用导入的工程版本号，更新当前场景、视图与保存时间。旧工具可能忽略新增字段，图片请另存完整备份。':''}</p>
  <div class="foot51">${src?button('original51','下载未编辑原件'):''}${originalOK?button('compatible51','另存原格式副本','btn-accent'):''}${button('json51','导出核对报告')}</div></section></div>`;
  document.body.append(dlg);dlg.onclose=()=>dlg.remove();$('close51').onclick=()=>dlg.close();
@@ -9512,7 +9512,7 @@ function graphReport(){
  let out=[],root=$('src32').value,ws=APP.worldState==='inner'?'inner':'surface';
  for(let w of ['surface','inner']){
   let g=graph(root,w);if(w===ws)graphView=g;
-  out.push((w==='inner'?'里态':'表态')+(w===ws?' · 画布显示':'')+' · 从 '+root+' 出发');
+  out.push((w==='inner'?'状态 2':'状态 1')+(w===ws?' · 画布显示':'')+' · 从 '+root+' 出发');
   out.push(g.rootMissing?'起点停用':'不可达 '+(g.unreachable.join('、')||'无'),'停用 '+(g.disabled.join('、')||'无'));
   for(let e of g.edges)out.push(e.label+' · '+(e.reason||m2(e.stats.length)+' m / '+m2(e.stats.seconds)+' s'))
  }
@@ -9571,7 +9571,7 @@ function bindC(){
  '<section class=card><h3>选取与测量</h3>'+row(button('box32','框选'),button('tape32','两点测距'),button('off32','结束'))+'<p id=sel32></p><p>点选 3D 表面，Shift 增减。平面框选按构件中心。Esc 结束。</p>'+row(button('gap32','两件平面净距'),button('clear32','清空选择'))+'<p class=read32 id=metric32></p><label><input type=checkbox id=magnet32> 单件拖动吸附同层边缘与中心</label></section>'+
  '<details class=card open><summary>批量编辑 · 米与度</summary>'+row(num('dx32','ΔX'),num('dy32','ΔY'))+row(num('dz32','ΔZ'),num('turn32','旋转'))+row(button('shift32','绕选区中心旋转并平移','btn-accent'))+row(sel('axis32'),sel('align32'),button('applyAlign','执行'))+'<p>对齐以首选物件为准。等距分布保留两端。</p>'+row(sel('batchFloor'),sel('batchWorld'))+row(sel('batchMat'),button('attrs32','应用属性'))+row(button('hideAll32','隐藏所选'),button('lockAll32','锁定所选'))+'<p>在楼层/大纲中恢复显示与解锁。</p></details>'+
  '<section class=card><h3>节点网络</h3>'+row(sel('src32'),'→',sel('dst32'))+row(button('look32','视线检测'),button('test32','检测路径'))+row(button('one32','加单向'),button('both32','加双向'),button('remove32','删正向'))+row(sel('edgeSelect'))+'<p class=read32 id=path32></p>'+row(button('graph32','画出连接并比较双态','btn-accent'))+'<p>仅统计已采纳的路线。红色为不通。秒数按步速估算。</p><div class=read32 id=network32></div></section></div>');
- for(let [id,choices32] of Object.entries({axis32:[['x','横向 X'],['y','纵向 Y']],align32:[['0','起边对齐'],['1','中心对齐'],['2','末边对齐'],['gap','等距分布']],batchWorld:[['','状态不变'],['both','两态'],['surface','表态'],['inner','里态']]}))opts($(id),choices32);
+ for(let [id,choices32] of Object.entries({axis32:[['x','横向 X'],['y','纵向 Y']],align32:[['0','起边对齐'],['1','中心对齐'],['2','末边对齐'],['gap','等距分布']],batchWorld:[['','状态不变'],['both','两态'],['surface','状态 1'],['inner','状态 2']]}))opts($(id),choices32);
  for(let id of ['box32','tape32'])$(id).onclick=()=>toggleTool(id);
  $('off32').onclick=()=>{toolOff();$('metric32').textContent=''};
  $('clear32').onclick=()=>choose([]);
@@ -9746,8 +9746,8 @@ function sync53(){sync6();
  if(APP.vpMode!=='3d'&&!live&&compare53){compare53=false;APP.glMeshDirty=true}
  const active=compare53&&!live,inside=APP.worldState==='inner';
  $('pair53').classList.toggle('two53',active);$('peerBox53').hidden=!active;
- $('tag53').textContent=inside?'里态 · 编辑':'表态 · 编辑';$('tag53').hidden=!active;
- $('tagB53').textContent=(inside?'表态':'里态')+' · 单击切换到左侧';
+ $('tag53').textContent=inside?'状态 2 · 编辑':'状态 1 · 编辑';$('tag53').hidden=!active;
+ $('tagB53').textContent=(inside?'状态 1':'状态 2')+' · 单击切换到左侧';
  $('twin53').classList.toggle('chosen',active);$('twin53').textContent=active?'退出立体对照':'立体对照';
  $('high53').classList.toggle('chosen',highlight53);$('high53').textContent=highlight53?'关闭高亮':'高亮差异';
  $('seg-world').querySelectorAll('button').forEach(b=>{b.classList.toggle('active',b.dataset.world===APP.worldState);b.classList.remove('active-inner')})
@@ -9786,7 +9786,7 @@ function init53(){
   let side=Math.abs(Math.sin(a.yaw))*w+Math.abs(Math.cos(a.yaw))*d,dep=Math.abs(Math.cos(a.yaw))*w+Math.abs(Math.sin(a.yaw))*d;
   a.dist=clamp(Math.max(side/aspect,dep*Math.sin(a.pitch)+9)*.55/(APP.proj3d==='ortho'?.44:Math.tan(a.fov*rad/2))+(APP.proj3d==='ortho'?0:dep*.42),4,300);requestRenderAll()
  };
- $('high53').onclick=()=>{highlight53=!highlight53;sync53();requestRenderAll();if(highlight53)showToast('蓝色为表态独有，橙色为里态独有')};
+ $('high53').onclick=()=>{highlight53=!highlight53;sync53();requestRenderAll();if(highlight53)showToast('蓝色为状态 1 独有，橙色为状态 2 独有')};
  let down=null;
  peer.oncontextmenu=e=>e.preventDefault();
  peer.onmousedown=e=>{if(drag52||live)return;frozen65=true;down=[e.clientX,e.clientY,e.button,{...APP.cam3d}];e.preventDefault()};
@@ -9811,10 +9811,10 @@ requestRenderAll()
  $('diff53').onclick=()=>{
   let data=differences53(),dlg=document.createElement('dialog');dlg.className='dialog32 r51';
   let s=data.stats;
-  dlg.innerHTML=`<div class="top51"><h2>双态差异</h2>${button('done53','关闭')}</div><div class="body51"><b>共有 ${s.both} 件　表态独有 ${s.surfaceOnly} 件　里态独有 ${s.innerOnly} 件</b><p>表态 / 里态启用节点 ${data.states.surface?.nodes.length} / ${data.states.inner?.nodes.length}。点选条目可定位。仅列出形态有别的对象及节点，名称相似的物件不自动配对。</p><div class=diff53></div><p>路径端点启用状态见 JSON 报告。实际通行请在探索中检查。</p>${button('save53','导出差异 JSON','btn-accent')}</div>`;
+  dlg.innerHTML=`<div class="top51"><h2>双态差异</h2>${button('done53','关闭')}</div><div class="body51"><b>共有 ${s.both} 件　状态 1 独有 ${s.surfaceOnly} 件　状态 2 独有 ${s.innerOnly} 件</b><p>状态 1 / 状态 2 启用节点 ${data.states.surface?.nodes.length} / ${data.states.inner?.nodes.length}。点选条目可定位。仅列出形态有别的对象及节点，名称相似的物件不自动配对。</p><div class=diff53></div><p>路径端点启用状态见 JSON 报告。实际通行请在探索中检查。</p>${button('save53','导出差异 JSON','btn-accent')}</div>`;
   document.body.append(dlg);dlg.onclose=()=>dlg.remove();$('done53').onclick=()=>dlg.close();$('save53').onclick=()=>save(getRoomSlug()+'_worlds.json',data);
   for(let t of data.rows){
-   let el=document.createElement('button');el.className='btn';el.textContent=(t.world==='inner'?'里态独有':t.disabled?'里态停用':'表态独有')+'　'+t.name+(t.name!==t.id?' · '+t.id:'');
+   let el=document.createElement('button');el.className='btn';el.textContent=(t.world==='inner'?'状态 2 独有':t.disabled?'状态 2 停用':'状态 1 独有')+'　'+t.name+(t.name!==t.id?' · '+t.id:'');
    el.onclick=()=>{dlg.close();world(t.world);let o=findEntityById(t.id)?.obj;if(!o)return;
     let x=o.x??(o.x1+o.x2)/2,y=o.y??(o.y1+o.y2)/2;
     focusWorldPoint(x+(o.w||0)/2,y+(o.d||0)/2,worldZ(o)+(o.h||1)/2);choose([o.id]);triggerEntityPulse(o.id)
@@ -9831,7 +9831,7 @@ function light54(w=which54()){
  return {power:v.power!==false,intensity:value('intensity',w==='inner'?.5:1,0,2),ambient:value('ambient',w==='inner'?.14:.22,.03,.7),beam:value('beam',3.6,.2,8)}
 }
 function edit54(opts){
- let w=which54();pushUndo('调整'+(w==='inner'?'里态':'表态')+'光照');
+ let w=which54();pushUndo('调整'+(w==='inner'?'状态 2':'状态 1')+'光照');
  APP.scene.lighting54={...APP.scene.lighting54,[w]:{...APP.scene.lighting54?.[w],...light54(),...opts}};dirty();sync54();requestRenderAll()
 }
 function sync54(){sync6();
@@ -9839,7 +9839,7 @@ function sync54(){sync6();
  let inr=which54()==='inner',l=light54();
  $('mode54').value=mode54;$('walkbar54').hidden=!live;
  $('power54').textContent=l.power?'关灯 L':'开灯 L';$('torch54').textContent=torch54?'关闭手电 F':'手电 F';
- $('tune54').textContent=(inr?'里态':'表态')+'光照';$('swap54').textContent=(inr?'切到表态':'切到里态')+' T';
+ $('tune54').textContent=(inr?'状态 2':'状态 1')+'光照';$('swap54').textContent=(inr?'切到状态 1':'切到状态 2')+' T';
  $('pause54').textContent=paused54?'继续 P':'暂停 P';$('log54').textContent='切换记录 '+events54.length;
  $('pause54').disabled=$('swap54').disabled=!!conflict54;
  $('walker').inert=!!conflict54;$('conflict54').hidden=!conflict54;
@@ -9901,7 +9901,7 @@ function resolve54(which){
 }
 function tune54(){
  let dlg=document.createElement('dialog'),w=which54(),l=light54();dlg.className='dialog32 r51';
- dlg.innerHTML=`<div class="top51"><h2>${w==='surface'?'表态':'里态'}照明</h2>${button('cancel54','取消')}</div><div class="body51"><label><input id="on54" type="checkbox" ${l.power?'checked':''}> 开启主光</label>
+ dlg.innerHTML=`<div class="top51"><h2>${w==='surface'?'状态 1':'状态 2'}照明</h2>${button('cancel54','取消')}</div><div class="body51"><label><input id="on54" type="checkbox" ${l.power?'checked':''}> 开启主光</label>
  ${[['intensity','主光强度',0,2],['ambient','环境光',.03,.7],['beam','手电亮度',.2,8]].map(([k,title,min,max])=>`<label class="range54">${title}<input type="range" id="${k}54" min="${min}" max="${max}" step="0.01" value="${l[k]}"><output>${l[k]}</output></label>`).join('')}
  <p>当前形态的参数随工程保存。探索中按 L 切换主光，F 切换手电。手电开关只影响本次探索。</p>${button('accept54','应用并预览','btn-accent')}</div>`;
  document.body.append(dlg);dlg.onclose=()=>dlg.remove();dlg.oninput=e=>{if(e.target.type==='range')e.target.nextElementSibling.textContent=e.target.value};
