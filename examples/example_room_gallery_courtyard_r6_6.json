@@ -1,13 +1,13 @@
 {
-  "schema": "universal_room_workbench_project/v2.2",
-  "saved_at": "2026-12-09T00:00:00.000Z",
+  "schema": "universal_room_workbench_project/v3.2",
+  "saved_at": "2026-12-15T00:00:00.000Z",
   "theme_id": "matte_gouache",
   "scene": {
     "roomMeta": {
       "project": "Open Demo Project",
       "room_id": "DEMO-01",
       "room_name": "DEMO-01 展厅与侧院示例",
-      "version": "V2.2"
+      "version": "R6.6"
     },
     "canvasBounds": {
       "minX": -2.0,
@@ -17,11 +17,11 @@
     },
     "frameNotes": {
       "title": "DEMO-01 展厅与侧院示例 — 2D/3D 视觉锚点平面结构图",
-      "subtitle": "通用 2D/3D 游戏场景视觉锚点工作台 V2.2 · 开箱体验样例（可自由修改与导出）",
-      "leftTitle": "【左栏 · 常态】主展厅与开放侧院",
-      "rightTitle": "【右栏 · 备选/异化态】东侧迷雾封锁对照",
-      "col1": "• 北侧双坡展馆 + 中央庭院广场 + 东侧外部街景视野延伸\n• 南侧低切外墙演示 3D 剖切封顶；点击 3D 工具栏「低切」可切换\n• 轴序约定：HTML (X东, Y南, Z上) → Godot 4 (gx=X, gy=Z, gz=Y)",
-      "col4": "• 常态动线：N1(西门入) → N2(展厅中庭) → N3(庭院花坛) → N4(东门出口)\n• 备选态对照：切至「备选/异化态」或「双态对照」可查看东侧浓雾与警示区变化\n• 环视体验：在左侧「体检/环视」点击 N1–N4 即可进入 1.65m 眼高 360° 环视"
+      "subtitle": "通用 2D/3D 游戏场景视觉锚点工作台 R6.6 · 开箱体验样例（可自由修改与导出）",
+      "leftTitle": "【左栏】主展厅与开放侧院",
+      "rightTitle": "【右栏】另一状态的东侧雾区对照",
+      "col1": "• 北侧双坡展馆是室内封闭空间，保留屋顶；东侧庭院与门外街景是室外露天场地，不加顶\n• 南侧前景墙带剖切数据，便于看进室内\n• 轴序约定：HTML (X东, Y南, Z上) → Godot 4 (gx=X, gy=Z, gz=Y)",
+      "col4": "• 动线：N1(西门入) → N2(展厅中庭) → N3(庭院花坛) → N4(东门出口)\n• 导入后，带有另一状态标记的工程会展开为两个场景状态；切换状态可查看东侧雾区与警示带\n• 进入探索后可在节点间试走，默认眼高 1.65 m"
     },
     "floors": [
       {
@@ -394,7 +394,7 @@
       },
       {
         "id": "anm_fog_east",
-        "name": "备选态东侧迷雾墙",
+        "name": "另一状态东侧迷雾墙",
         "category": "anomaly",
         "shape": "fog_wall",
         "x": 18.4,
@@ -410,7 +410,7 @@
       },
       {
         "id": "anm_hazard_zone",
-        "name": "备选态警示阻断带",
+        "name": "另一状态警示阻断带",
         "category": "anomaly",
         "shape": "rust_band",
         "x": 11.0,
