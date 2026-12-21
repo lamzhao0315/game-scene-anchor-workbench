@@ -7,7 +7,7 @@
       "project": "Open Demo Project",
       "room_id": "DEMO-01",
       "room_name": "DEMO-01 展厅与侧院示例",
-      "version": "R6.8"
+      "version": "R7.1.2"
     },
     "canvasBounds": {
       "minX": -2.0,
@@ -17,7 +17,7 @@
     },
     "frameNotes": {
       "title": "DEMO-01 展厅与侧院示例 — 2D/3D 视觉锚点平面结构图",
-      "subtitle": "通用 2D/3D 游戏场景视觉锚点工作台 R6.8 · 开箱体验样例（可自由修改与导出）",
+      "subtitle": "通用 2D/3D 游戏场景视觉锚点工作台 R7.1.2 · 开箱体验样例（可自由修改与导出）",
       "leftTitle": "【左栏】主展厅与开放侧院",
       "rightTitle": "【右栏】另一状态的东侧雾区对照",
       "col1": "• 北侧双坡展馆是室内封闭空间，保留屋顶；东侧庭院与门外街景是室外露天场地，不加顶\n• 南侧前景墙带剖切数据，便于看进室内\n• 轴序约定：HTML (X东, Y南, Z上) → Godot 4 (gx=X, gy=Z, gz=Y)",

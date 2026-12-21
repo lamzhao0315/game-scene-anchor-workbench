@@ -3,8 +3,7 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>空间工作台 · R6
-</title>
+<title>空间工作台 · R7.1.2</title>
 <style>
 :root {
   --bg-app: #181b1d;
@@ -841,7 +840,39 @@ html.light #manage66{color-scheme:light}
 #shell6 .cut68{margin-top:14px;border-top:1px solid var(--hair6);padding-top:12px}
 #shell6 .cut68 #v68cut{height:20px;cursor:ew-resize}
 </style>
-</head>
+<style>#desk70{position:fixed;right:16px;top:78px;max-height:calc(100dvh - 160px);width:min(338px,calc(100vw - 32px));z-index:1600;display:flex;flex-direction:column;box-sizing:border-box;border-radius:19px;background:rgba(27,30,37,.96);color:#edf0f7;border:1px solid #8883;box-shadow:0 12px 46px #12182624;backdrop-filter:blur(22px);font:13px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei",sans-serif;overflow:hidden}
+.light #desk70{background:rgba(250,251,254,.97);color:#202634}
+#desk70 header,#desk70 .row70{display:flex;align-items:center;gap:6px}#desk70 header{padding:13px 16px 8px;font-size:15px;justify-content:space-between}#desk70 article{padding:4px 16px 14px;overflow:auto;overscroll-behavior:contain}#desk70 article>*{margin:5px 0}#desk70 label{display:flex;align-items:center;justify-content:space-between;gap:4px;min-width:0;font-size:12px}
+#desk70 :is(input,select,button,textarea){border:0;border-radius:9px;background:#8896a820;color:inherit;padding:7px 9px;min-width:0;box-sizing:border-box;font:inherit;line-height:1.45;height:auto;white-space:normal}
+#desk70 option{color:#212938;background:white}#desk70 input,#desk70 select{width:59%}#desk70 textarea{width:100%;resize:vertical}#desk70 button{cursor:pointer;width:100%}#desk70 button:hover{background:#4587e737}#desk70 header button{width:29px;padding:3px}#desk70 button.main{color:white;background:var(--accent6,#2375df)}
+#desk70 p,#desk70 output{font-size:12px;opacity:.83;line-height:1.6;white-space:pre-wrap;overflow-wrap:anywhere}#desk70 output:not(:empty){padding:11px 16px;max-height:22vh;overflow:auto;border-top:1px solid #8883}#desk70 .bad{color:#e47d29}#desk70 input:focus,#desk70 select:focus{outline:2px solid #3784ee}#desk70 .row70>*{flex:1;min-width:0}#desk70 .row70 label{align-items:start;flex-direction:column}#desk70 .row70 input,#desk70 .row70 select{width:100%}#desk70 hr{border:0;border-top:1px solid #8883;margin:12px 0}#desk70 svg{width:100%;display:block}
+@media(max-height:600px),(max-width:600px){#desk70{top:50px;max-height:calc(100dvh - 94px)}}
+</style>
+<style>.ctx70{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px;margin:8px 0}.ctx70 small{grid-column:1/-1;color:var(--accent6,#3285eb);overflow-wrap:anywhere}.ctx70 button{white-space:normal!important;height:auto!important;padding:6px!important;background:#879bb418!important;font-size:12px!important;justify-content:center!important}
+</style>
+<style>#hint70{position:fixed;z-index:980;left:50%;bottom:97px;transform:translateX(-50%);pointer-events:none;padding:9px 16px;border-radius:18px;font-size:13px}#desk70 summary{cursor:pointer;padding:6px 0}#desk70 hr{border:0;border-top:1px solid #8883}
+</style>
+<style>#map70{display:block;width:100%;height:180px;border-radius:10px;cursor:crosshair;background:#7989a211}#desk70 button{max-width:100%;overflow-wrap:anywhere}
+</style>
+<style>body:has(#desk70) #ins6,body:has(#desk70) #compass6{visibility:hidden}
+#shell6 #pop6{max-height:calc(100dvh - 32px);overflow-y:auto;overscroll-behavior:contain}
+#desk70{box-shadow:0 12px 46px #12182620,0 2px 4px #1218260a}
+#desk70 article{flex:1 1 auto;min-height:0}
+#desk70 header,#desk70 output{flex-shrink:0}
+#desk70 strong{line-height:1.8}
+#desk70 section{border-top:1px solid #8883;padding:10px 0;overflow-wrap:anywhere}
+#desk70 label input[type=checkbox]{accent-color:#2778ec;width:16px;height:16px}
+#desk70 .row70>*{flex:1 1 0}
+#desk70 .row70 label{display:flex;flex-direction:column;align-items:stretch}
+#desk70 .row70 label :is(select,input){width:100%}
+#desk70 .row70{align-items:flex-end}
+#desk70 summary{font-weight:600}
+#desk70 details label{margin:5px 0}
+#desk70 button:focus-visible{outline:2px solid #328afd}
+@media(max-width:800px){#shell6 #bottom6{max-width:calc(100vw - 28px);overflow-x:auto}#shell6 #bottom6 button{flex-shrink:0}body:has(#desk70) #rail6{visibility:hidden}}
+
+</style>
+<style>#hint70[hidden]{display:none!important}</style></head>
 <body>
 <!-- Top Header Bar -->
 <header id="topbar">
@@ -849,7 +880,7 @@ html.light #manage66{color-scheme:light}
     <div class="brand">
       <span class="brand-badge" id="brand-badge">ROOM · 01</span>
       <div>
-        <div class="brand-title" id="brand-title">通用 2D/3D 视觉锚点工作台 V3.3 R6</div>
+        <div class="brand-title" id="brand-title">通用 2D/3D 视觉锚点工作台 R7.1.2</div>
         <div class="brand-sub" id="brand-sub">纯离线通用空底座 · 支持导入蓝图/画风/贴图</div>
       </div>
     </div>
@@ -1250,7 +1281,7 @@ html.light #manage66{color-scheme:light}
 
 <!-- Bottom Status Bar -->
 <footer id="statusbar">
-  <div id="status-left">就绪 · 通用 2D/3D 视觉锚点工作台 V3.3 R6（空白通用底座已就绪）</div>
+  <div id="status-left">就绪 · 通用 2D/3D 视觉锚点工作台 R7.1.2（空白通用底座已就绪）</div>
   <div id="status-right">Godot 4 轴序: (gx,gy,gz)=(x,z,y) · 100% 纯离线单文件</div>
 </footer>
 
@@ -1350,7 +1381,7 @@ html.light #manage66{color-scheme:light}
 <div class="modal-backdrop" id="modal-guide">
   <div class="modal-box" style="width:680px">
     <div class="modal-head">
-      <h3>？ 操作指南与高频避坑速查（工作台 V3.3 R6）</h3>
+      <h3>？ 操作指南与高频避坑速查（工作台 R7.1.2）</h3>
       <button class="btn btn-xs" data-close-modal="modal-guide">✕ 关闭</button>
     </div>
     <div class="modal-body">
@@ -1360,7 +1391,7 @@ html.light #manage66{color-scheme:light}
         <button class="guide-tab-btn" data-gtab="keys"> 快捷键速查表</button>
       </div>
 
-      <div id="gtab-flow"><div class="guide-step"><h4>R6 · 工程核对</h4>点击左上角工程菜单中的「工程核对」查看双态统计、导入差异和兼容性提示。工具沿用 V3.2 工程格式。普通存档和完整备份都生成新文件。<h4>快速上手</h4>完整备份将场景、贴图、画风和当前角色配置存入一个 JSON。通过导入工程恢复。普通存档需另存皮肤与自定义画风。遇到重号时先诊断，再另存修复副本。 体检分列门洞尺寸、标准与角色余量。探索可调整支撑规则与安全余量。楼层显示与验证范围相互独立。 布局 → 设计可框选、批量调整、测量和检查节点网络。Shift 增减选区，Esc 退出测量。贴图侧栏可按米调整共用材质。</div>
+      <div id="gtab-flow"><div class="guide-step"><h4>R7.1.2 · 工程核对</h4>点击左上角工程菜单中的「工程核对」查看双态统计、导入差异和兼容性提示。工具沿用 V3.2 工程格式。普通存档和完整备份都生成新文件。<h4>快速上手</h4>完整备份将场景、贴图、画风和当前角色配置存入一个 JSON。通过导入工程恢复。普通存档需另存皮肤与自定义画风。遇到重号时先诊断，再另存修复副本。 体检分列门洞尺寸、标准与角色余量。探索可调整支撑规则与安全余量。楼层显示与验证范围相互独立。 布局 → 设计可框选、批量调整、测量和检查节点网络。Shift 增减选区，Esc 退出测量。贴图侧栏可按米调整共用材质。</div>
         <div class="guide-step">
           <h4>第 1 步 · 备好底座（先定骨、再定皮）</h4>
           <p>左上角可清空或导入布局。切换场景前建议点击「完整备份」，一起保存场景、画风、图片和角色配置。</p>
@@ -1754,7 +1785,7 @@ function getPal(key) {
 function createBlankFrameNotes() {
   return {
     title: '未命名房间 — 2D/3D 视觉锚点平面结构图',
-    subtitle: '通用 2D/3D 视觉锚点工作台 V3.3 R6 · 同坐标双态对照 · 纯离线白盒底座',
+    subtitle: '通用 2D/3D 视觉锚点工作台 R7.1.2 · 同坐标双态对照 · 纯离线白盒底座',
     leftTitle: '【左栏 · 状态 1】主空间结构与动线',
     rightTitle: '【右栏 · 状态 2】状态切换对照',
     col1: [
@@ -3216,15 +3247,7 @@ const GEOM_BUILDER = (function() {
         } else {
           addLocalBox(col, chWall, -hw, -hd, plinthH, hw, hd, effH - 0.14, tf, true);
           addLocalBox(col, chCap, -hw - 0.08, -hd - 0.08, effH - 0.14, hw + 0.08, hd + 0.08, effH, tf, true);
-          if (effH > 2.4) {
-            const nWin = Math.max(2, Math.floor(it.w / 3.4));
-            const span = it.w / nWin;
-            for (let i = 0; i < nWin; i++) {
-              const wx0 = -hw + i * span + 0.6;
-              const wx1 = -hw + (i + 1) * span - 0.6;
-              if (wx1 > wx0 + 0.4) addLocalBox(col, chWin, wx0, -hd - 0.04, 1.15, wx1, -hd + 0.04, Math.min(2.4, effH - 0.35), tf, false);
-            }
-          }
+
         }
         col.chunks.push(chBase, chWall, chCap, chWin);
 
@@ -4174,11 +4197,11 @@ const WEBGL_ENGINE = (function() {
       eyeY = tarY + dEff * sp;
       eyeZ = tarZ + dEff * cp * Math.sin(cam.yaw);
       if (projMode === 'ortho') {
-        const halfH = Math.max(3.5, cam.dist * 0.44);
+        const halfH = Math.max(.025, cam.dist * 0.44);
         const halfW = halfH * aspect;
         proj = MAT4.ortho(-halfW, halfW, -halfH, halfH, -120.0, Math.max(800.0,cam.dist*5));
       } else {
-        proj = MAT4.perspective((cam.fov || 42) * Math.PI / 180, aspect, 0.15, Math.max(600.0,cam.dist*4));
+        proj = MAT4.perspective((cam.fov || 42) * Math.PI / 180, aspect, Math.min(.15,Math.max(.004,cam.dist*.04)), Math.max(600.0,cam.dist*4));
       }
     }
     const view = MAT4.lookAt(eyeX, eyeY, eyeZ, tarX, tarY, tarZ, 0, 1, 0);
@@ -4737,7 +4760,7 @@ const WEBGL_ENGINE = (function() {
     ctx.textAlign = 'right';
     ctx.fillStyle = isPaper ? '#484239' : '#b4c9be';
     ctx.font = '24px "PingFang SC","Microsoft YaHei",sans-serif';
-    ctx.fillText(`画风: ${ACTIVE_THEME.name}  ·  工作台 V3.3 R6`, vpX + vpW - 34, tbY + 62);
+    ctx.fillText(`画风: ${ACTIVE_THEME.name}  ·  工作台 R7.1.2`, vpX + vpW - 34, tbY + 62);
     ctx.fillStyle = isPaper ? '#6e675b' : '#899690';
     ctx.font = '22px monospace';
     ctx.fillText(`Godot 4 轴序:(x,z,y)  |  日期: ${new Date().toISOString().slice(0, 10)}  |  3200×1920 高清`, vpX + vpW - 34, tbY + 114);
@@ -6878,7 +6901,7 @@ function spawnCustomPreset(preset, skipUndo) {
   if (preset.kind === 'group' && Array.isArray(preset.members)) {
     const newIds = [], ts = Date.now().toString(36).slice(-4);
     for (let i = 0; i < preset.members.length; i++) {
-      const m = deepClone(preset.members[i]);
+      const m = detachInstance712(deepClone(preset.members[i]));
       m.id=V3.allocate('gp_'); m.x = snapVal(cx + m._ox); m.y = snapVal(cy + m._oy); m.floorId = fid;
       delete m._ox; delete m._oy;
       APP.scene.items.push(m); newIds.push(m.id);
@@ -6938,7 +6961,7 @@ function saveSelectedAsPreset() {
   let minX = 1e9, minY = 1e9, maxX = -1e9, maxY = -1e9;
   for (const it of items) { minX = Math.min(minX, it.x); minY = Math.min(minY, it.y); maxX = Math.max(maxX, it.x + it.w); maxY = Math.max(maxY, it.y + it.d); }
   const cx = (minX + maxX) * 0.5, cy = (minY + maxY) * 0.5;
-  const members = items.map(it => { const c = deepClone(it); c._ox = it.x - cx; c._oy = it.y - cy; return c; });
+  const members = items.map(it => { const c = detachInstance712(deepClone(it)); c._ox = it.x - cx; c._oy = it.y - cy; return c; });
   pushUndo('保存自定义预设：' + name);
   APP.scene.customPresets.push({ id: 'pre_' + Date.now().toString(36), name, kind: 'group', color: items[0].color || 'steel_dark', w: maxX - minX, d: maxY - minY, h: items[0].h, members });
   refreshCustomLibraryUI();
@@ -7571,23 +7594,47 @@ function bindNumericProp(elId, obj, prop, minVal, refreshWarnOnCommit) {
   };
 }
 
+function detachInstance712(obj) {
+  delete obj.interactLink;
+  delete obj.assembly4;
+  return obj;
+}
 function duplicateSelected() {
   if (APP.selectedIds.length !== 1) return;
   const f = findEntityById(APP.selectedIds[0]);
-  if (!f || f.obj.locked || f.kind === 'node' || f.kind === 'door') return;
+  if (!f) return;
+  if (f.obj.assembly4) return showToast(V3.tr6('联动结构请通过结构工具新建。|Use structure tools for linked parts.|連動部品は構造ツールで作成してください。'));
+  if (f.obj.locked) return showToast(V3.tr6('请先解锁再复制。|Unlock before copying.|先にロックを解除してください。'));
   pushUndo('复制对象：' + f.obj.name);
-  const copy = deepClone(f.obj);
+  const copy = detachInstance712(deepClone(f.obj));
   copy.id=V3.allocate(f.obj.id+'_c');
-  copy.name = f.obj.name + ' (复制)';
-  copy.x = Math.round((copy.x + 1.0) * 100) / 100;
-  copy.y = Math.round((copy.y + 1.0) * 100) / 100;
-  if (f.kind === 'ground') APP.scene.grounds.push(copy);
-  else APP.scene.items.push(copy);
+  copy.name = (f.obj.name || f.obj.id) + V3.tr6(' (复制)| (copy)| (複製)');
+  if (f.kind === 'door' || f.kind === 'node') {
+    // Preserve optional coordinates for both orientations. Never create NaN placeholders.
+    const keys = f.kind === 'door' ? ['x','y','x1','x2','y1','y2'] : ['x','y'];
+    for (const key of keys) if (Number.isFinite(copy[key])) copy[key] += 1;
+    if (f.kind === 'door') {
+      delete copy.ignoreIds;
+      APP.scene.doors.push(copy);
+      showToast(V3.tr6('已复制门线，请检查新位置的净空与排除项。|Door marker copied. Recheck clearance and exclusions.|開口線を複製しました。余裕と除外設定を確認してください。'));
+    } else {
+      APP.scene.nodes.push(copy);
+      refreshFPVNodeLists();
+      showToast(V3.tr6('已复制节点。路线和机位仍指向原节点。|Node copied. Routes and cameras still use the original.|ノードを複製しました。経路とカメラの参照先は変更されません。'));
+    }
+  } else {
+    copy.x = Math.round((copy.x + 1.0) * 100) / 100;
+    copy.y = Math.round((copy.y + 1.0) * 100) / 100;
+    if (f.kind === 'ground') APP.scene.grounds.push(copy);
+    else APP.scene.items.push(copy);
+  }
   APP.selectedIds = [copy.id];
   APP.glMeshDirty = true; refreshAllUI();
+  if (f.obj.interactLink) showToast(V3.tr6('副本未带入原连接。请定位后重新检查两端。|Link omitted. Check both endpoints after positioning.|接続は複製されません。配置後に両端を確認してください。'));
 }
 
 function deleteSelectedEntities() {
+ if(APP.selectedIds.some(id=>findEntityById(id)?.obj.assembly4)){V3.unmake70();return}
   if (!APP.selectedIds.length) return;
   if(!V3.safeDelete())return;
   pushUndo('删除选中对象 (' + APP.selectedIds.length + ')');
@@ -7674,7 +7721,7 @@ function syncRoomBrandUI() {
   const s = document.getElementById('brand-sub');
   if (b) b.textContent = `ROOM · ${m.room_id || '01'}`;
   if (t) t.textContent = `${m.room_name || '01 空白场景'} · 2D/3D 工作台`;
-  if (s) s.textContent = `${m.project || '未命名游戏项目'} · 通用纯离线底座 V3.3 R6`;
+  if (s) s.textContent = `${m.project || '未命名游戏项目'} · 通用纯离线底座 R7.1.2`;
 }
 
 function refreshAllUI() {
@@ -8045,7 +8092,20 @@ function bindUIControls() {
 
   // Multi-Floor & Z-Cut
   document.getElementById('btn-add-floor').onclick = () => {
-    const n = APP.scene.floors.length + 1;
+    // Retain the old default and skip numbers reserved anywhere in this document.
+    const used = new Set();
+    const reserve = sc => { for (const f of sc?.floors || []) used.add(f.id) };
+    reserve(APP.scene);
+    const graph = V3.states6();
+    if (graph) {
+      reserve(graph.base);
+      for (const state of graph.states) {
+        reserve(state.detachedBase);
+        reserve(state.overrides);
+      }
+    }
+    let n = APP.scene.floors.length + 1;
+    while (used.has('F' + n)) n++;
     const prev = APP.scene.floors[APP.scene.floors.length - 1];
     const baseZ = prev ? Math.round((prev.baseZ + prev.height) * 10) / 10 : 0;
     pushUndo('新增楼层 F' + n);
@@ -8233,7 +8293,7 @@ window.addEventListener('DOMContentLoaded', () => {
 
   V3.bind(); applyViewportMode();
   refreshAllUI();
-  setStatus('就绪 · 通用 2D/3D 视觉锚点工作台 V3.3 R6（支持重叠穿透点选与雾区锁定 · 点右上角「？指南」查看速查）');
+  setStatus('就绪 · 通用 2D/3D 视觉锚点工作台 R7.1.2（支持重叠穿透点选与雾区锁定 · 点右上角「？指南」查看速查）');
 });
 
 const V3=(()=>{
@@ -8243,7 +8303,7 @@ const save=(name,obj)=>IO_TOOLS.downloadBlob(new Blob([typeof obj==='string'?obj
 function read(k,d){try{return JSON.parse(localStorage.getItem('room3.'+k))??d}catch{return d}}
 function write(k,v){try{localStorage.setItem('room3.'+k,JSON.stringify(v));return true}catch{showToast('浏览器未允许本地保存，请导出 JSON');return false}}
 function opts(el,rows,sel){el.replaceChildren(...rows.map(([v,l])=>new Option(l,v)));if(rows.some(x=>x[0]===sel))el.value=sel}
-function reset(){reset68();graph6=null;hidden6.clear();prev6=other6=null;layout6='lr';new6=false;side6='';events54=[];mode54="material";torch54=false;compare53=highlight53=false;source51=null;APP.worldState='surface';document.querySelectorAll('#seg-world button').forEach(x=>{x.classList.remove('active-inner');x.classList.toggle('active',x.dataset.world==='surface')});if(live)switchLeftTab('lib');T.restore({sheets:[],matOverrides:{},entitySprites:{},shapeSprites:{},entityMats:{},activeSheetId:null,en:true,tol:38});_selectedTileIdx=-1}
+function reset(){stopTour70();pins70=[];prior70=null;scope70=true;wire70=false;close70();reset68();graph6=null;hidden6.clear();prev6=other6=null;layout6='lr';new6=false;side6='';events54=[];mode54="material";torch54=false;compare53=highlight53=false;source51=null;APP.worldState='surface';document.querySelectorAll('#seg-world button').forEach(x=>{x.classList.remove('active-inner');x.classList.toggle('active',x.dataset.world==='surface')});if(live)switchLeftTab('lib');T.restore({sheets:[],matOverrides:{},entitySprites:{},shapeSprites:{},entityMats:{},activeSheetId:null,en:true,tol:38});_selectedTileIdx=-1}
 function check(sc){if(!Array.isArray(sc.items))throw Error('场景缺少 items');for(let g of ['items','grounds','nodes'])for(let o of sc[g]||[]){
  if(!o||!o.id||!Number.isFinite(o.x)||!Number.isFinite(o.y))throw Error(g+' 中存在无效 ID 或坐标');
  if(g!=='nodes'&&(!Number.isFinite(o.w)||!Number.isFinite(o.d)||o.w<=0||o.d<=0))throw Error('请检查 '+o.id+' 的宽度、进深');
@@ -8474,7 +8534,7 @@ function buildWorld(world=APP.worldState==='inner'?'inner':'surface'){
    if(t.collision===false)continue;
    let u=t===o?0:t.ox||0,v=t===o?0:t.oy||0;
    let b={id:o.id,x:o.x+o.w/2+u*c-v*s,y:o.y+o.d/2+u*s+v*c,c,s,w:t.w||1,d:t.d||1,h:t.h||1,z:worldZ(o)+(t===o?0:t.oz||0),shape:t.shape,name:(o.name||o.id)+(t!==o?' / '+(t.name||t.shape):'')};
-   b.ext=Math.hypot(b.w,b.d)/2;b.round=t.shape==='cyl_v';b.approx=!['box','cyl_v','stairs','ramp','mesh_panel'].includes(b.shape);solids.push(b)
+   if(t!==o&&Number.isFinite(t.yaw4)){let d=a+t.yaw4*rad;b.c=Math.cos(d);b.s=Math.sin(d)}b.ext=Math.hypot(b.w,b.d)/2;b.round=t.shape==='cyl_v';b.approx=!['box','cyl_v','stairs','ramp','mesh_panel'].includes(b.shape);solids.push(b)
   }
  }
 }
@@ -8484,9 +8544,9 @@ function local(b,x,y,r){
  if(b.round){let d=Math.hypot(dx,dy)-Math.min(b.w,b.d)/2;return d>r?null:{inside:d<=0,top:b.z+b.h}}
  if(px*px+py*py>r*r)return null;
  let k=clamp(.5+u/b.w,0,1),n=Math.ceil(b.h/.18);
- return {inside:!px&&!py,top:b.z+b.h*(b.shape==='stairs'?Math.max(1,Math.ceil(n*k))/n:b.shape==='ramp'?k:1)}
+ return {inside:!px&&!py,top:b.z+b.h*(b.shape==='stairs'?(APP.scene.studio4?.stairMode==='steps'?Math.max(1,Math.ceil(n*k))/n:k):b.shape==='ramp'?k:1)}
 }
-function stand(x,y,z){
+function baseStand70(x,y,z){
  let r=cfg.radius+cfg.margin,h=cfg.height,lim=z+cfg.step+.0001,base=-Infinity,near=[],name='地坪边界或落差';
  const fail=why=>({x,y,z,why});
  for(let g of grounds)if(x>=g.x&&x<=g.x+g.w&&y>=g.y&&y<=g.y+g.d&&g.reachable!==false&&g.z<=lim)base=Math.max(base,g.z);
@@ -8500,7 +8560,7 @@ function stand(x,y,z){
  if(base<z-cfg.step-.001)return fail(name);
  let foot=cfg.support==='strict'?cfg.radius:Math.min(cfg.foot,cfg.radius);
  if(grounds.some(g=>forbidden(g,x,y,base,foot)))return fail('禁行区');
- if(!supported(x,y,base,foot))return fail('脚底支撑不足');
+ if(!supported(x,y,base,foot))return fail(L('边缘支撑不足，请检查落脚点或交互连接|Check edge support or travel link|足場・リンクを確認'));
  for(let [b,a] of near)if(b.z<base+h-.0001&&a.top>base+.0001){
   if(!a.inside&&a.top<=base+cfg.step+.001)continue;
   return fail(b.name)
@@ -8768,7 +8828,7 @@ function walkUI(){
  $('cfgfile').onchange=async e=>{try{let o=JSON.parse(await e.target.files[0].text());if(!Number.isFinite(o.settings?.height))throw Error('无效角色预设');cfg=sanitize(o.settings);syncCfg();saveCfg();sync6();travel=null;showToast('预设已应用到本场景')}catch(err){showToast(err.message)}e.target.value=''}
 }
 let keys={},last=0,drag=false,frame=0;
-function spawn(){
+function spawn(){clear71();lastHeading70=null;pose70="walk";
  if(conflict54)return;smoothZ54=null;
  const g=grounds.find(g=>g.reachable!==false);
  let a=startNode()||{x:g?g.x+g.w/2:0,y:g?g.y+g.d/2:0,z:g?.z||0};
@@ -8777,7 +8837,7 @@ function spawn(){
  follow=yaw;arm=cfg.distance;travel=null;hit=null;
  let r=stand(P.x,P.y,P.z);if(r.why){hit=r;statusRoute('起点受阻 · '+r.why)}else P.z=r.z
 }
-function enter(){
+function enter(){close70();
  if(live)return;toolOff();if(graph6){flush6();if(current6()==='base')selectState6(slot6(prev6)?.id||graph6.states[0].id)}
  if(!APP.scene.items.length&&!APP.scene.grounds.length&&!APP.scene.nodes.length){showToast('请先导入布局或添加地坪与起点');return}
  if(APP.worldState==='dual')document.querySelector('[data-world=surface]').click();
@@ -8790,7 +8850,7 @@ function enter(){
  let options=nodes.map(o=>[o.id,o.id]);opts($('from3'),options,prev.selectedIds[0]);opts($('to3'),options,nodes.find(o=>o.id!==$('from3').value)?.id);
  routeLoad();spawn();sync54();last=performance.now();frame=requestAnimationFrame(tick)
 }
-function leave(){
+function leave(){stopTour70();pins70=[];prior70=null;close70();pose70="walk";$("hint70")?.remove();
  clearTimeout(hold6);hold6=null;wheelShow6(false);if(conflict54)resolve54('back');paused54=false;torch54=false;
  live=false;cancelAnimationFrame(frame);travel=null;keys={};drag=false;if(document.pointerLockElement)document.exitPointerLock();
  Object.assign(APP,prev,{keysDown:{},glMeshDirty:true});sanitizeSelection();$('walkhud').hidden=true;$('explore3').textContent='探索';applyViewportMode();sync54();refreshSelectionUI();AUDIT_ENGINE.refreshAuditUI()
@@ -8805,8 +8865,9 @@ function bindWalk(){
  window.addEventListener('blur',()=>{drag=false;keys={};APP.keysDown={}});
  window.addEventListener('keydown',e=>{
   if(!live||document.querySelector('.modal-backdrop.open,dialog[open]'))return;
+ if($('desk70')&&e.code!=='Escape'&&e.code!=='KeyM')return;
   if(e.target.matches('input,textarea,select')&&e.code!=='Escape')return;
-  if(walkKey6(e)){e.stopImmediatePropagation();e.preventDefault();return}
+  if($("desk70")&&e.code==="Escape"){close70();e.stopImmediatePropagation();return}if(walkKey6(e)){e.stopImmediatePropagation();e.preventDefault();return}
   if(['KeyT','KeyF','KeyL','KeyP','KeyB'].includes(e.code)){
    e.preventDefault();e.stopImmediatePropagation();
    if(!e.repeat)$(({KeyT:'swap54',KeyF:'torch54',KeyL:'power54',KeyP:'pause54',KeyB:'debug3'})[e.code]).click();return
@@ -8845,11 +8906,13 @@ function walkRoute(){
   let old=$('from3').value;$('from3').value=r.b.id;$('to3').value=old;travel=null;routeLoad();statusRoute('已抵达 '+r.b.id+' · 已切换返程')
  }
 }
-function tick(now){
+function tick(now){if(!live)return;let old=cfg;
+ try{cfg=as70(hero70(),pose70);tickBody70(now);hint70(now)}finally{cfg=old}}function tickBody70(now){
  if(!live)return;
  dt=clamp((now-last)/1000,.001,.08);last=now;
  let x=P.x,y=P.y,k=1-Math.exp(-dt/Math.max(cfg.smooth,.0001));
  P.yaw+=delta(P.yaw,P.ty)*k;P.pitch+=(P.tp-P.pitch)*k;
+ if(cfg.spread70&&!safe70(P)){P.yaw=P.ty=lastHeading70??P.face}else lastHeading70=P.yaw;
  if(!paused54){if(cfg.mode==='free')walkFree();else{P.vx=P.vy=0;walkRoute()}}
  let moved=Math.hypot(P.x-x,P.y-y);P.speed=moved/dt;
  let aim=cfg.mode==='node'||(cfg.rig==='orbit'&&cfg.view==='third')?(moved>.00001?Math.atan2(P.y-y,P.x-x):P.face):P.yaw;
@@ -8865,8 +8928,8 @@ function tick(now){
 // Revision history, IDs and referential integrity
 // R5. Import provenance belongs to the same history entry as the working scene.
 let source51=null,defaultCamera51;
-const project51='universal_room_workbench_project/v3.2';
-const isProject51=src=>!!src?.raw.scene&&/^universal_room_workbench_project\/v(?:2|3)(?:\.\d+)*$/.test(src.raw.schema);
+const project51='universal_room_workbench_project/v4.0',v32='universal_room_workbench_project/v3.2';
+const isProject51=src=>!!src?.raw&&(src.raw.scene||src.raw.baseScene)&&/^universal_room_workbench_project\/v(?:2|3|4)(?:\.\d+)*$/.test(src.raw.schema);
 function checkCamera51(c,label){
  if(c==null)return;
  if(typeof c!=='object'||Array.isArray(c))fail(label+' 格式无效');
@@ -8942,9 +9005,9 @@ function report51(){
  if(!error)for(const w of ['surface','inner']){
   states[w]=query(w,()=>({nodes:nodes.map(n=>n.id),unwalkable:nodes.map(n=>({id:n.id,why:stand(n.x,n.y,n.z).why})).filter(o=>o.why),doors:doors.length,solids:solids.length}))
  }
- return {version:'R6.8',importReview:source51?.review,switchLog:events54,room:s.roomMeta?.room_name,source:src?.file.name||null,format:src?.raw.schema||(src?'scene':'新建'),stats,states,sheets:T.getSheets().length,assignments:T.getTotalAssignmentCount(),error,notes,importChanges:src?.added||null,difference:src?compare51(src.raw.scene||src.raw,s):null}
+ return {version:'R7.1.2',importReview:source51?.review,switchLog:events54,room:s.roomMeta?.room_name,source:src?.file.name||null,format:src?.raw.schema||(src?'scene':'新建'),stats,states,sheets:T.getSheets().length,assignments:T.getTotalAssignmentCount(),error,notes,importChanges:src?.added||null,difference:src?compare51(src.raw.scene||src.raw,s):null}
 }
-function envelope51(full=false){let e=oldEnvelope6();if(graph6){delete e.stateSkins;return {...e,...graphDoc6(full)}}return e}
+function envelope51(full=false){let e=oldEnvelope6();delete e.stateSkins;if(graph6){return {...e,...graphDoc6(full)}}return e}
 function oldEnvelope6(){
  let raw=source51?.raw;
  if(!raw?.scene&&!raw?.baseScene)return {};
@@ -8959,7 +9022,7 @@ function payload51(legacy=false){
  let doc={...envelope51(),schema:legacy?source51.raw.schema:project51,saved_at:new Date().toISOString(),theme_id:themeId51(),scene:APP.scene,cam2d:APP.cam2d,cam3d:APP.cam3d};
  if(legacy){
   // Omit only missing optional defaults that the editor supplied and that are still unchanged.
-  const orig=source51.raw.scene,sc={...APP.scene},defaults=copy(orig);ensureSceneDefaults(defaults);
+  const orig=source51.raw.scene||source51.raw.baseScene,sc={...APP.scene},defaults=copy(orig);ensureSceneDefaults(defaults);
   for(const k of Object.keys(defaults))if(!Object.hasOwn(orig,k)&&JSON.stringify(defaults[k])===JSON.stringify(sc[k]))delete sc[k];
   doc.scene=sc
  }
@@ -8978,8 +9041,9 @@ function complete51(){
 function save51(legacy=false){
  try{
   precheck(APP.scene);
+  if(legacy&&prep70('old').warn.length)throw Error(L('请在导出中心核对兼容损失|Review compatibility in Save & export|互換性を確認'));
   if(legacy&&!isProject51(source51))fail('该文件不是标准工程');
-  const doc=payload51(legacy),name=getRoomSlug()+(legacy?'_edited_'+doc.schema.split('/').pop().replaceAll('.','_'):'_project_v3_2')+'_R68.json';
+  const doc=payload51(legacy),name=getRoomSlug()+(legacy?'_edited_'+doc.schema.split('/').pop().replaceAll('.','_'):'_project_v4_0')+'_R712.json';
   save(name,doc);mark('scene');showToast('已发起轻量存档。含图片请另存完整备份')
  }catch(e){alert('存档未完成 · '+e.message+'。请在左上角核对原档与当前场景。')}
 }
@@ -9006,10 +9070,10 @@ function show51(){
  <p>比较范围为 scene，包含编辑和补入的默认字段。文件格式标识、保存时间、当前镜头、画风与贴图包单独保存。</p></section>
  <section><h3>双态站位</h3>${state('surface')}${state('inner')}
  <p>状态 2 停用　${esc(s.disabled.join('、')||'无')}<br>站位按当前角色尺寸与支撑规则检查，不代表两点之间可以直达。</p></section>
- <section><h3>保存选项</h3><p>顶部「存档」输出 V3.2 轻量工程。「完整备份」另含图片、画风与角色配置。${originalOK?'原格式副本沿用导入的工程版本号，更新当前场景、视图与保存时间。旧工具可能忽略新增字段，图片请另存完整备份。':''}</p>
+ <section><h3>保存选项</h3><p>顶部「存档」输出 v4.0 编辑存档。「完整备份」另含图片、画风与角色配置。${originalOK?'原格式副本沿用导入的工程版本号，更新当前场景、视图与保存时间。旧工具可能忽略新增字段，图片请另存完整备份。':''}</p>
  <div class="foot51">${src?button('original51','下载未编辑原件'):''}${originalOK?button('compatible51','另存原格式副本','btn-accent'):''}${button('json51','导出核对报告')}</div></section></div>`;
  document.body.append(dlg);dlg.onclose=()=>dlg.remove();$('close51').onclick=()=>dlg.close();
- $('json51').onclick=()=>save(getRoomSlug()+'_report_R68.json',r);
+ $('json51').onclick=()=>save(getRoomSlug()+'_report_R712.json',r);
  if(src)$('original51').onclick=()=>IO_TOOLS.downloadBlob(src.file,'original_'+src.file.name);
  if(originalOK)$('compatible51').onclick=()=>save51(true);
  if(!live)for(const w of ['surface','inner','dual'])$(w+'51').onclick=()=>{
@@ -9102,7 +9166,15 @@ function numeric(o){
  for(const k of ['x','y','z','yaw','h','w','d','ox','oy','oz','baseZ','x1','x2','y1','y2'])if(o[k]!==undefined&&!Number.isFinite(o[k]))fail((o.name||o.id||'目标')+' · '+k+' 必须为数值');
  if(o.w<=0||o.d<=0||o.h<0)fail('尺寸错误 '+o.id)
 }
-function precheck(s){
+function precheck(s){validate6x70(s);
+ if(s.studio4?.stairMode!=null&&!['steps','smooth'].includes(s.studio4.stairMode))fail('studio4.stairMode');
+ for(let t of entities(s))if(t.assembly4!=null){
+ let a=t.assembly4;
+ if(!safeKey(a.id)||!['stairs','opening'].includes(a.type)||!object6(a.params)||!safeKey(a.source?.id)||a.source.assembly4||![a.source.x,a.source.y,a.source.w,a.source.d].every(Number.isFinite))fail(t.id+' · assembly4')
+ }
+ 
+ for(let o of s.items||[])for(let t of Array.isArray(o.collisionParts)?o.collisionParts:[])if(t.yaw4!=null&&!Number.isFinite(t.yaw4))fail(o.id+' · yaw4');
+ 
  strict51(s);check(s);const ids=new Set(),nn=new Set(s.nodes.map(o=>o.id));
  for(let o of entities(s)){
   if(!safeKey(o.id)||ids.has(o.id))fail('无效或重复 ID '+o.id);
@@ -9172,7 +9244,7 @@ function backup(){
  precheck(APP.scene);
  const doc=complete51(),size=new Blob([JSON.stringify(doc)]).size;
  if(size>80*1024*1024&&!confirm('约 '+Math.ceil(size/1048576)+' MB，可能占用大量内存。取消可改为分别导出。仍继续？'))return;
- save(getRoomSlug()+'_R68_backup.json',doc);mark();showToast('已发起完整备份，请核对下载文件')
+ save(getRoomSlug()+'_R712_backup.json',doc);mark();showToast('已发起完整备份，请核对下载文件')
  }catch(e){alert('备份未完成 · '+e.message+'。仍可分别导出工程与贴图。')}
 }
 async function prepareSkin(data,allowPartial){
@@ -9211,7 +9283,7 @@ async function skinLoad(raw,cb,ask){
  }catch(e){if(!committed)restore(old);cb?.(false,e.message)}
  finally{lockLoad(false)}
 }
-const stage67=4,version67="R6.8";
+const stage67=4,version67="R7.1.2";
 function new67(file){return {version:version67,file:file.name,rows:[],at:'scene'}}
 function issue67(r,level,path,message,hint=''){r.rows.push({level,path,message,hint})}
 function show67(r,ok,doc){
@@ -9228,6 +9300,7 @@ function show67(r,ok,doc){
  <button autofocus id="back67">${ok?t('取消|Cancel|キャンセル'):t('关闭|Close|閉じる')}</button>${ok?'<button class="primary67" id="go67">'+t('确认导入|Import|読み込む')+'</button>':''}</footer>`;
  document.body.append(dlg);
  const main=dlg.querySelector('main'),nav=dlg.querySelector('nav');
+ if(ok!==null&&pending70?.review===r){const button=document.createElement('button');button.textContent=L('检查与修复|Inspect & repair|点検・修復');button.id='repair70';button.onclick=()=>{dlg.close();setTimeout(()=>repair70(copy(pending70.doc),true,pending70.review),40)};nav.prepend(button)}
  function list(k){
   nav.querySelectorAll('button[data-filter]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.filter===k));
   main.innerHTML=rows.filter(a=>k==='all'||a.level===k).map(a=>`<article><div class="line67"><b class="${a.level}">${levels[a.level]}</b><code>${esc(a.path)}</code></div>${esc(a.message)}<p>${esc(a.hint)}</p></article>`).join('')||t('未发现导入问题。请另行检查实际通行与设计要求。|No import issues. Check playability separately.|問題はありません。通行は別途確認してください。');
@@ -9249,8 +9322,8 @@ function show67(r,ok,doc){
   dlg.querySelector('footer').prepend(l);l.style.width='100%';
   (l.onchange=()=>{$('go67').disabled=!l.firstChild.checked;if($('fixed67'))$('fixed67').disabled=$('go67').disabled})()
  }
- $('report67').onclick=()=>save('Import_report_R68.json',r);
- if($('fixed67'))$('fixed67').onclick=()=>save(r.file.replace(/\.json$/i,'')+'_compatible_R68.json',doc);
+ $('report67').onclick=()=>save('Import_report_R712.json',r);
+ if($('fixed67'))$('fixed67').onclick=()=>save(r.file.replace(/\.json$/i,'')+'_compatible_R712.json',doc);
  $('copy67').onclick=async function(){
  let value=JSON.stringify(r,null,2);
  try{await navigator.clipboard.writeText(value)}catch{
@@ -9271,7 +9344,7 @@ function scan67(raw,r,center=false){
  if(raw.schema==='spatial_workbench/r4'){error('schema','R4',t('请使用原始 V2.2 或 V3.x 工程以保留状态。|Use the original V2.2 or V3.x project.|元の V2.2 または V3.x を使用してください。'));return}
  let s=raw.scene??raw.baseScene??raw,path=raw.scene?'scene':raw.baseScene?'baseScene':'$',g=raw.states!=null?raw:s;
  if(!object6(s)){fmt(path,s,'object');return}
- function inspect(sc,p,derived=false){
+ function inspect(sc,p,derived=false){if(sc?.studio4!=null&&!object6(sc.studio4))error(p+'.studio4','object {}');
   r.at=p;
   if(!object6(sc)){fmt(p,sc,'object');return}
   if(stage67>=2&&!derived)compat67(sc,p,r,raw);
@@ -9314,7 +9387,9 @@ function scan67(raw,r,center=false){
   if(stage67>=3&&!derived)for(let k of ['doors','groups'])if(array(sc[k]))sc[k].forEach((a,i)=>{
    const key=k==='doors'?'ignoreIds':'memberIds',v=a?.[key];
    if(v!=null&&!array(v))fmt(p+'.'+k+'['+i+'].'+key,v,'array');
-   if(array(v))v.forEach((id,j)=>{if(!ids.has(id))error(p+'.'+k+'['+i+'].'+key+'['+j+']',t('目标不存在|Missing target|参照先がありません')+' · '+id)})
+   if(array(v))v.forEach((id,j)=>{if(!ids.has(id)&&k==='doors'&&array(g.states)&&g.states.some(st=>Object.hasOwn(st?.overrides?.items||{},id)&&st.overrides.items[id]?.id===id)){
+ warn(p+'.doors['+i+'].'+key+'['+j+']',a.id+' → '+id+' · '+t('仅在部分状态存在，请移到对应状态|State-only ID, move to its override|該当状態へ移動'));r.ack=true;return
+ }if(!ids.has(id))error(p+'.'+k+'['+i+'].'+key+'['+j+']',t('目标不存在|Missing target|参照先がありません')+' · '+id)})
   });
   if(array(sc.routes))sc.routes.forEach((o,i)=>{if(!o)return;for(let k of ['from','to'])if(!nodes.has(o[k]))error(p+'.routes['+i+'].'+k,t('节点不存在|Missing node|ノードがありません')+' · '+o[k])});
   if(!r.rows.some(x=>x.level==='error')){
@@ -9333,7 +9408,7 @@ function scan67(raw,r,center=false){
   }
  }
  if(stage67>=3){
-   const known=new Set([...obj67,...arr67,'activeFloorId','soloFloorId','stateNames','validateActiveOnly','idCounters','states','currentState','stateSkins','stateVersion','baseScene','schema','theme_id','saved_at','cam2d','cam3d','worldState','explorerPresets','theme','skin','resources']);
+   const known=new Set([...obj67,...arr67,'studio4','activeFloorId','soloFloorId','stateNames','validateActiveOnly','idCounters','states','currentState','stateSkins','stateVersion','baseScene','schema','theme_id','saved_at','cam2d','cam3d','worldState','explorerPresets','theme','skin','resources']);
    for(let k of Object.keys(s))if(!known.has(k))put('info',path+'.'+k,t('扩展字段，未校验其语义。|Extension field, semantics unchecked.|追加フィールド、内容は未検証。'));
    if(g.states!=null&&s!==raw.baseScene&&raw.baseScene)put('info','baseScene',t('以基础布局和状态覆盖计算当前场景，scene 用作兼容快照。|Using baseScene and state overrides. scene is a snapshot.|基礎配置と差分を優先します。'))
  }
@@ -9449,12 +9524,12 @@ function states67(g,base,r,inspect){
 
 
 function kit67(){
- const t=tr6,data={"examples": {"01_minimal.json": {"schema": "universal_room_workbench_project/v3.2", "scene": {"items": []}}, "02_layout.json": {"schema": "universal_room_workbench_project/v3.2", "scene": {"items": [{"id": "Wall_N", "name": "Wall_N", "x": 5.9, "y": 0, "z": 0, "w": 0.2, "d": 3, "h": 3, "shape": "building_box", "category": "building", "material": "steel_dark", "yaw": 0, "floorId": "F1", "collision": true, "worldState": "both"}, {"id": "Wall_S", "name": "Wall_S", "x": 5.9, "y": 5, "z": 0, "w": 0.2, "d": 3, "h": 3, "shape": "building_box", "category": "building", "material": "steel_dark", "yaw": 0, "floorId": "F1", "collision": true, "worldState": "both"}, {"id": "Lintel", "name": "Lintel", "x": 5.9, "y": 3, "z": 2.4, "w": 0.2, "d": 2, "h": 0.6, "shape": "building_box", "category": "building", "material": "steel_dark", "yaw": 0, "floorId": "F1", "collision": true, "worldState": "both"}], "roomMeta": {"project": "JSON Lab", "room_id": "DEMO", "room_name": "门洞与路径", "version": "1"}, "canvasBounds": {"minX": -1, "maxX": 13, "minY": -1, "maxY": 9}, "floors": [{"id": "F1", "name": "F1", "baseZ": 0, "height": 4, "mode": "solid"}], "activeFloorId": "F1", "grounds": [{"id": "G", "name": "地坪", "floorId": "F1", "x": 0, "y": 0, "z": 0, "w": 12, "d": 8, "h": 0.14, "material": "concrete", "reachable": true}], "doors": [{"id": "D", "name": "门洞", "orient": "NS", "x": 6, "y1": 3, "y2": 5, "z": 0, "h": 2.4, "dir": 1, "floorId": "F1", "ignoreIds": []}], "nodes": [{"id": "A", "name": "A", "x": 2, "y": 4, "z": 0, "floorId": "F1", "innerDisabled": false}, {"id": "B", "name": "B", "x": 10, "y": 4, "z": 0, "floorId": "F1", "innerDisabled": false}], "groups": [], "cameraBookmarks": [{"id": "C1", "name": "Overview", "cam": {"targetX": 6, "targetY": 1, "targetZ": 4, "dist": 14, "yaw": 0.8, "pitch": 0.7, "fov": 55}}], "customPresets": [], "routes": [{"from": "A", "to": "B", "via": [{"x": 6, "y": 4}]}]}}, "03_states.json": {"stateVersion": 1, "baseScene": {"items": [{"id": "unit", "name": "unit", "x": 3, "y": 2, "z": 0, "w": 2, "d": 1, "h": 1, "shape": "box", "category": "prop", "material": "steel_dark", "yaw": 0, "floorId": "F1", "collision": true, "worldState": "both"}], "roomMeta": {"project": "JSON Lab", "room_id": "DEMO", "room_name": "继承与局部移除", "version": "1"}, "canvasBounds": {"minX": -1, "maxX": 13, "minY": -1, "maxY": 9}, "floors": [{"id": "F1", "name": "F1", "baseZ": 0, "height": 4, "mode": "solid"}], "activeFloorId": "F1", "grounds": [{"id": "G", "name": "地坪", "floorId": "F1", "x": 0, "y": 0, "z": 0, "w": 12, "d": 8, "h": 0.14, "material": "concrete", "reachable": true}], "doors": [], "nodes": [], "groups": [], "cameraBookmarks": [], "customPresets": [], "routes": []}, "currentState": "open", "states": [{"id": "open", "name": "开放", "parent": "base", "overrides": {}}, {"id": "move", "name": "移位", "parent": "open", "overrides": {"items": {"unit": {"y": 5}, "marker": {"id": "marker", "name": "marker", "x": 8, "y": 2, "z": 0, "w": 1, "d": 1, "h": 0.55, "shape": "box", "category": "prop", "material": "steel_dark", "yaw": 0, "floorId": "F1", "collision": true, "worldState": "both"}}}}, {"id": "walk", "name": "通行", "parent": "move", "overrides": {"items": {"unit": {"collision": false}, "marker": null}}}]}, "04_recipe.json": {"schema": "universal_room_workbench_project/v3.2", "scene": {"items": [{"id": "table", "name": "table", "x": 5, "y": 3, "z": 0, "w": 2, "d": 1, "h": 1, "shape": "recipe", "category": "prop", "material": "steel_dark", "yaw": 0, "floorId": "F1", "collision": true, "worldState": "both", "parts": [{"name": "台面", "shape": "box", "ox": 0, "oy": 0, "oz": 0.9, "w": 2, "d": 1, "h": 0.1, "material": "wood_aged"}, {"name": "支脚", "shape": "box", "ox": -0.85, "oy": -0.36, "oz": 0, "w": 0.12, "d": 0.12, "h": 0.9, "material": "steel_dark"}, {"name": "支脚", "shape": "box", "ox": -0.85, "oy": 0.36, "oz": 0, "w": 0.12, "d": 0.12, "h": 0.9, "material": "steel_dark"}, {"name": "支脚", "shape": "box", "ox": 0.85, "oy": -0.36, "oz": 0, "w": 0.12, "d": 0.12, "h": 0.9, "material": "steel_dark"}, {"name": "支脚", "shape": "box", "ox": 0.85, "oy": 0.36, "oz": 0, "w": 0.12, "d": 0.12, "h": 0.9, "material": "steel_dark"}], "collisionParts": [{"shape": "box", "ox": 0, "oy": 0, "oz": 0, "w": 2, "d": 1, "h": 1}]}, {"id": "label", "name": "label", "x": 5.5, "y": 3.4, "z": 1, "w": 1, "d": 0.2, "h": 0.06, "shape": "box", "category": "prop", "material": "steel_dark", "yaw": 0, "floorId": "F1", "collision": false, "worldState": "both"}], "roomMeta": {"project": "JSON Lab", "room_id": "DEMO", "room_name": "配方与图集", "version": "1"}, "canvasBounds": {"minX": -1, "maxX": 13, "minY": -1, "maxY": 9}, "floors": [{"id": "F1", "name": "F1", "baseZ": 0, "height": 4, "mode": "solid"}], "activeFloorId": "F1", "grounds": [{"id": "G", "name": "地坪", "floorId": "F1", "x": 0, "y": 0, "z": 0, "w": 12, "d": 8, "h": 0.14, "material": "concrete", "reachable": true}], "doors": [], "nodes": [], "groups": [], "cameraBookmarks": [], "customPresets": [], "routes": [], "texturePlan": [{"atlas": "demo_01", "grid": [2, 2], "tiles": ["wood_aged", "steel_dark", {"mode": "sprite", "key": "label"}, null]}]}}}, "schema": {"$schema": "https://json-schema.org/draft/2020-12/schema", "title": "Spatial Studio R6.8 · authoring profile", "description": "Authoring subset, not an import gate. Graph, geometry and references require preflight.", "type": "object", "$defs": {"part": {"type": "object", "properties": {"w": {"type": "number", "exclusiveMinimum": 0}, "d": {"type": "number", "exclusiveMinimum": 0}, "h": {"type": "number", "minimum": 0}, "ox": {"type": "number"}, "oy": {"type": "number"}, "oz": {"type": "number"}, "shape": {"type": "string", "minLength": 1, "pattern": "^[^\u003c>\"\\u0000-\\u001f]+$"}, "material": {"type": "string", "minLength": 1, "pattern": "^[^\u003c>\"\\u0000-\\u001f]+$"}, "collision": {"type": "boolean"}}, "required": ["w", "d", "h"]}, "cam": {"type": "object", "properties": {"yaw": {"type": "number"}, "pitch": {"type": "number"}, "targetX": {"type": "number"}, "targetY": {"type": "number"}, "targetZ": {"type": "number"}, "fov": {"type": "number"}, "fpvPitch": {"type": "number"}, "fpvYaw": {"type": "number"}, "fpvFov": {"type": "number"}, "dist": {"type": "number", "exclusiveMinimum": 0}, "fpvNodeId": {"anyOf": [{"type": "string", "minLength": 1, "pattern": "^[^\u003c>\"\\u0000-\\u001f]+$"}, {"type": "null"}]}}, "required": []}, "item": {"type": "object", "properties": {"x": {"type": "number"}, "y": {"type": "number"}, "z": {"type": "number"}, "yaw": {"type": "number"}, "id": {"type": "string", "minLength": 1, "pattern": "^[^\u003c>\"\\u0000-\\u001f]+$"}, "name": {"type": "string"}, "floorId": {"type": "string", "minLength": 1, "pattern": "^[^\u003c>\"\\u0000-\\u001f]+$"}, "worldState": {"enum": ["both", "surface", "inner"]}, "w": {"type": "number", "exclusiveMinimum": 0}, "d": {"type": "number", "exclusiveMinimum": 0}, "h": {"type": "number", "exclusiveMinimum": 0}, "shape": {"type": "string", "minLength": 1, "pattern": "^[^\u003c>\"\\u0000-\\u001f]+$"}, "category": {"type": "string", "minLength": 1, "pattern": "^[^\u003c>\"\\u0000-\\u001f]+$"}, "material": {"type": "string", "minLength": 1, "pattern": "^[^\u003c>\"\\u0000-\\u001f]+$"}, "parts": {"type": "array", "items": {"$ref": "#/$defs/part"}}, "collisionParts": {"type": "array", "items": {"$ref": "#/$defs/part"}}, "collision": {"type": "boolean"}, "objKey": {"type": "string", "minLength": 1, "pattern": "^[^\u003c>\"\\u0000-\\u001f]+$"}, "viewRole": {"enum": ["roof", "ceiling", "structure"]}}, "required": ["id", "x", "y", "w", "d", "h"], "allOf": [{"if": {"type": "object", "properties": {"shape": {"const": "recipe"}}, "required": ["shape"]}, "then": {"required": ["parts"]}}, {"if": {"type": "object", "properties": {"shape": {"const": "obj"}}, "required": ["shape"]}, "then": {"required": ["objKey"]}}]}, "ground": {"type": "object", "properties": {"x": {"type": "number"}, "y": {"type": "number"}, "z": {"type": "number"}, "yaw": {"type": "number"}, "id": {"type": "string", "minLength": 1, "pattern": "^[^\u003c>\"\\u0000-\\u001f]+$"}, "name": {"type": "string"}, "floorId": {"type": "string", "minLength": 1, "pattern": "^[^\u003c>\"\\u0000-\\u001f]+$"}, "worldState": {"enum": ["both", "surface", "inner"]}, "w": {"type": "number", "exclusiveMinimum": 0}, "d": {"type": "number", "exclusiveMinimum": 0}, "h": {"type": "number", "minimum": 0}, "material": {"type": "string", "minLength": 1, "pattern": "^[^\u003c>\"\\u0000-\\u001f]+$"}, "reachable": {"type": "boolean"}, "blockWalk": {"type": "boolean"}}, "required": ["id", "x", "y", "w", "d"]}, "node": {"type": "object", "properties": {"x": {"type": "number"}, "y": {"type": "number"}, "z": {"type": "number"}, "yaw": {"type": "number"}, "id": {"type": "string", "minLength": 1, "pattern": "^[^\u003c>\"\\u0000-\\u001f]+$"}, "name": {"type": "string"}, "floorId": {"type": "string", "minLength": 1, "pattern": "^[^\u003c>\"\\u0000-\\u001f]+$"}, "worldState": {"enum": ["both", "surface", "inner"]}, "innerDisabled": {"type": "boolean"}}, "required": ["id", "x", "y"]}, "door": {"type": "object", "properties": {"x": {"type": "number"}, "y": {"type": "number"}, "z": {"type": "number"}, "yaw": {"type": "number"}, "id": {"type": "string", "minLength": 1, "pattern": "^[^\u003c>\"\\u0000-\\u001f]+$"}, "name": {"type": "string"}, "floorId": {"type": "string", "minLength": 1, "pattern": "^[^\u003c>\"\\u0000-\\u001f]+$"}, "worldState": {"enum": ["both", "surface", "inner"]}, "x1": {"type": "number"}, "y1": {"type": "number"}, "x2": {"type": "number"}, "y2": {"type": "number"}, "h": {"type": "number"}, "orient": {"enum": ["EW", "NS"]}, "dir": {"enum": [1, -1]}, "ignoreIds": {"type": "array", "items": {"type": "string", "minLength": 1, "pattern": "^[^\u003c>\"\\u0000-\\u001f]+$"}}}, "required": ["id", "orient"], "oneOf": [{"type": "object", "properties": {"orient": {"const": "EW"}}, "required": ["y", "x1", "x2"]}, {"type": "object", "properties": {"orient": {"const": "NS"}}, "required": ["x", "y1", "y2"]}]}, "scene": {"type": "object", "properties": {"items": {"type": "array", "items": {"$ref": "#/$defs/item"}}, "grounds": {"type": "array", "items": {"$ref": "#/$defs/ground"}}, "doors": {"type": "array", "items": {"$ref": "#/$defs/door"}}, "nodes": {"type": "array", "items": {"$ref": "#/$defs/node"}}, "roomMeta": {"type": "object"}, "frameNotes": {"type": "object"}, "explorer": {"type": "object"}, "boundary": {"type": "object"}, "openingSpec": {"type": "object"}, "lighting54": {"type": "object"}, "mapping": {"type": "object"}, "importedObjs": {"type": "object"}, "floors": {"type": "array", "items": {"type": "object", "properties": {"id": {"type": "string", "minLength": 1, "pattern": "^[^\u003c>\"\\u0000-\\u001f]+$"}, "baseZ": {"type": "number"}, "height": {"type": "number", "exclusiveMinimum": 0}, "mode": {"enum": ["solid", "hidden", "translucent"]}}, "required": ["id", "baseZ", "height"]}}, "activeFloorId": {"type": "string", "minLength": 1, "pattern": "^[^\u003c>\"\\u0000-\\u001f]+$"}, "soloFloorId": {"type": ["string", "null"]}, "canvasBounds": {"type": "object", "properties": {"minX": {"type": "number"}, "minY": {"type": "number"}, "maxX": {"type": "number"}, "maxY": {"type": "number"}}, "required": ["minX", "minY", "maxX", "maxY"]}, "groups": {"type": "array", "items": {"type": "object", "properties": {"memberIds": {"type": "array", "items": {"type": "string", "minLength": 1, "pattern": "^[^\u003c>\"\\u0000-\\u001f]+$"}}}, "required": ["memberIds"]}}, "routes": {"type": "array", "items": {"type": "object", "properties": {"from": {"type": "string", "minLength": 1, "pattern": "^[^\u003c>\"\\u0000-\\u001f]+$"}, "to": {"type": "string", "minLength": 1, "pattern": "^[^\u003c>\"\\u0000-\\u001f]+$"}, "via": {"type": "array", "items": {"type": "object", "properties": {"x": {"type": "number"}, "y": {"type": "number"}, "z": {"type": "number"}, "yaw": {"type": "number"}}, "required": ["x", "y"]}}}, "required": ["from", "to", "via"]}}, "cameraBookmarks": {"type": "array", "items": {"type": "object", "properties": {"cam": {"$ref": "#/$defs/cam"}, "id": {"type": "string", "minLength": 1, "pattern": "^[^\u003c>\"\\u0000-\\u001f]+$"}}, "required": ["cam"]}}, "customPresets": {"type": "array", "items": {}}, "texturePlan": {"type": "array", "items": {"type": "object", "properties": {"atlas": {"type": "string", "pattern": "^[a-zA-Z0-9_-]+$"}, "grid": {"type": "array", "items": {"type": "integer", "minimum": 1, "maximum": 4}, "minItems": 2, "maxItems": 2}, "tiles": {"type": "array", "items": {"anyOf": [{"type": "null"}, {"type": "string", "minLength": 1, "pattern": "^[^\u003c>\"\\u0000-\\u001f]+$"}, {"type": "object", "properties": {"key": {"type": "string", "minLength": 1, "pattern": "^[^\u003c>\"\\u0000-\\u001f]+$"}, "mode": {"enum": ["material", "sprite"]}}, "required": ["key"]}]}}}, "required": ["atlas", "grid", "tiles"]}}}, "required": ["items"]}, "state": {"type": "object", "properties": {"id": {"type": "string", "minLength": 1, "pattern": "^[^\u003c>\"\\u0000-\\u001f]+$", "not": {"anyOf": [{"const": "base"}, {"pattern": ":"}]}}, "name": {"type": "string", "minLength": 1, "pattern": "^[^\u003c>\"\\u0000-\\u001f]+$"}, "parent": {"type": "string", "minLength": 1, "pattern": "^[^\u003c>\"\\u0000-\\u001f]+$"}, "detachedBase": {"$ref": "#/$defs/scene"}, "overrides": {"type": "object", "properties": {"items": {"type": "object", "additionalProperties": {"type": ["object", "null"]}}, "doors": {"type": "object", "additionalProperties": {"type": ["object", "null"]}}, "grounds": {"type": "object", "additionalProperties": {"type": ["object", "null"]}}, "nodes": {"type": "object", "additionalProperties": {"type": ["object", "null"]}}}, "required": []}}, "required": ["id"]}}, "properties": {"scene": {"$ref": "#/$defs/scene"}, "baseScene": {"$ref": "#/$defs/scene"}, "states": {"type": "array", "items": {"$ref": "#/$defs/state"}, "minItems": 1}, "currentState": {"type": "string", "minLength": 1, "pattern": "^[^\u003c>\"\\u0000-\\u001f]+$"}, "cam3d": {"$ref": "#/$defs/cam"}, "cam2d": {"type": "object", "properties": {"zoom": {"type": "number", "exclusiveMinimum": 0}}, "required": []}}, "anyOf": [{"required": ["scene"]}, {"required": ["baseScene", "states"]}, {"$ref": "#/$defs/scene"}]}, "guide": "# 空间工作台 R6.8 · JSON 接口与兼容指南\n\n**独立候选版｜供布局设计、AI 生成与交接使用｜不改变项目验收规则**\n\n## R6.8 的输入变化\n\n新稿对物件高度 h 和楼层高度 height 使用有限正数，楼层 baseZ 为有限数。旧档缺少物件高度时，给出 1 m 占位并要求确认，优先根据原始设计补真值。已明确的 0、负值、文本高度会阻断。完整描述存在的物件后，状态里仍可仅覆盖一个属性。多层缺标高或层高不猜测，需补齐。单层缺失时预览 F1 默认基准 0 m、层高 4 m。\n\n场景名菜单内有两种 AI 交接。当前状态保留 workbench_ai_handoff/v3.2。全部状态使用新增的 workbench_multi_handoff/v1，含 baseScene、states、currentState、当前快照及当前态体检摘要。全部状态包从轻量布局生成，贴图、素材原图及外部扩展数据请另行核对。恢复完整项目优先使用完整备份。\n\n## 空间查看与结构约定\n\n**入口**　先导入工程，右上角「设置 → 空间查看」始终适用于布局编辑。也可从画布视图工具、左侧楼层图标或场景大纲进入。面板可独立滚动。调整仅用于当前工作台查看，未写入房间 JSON。\n\n- **透视与正交** 切换镜头投影。墙体透视和顶棚显示是另外两项。完整建筑显示所有层并恢复实体顶棚与墙体，清除临时控制。恢复默认查看重新启用自动揭顶和前墙透视，遵循原工程楼层显示。它们均保留投影和镜头位置。\n- **楼层** 按单层设置实体、半透明或隐藏。独显某层会暂时隔离其他层，再点取消可恢复原组合。独显不改变工程的 activeFloorId。半透明物件、墙面和楼板让鼠标点选穿透，需要编辑它们时可从大纲选择或切回实体。\n- **自动揭顶** 镜头降到独立顶棚下方时显示顶棚。相机在顶棚底面上方且朝下时，编辑视图不绘制这块顶棚，平面视图自动略去。可改为隐藏、半透明或实体。透明度滑杆同时调整墙体与顶棚，不控制楼层透明度。\n- **识别优先级** 单件编辑显示优先。可在大纲选中物件，在检查器的「编辑器显示」中选择标为顶棚、强制实体、半透明或隐藏。单件调整可在「顶棚与临时调整」中取消。新稿可为独立顶板的 items 实体指定可选字段 `viewRole`，值 `ceiling` 或 `roof` 表示顶盖，`structure` 表示排除自动识别。它只影响查看，不能代替 collision、floorId、worldState 等真实属性。\n- **旧档识别** 未指定时，按物件名称或 ID 中的顶棚、天花、吊顶、屋顶、roof、ceiling 等及尺寸筛选。相对楼层 z 至少 1.6 m、面积至少 1.5 m²、厚度不超过短边的一半。对一体式 gable_factory 或配方中的局部屋面，建议用水平剖切。切勿把整个建筑标为顶棚，除非确实希望整体隐藏。\n- **水平剖切** 在 3D 主视图用滑杆或数值框指定世界高度，切掉其上的片元和拾取点。1.20、1.65、2.40 m 快捷值相对独显层或当前编辑层。剖切不生成填充截面，不切割实体，不改平面图、碰撞和体检数据。\n- **记住查看设置** 暂存本次工程的楼层、投影、墙体、顶棚、临时隐藏与剖切设置，供一键恢复。切换场景状态时沿用同一组按 ID 映射的查看设置。重载工程或刷新页面会清除这份临时记录。\n- **探索** 自动使用真实结构与透视镜头，退出后恢复编辑时的查看方式。遮挡调整不应视为拆除屋顶、打开门扇或关闭物理碰撞。照明预览保留原遮挡投影，室内较暗时可切换白模或材质预览查看细节。\n\n## 1. 先选对文件\n\n| 任务 | 文件与入口 | 保留内容 |\n|---|---|---|\n| 首次生成 | 空白页「接口说明与 JSON 模板」或左上角场景名 → 接口与模板 | 下载示例、说明、生成用 Schema 和当前组件目录。不会载入示例 |\n| 修改既有场景 | 以原 JSON 为准。维持未修改 ID、未知字段、状态数量和层级 | 不要用示例覆盖原布局 |\n| 预检 | 导入布局或把单个工程 JSON 拖到画布。查看阻断、需核对、补全与修复、提示 | 取消保留当前工程。报告可下载或复制，可在场景名菜单重新查看已导入文件的报告 |\n| 兼容转换 | 导入前选择「另存兼容副本」 | 下载预处理后的副本，不改变当前工程。子状态的动态引用清理在状态求值时执行，不会把差异补丁永久展开 |\n| 继续编辑 | 保存 → 轻量存档 | 包含布局和状态，图片数据用完整备份保存 |\n| 跨设备交接 | 保存 → 完整备份 | 优先保留场景、状态、画风和贴图。仍需重开验收 |\n| 取回输入 | 工程核对 → 下载原件 | 原始字节，不含本次兼容修复和编辑 |\n\n报告可能出现文件名、物件 ID、场景名称和报错片段，发给其他协作者前检查接收范围。工具本身不代发。\n\n## 2. 四份可下载示例\n\n| 文件名 | 内容 | 复核动作 |\n|---|---|---|\n| `01_minimal.json` | 最小空工程，只有工程外壳与 `items: []` | 预检可看到默认值，空画布属预期 |\n| `02_layout.json` | 单层地坪、两段墙、门楣、门洞、两个节点、一条路线和一个机位 | 查看 A 到 B 的路线及 x=6 的开口 |\n| `03_states.json` | 三状态继承、新增、移位、局部移除 | 开放时 unit.y=2，移位后 y=5 并增加 marker，通行时 y=5、关闭 unit 碰撞且 marker 消失 |\n| `04_recipe.json` | 一张五子件桌、独立碰撞盒、装饰牌及 2×2 清单 | 切换到贴图查看 demo_01，未附图片，缺图提示符合预期 |\n\n## 3. AI 生成规范与兼容读取\n\n`R68_Layout.schema.json` 是 JSON Schema 2020-12 的**新布局结构子集**。允许保留扩展字段。它检查数据类型和部分条件字段，不执行状态合并、跨表引用、完整几何和验收。现有文件先经工具预检，不用新模板倒推旧档是否无效。标准 JSON 禁止注释、尾随逗号和非有限数。\n\n| 级别 | 内容 |\n|---|---|\n| 必须 | 原始布局为对象，包含 `items` 数组，可以为空。物件与地坪提供有效 id、有限 x/y、正 w/d。新建物件 h 必填正数。新建楼层显式给出 baseZ 和正数 height。节点有 id、x/y |\n| 条件必填 | 门洞方向与端点、配方 parts、外网格 objKey 和资源、书签 cam、路线两端与 via。状态补丁使用四类 ID 字典 |\n| 推荐 | 房间元信息、有效画布、楼层、地坪材质、楼层归属、明确碰撞设置。应主动给出，尤其在多楼层工程中 |\n| 可选 | 机位、分组、贴图计划、路径、探索参数、边界、照明及画风。不使用就省略 |\n| 历史兼容 | 旧双态枚举、旧外壳和已识别的交接包别名。勿强制改版本号 |\n| 项目验收 | 单独核对设计要求。读档通过不代表实际可通行或项目验收合格 |\n\n**工程入口**\n\n- 新写单态可直接使用 `{\"schema\":\"universal_room_workbench_project/v3.2\",\"scene\":{\"items\":[]}}`。也能读取裸场景 `{\"items\":[]}`。文件格式版本独立于工作台版本。旧版 `universal_room_workbench_project/v2.2` 保留原件。\n- 多状态使用顶层 `baseScene / states / currentState`。不强求同时提供 `scene`。两者并存时，兼容快照也会预检，最终按基础布局与差异求值。快照和当前状态求值不一致时须确认，优先改 baseScene 或对应 overrides。\n- 完整备份 `scene_backup/v1` 要带 `skin`。R4 精简外壳 `spatial_workbench/r4` 无法无损推回原状态，入口拒绝。\n- `workbench_ai_handoff/v3.2` 可用于当前场景审校。`room_meta / frame_notes / canvas_bounds / camera_bookmarks` 可补足缺失的对应驼峰键。交接摘要不能担保携带全部状态与图像。补丁、皮肤包和独立组件不应从工程入口载入。\n\n## 4. 字段速查\n\n| 对象 | 建议字段与约束 |\n|---|---|\n| roomMeta | 对象。project、room_id、room_name、version 建议用字符串 |\n| canvasBounds | minX \u003c maxX、minY \u003c maxY。另查是否覆盖实际动线 |\n| frameNotes | 对象，常用 title、subtitle、leftTitle、rightTitle、col1、col4。允许省略，传数组会阻断 |\n| floors[] | id、name、baseZ、height、mode。mode 为 solid、hidden 或 translucent。activeFloorId 与非空 soloFloorId 指向已知楼层 |\n| grounds[] | id、name、x、y、z、w、d、h、material、reachable、floorId。纯装饰地面可用 reachable=false、blockWalk=false。颜色不能确定材质键 |\n| items[] | id、name、category、shape、x、y、z、w、d、h、yaw、material 或 color、floorId、collision。category 常用 building、fence、prop、anomaly。形状以当前目录为准 |\n| doors[] | id、name、orient、dir、z、h、floorId 及对应端点。dir 为 1 或 -1。ignoreIds 是 ID 数组 |\n| nodes[] | id、name、x、y、z、floorId，旧 innerDisabled 若给出须为布尔值 |\n| groups[] / routes[] | 组的 memberIds 指向实体。路线 from、to 必须是两个不同的有效节点，via 为点数组，可用 [] |\n| cameraBookmarks[] | id、name、cam。cam 常用 targetX/Y/Z、dist、yaw、pitch、fov，dist > 0。fpvNodeId 可省略或为 null，非空时指向有效节点。外壳 cam2d.zoom 和 cam3d.dist 给出时大于 0 |\n| mapping / texturePlan | mapping 为材质键到 size、angle、u、v 的对象，size ≥ 0.01。texturePlan 为图集数组，结构见第 7 节 |\n| importedObjs | 按 objKey 存放资源。positions、normals 是等长有限数数组，长度为 9 的倍数，并提供 bounds。缺网格可能显示替代外形 |\n| explorer / boundary / lighting54 / openingSpec | 对象。优先保留工作台导出的参数。openingSpec.width、height 表示物理净宽和净高要求 |\n\n四类实体在同一物化场景内 ID 不重复。跨状态沿用同一对象的 ID。推荐英文字母、数字、下划线、短横线。避开原型保留键。楼层与机位各自去重。\n\n## 5. 坐标与碰撞\n\n单位米，X 向东，Y 向南，Z 向上。地坪和物件以**未旋转矩形西北角**存 x、y。中心为 `(x+w/2, y+d/2)`。物件 yaw 用度，0° 朝东，90° 朝南。绕中心旋转，不回写旋转包围盒最小值。节点直接使用点坐标。EW 门写 y、x1、x2，NS 门写 x、y1、y2，端点不能重合。\n\n中心 (10,8)、宽 4、深 2 的物件写 x=8、y=7。旋转 90° 仍写 8、7。仅当单场景的**全部物件与地坪**确实按中心写入时，才选「改按中心换算」。程序从原件重新预检，只减半宽、半深，不移动节点与门线。混用锚点或显式状态工程应先逐项核实，禁止批量猜测。\n\n世界标高为所属楼层 baseZ 加实体 z。地坪 z 为顶面，厚度向下。物件 z 为底面，高度向上。配方子件 ox、oy 相对母体中心，随母体旋转，oz 相对母体底部。楼梯沿局部 +X 上升，另查楼板开口与高端落脚面。\n\n- 探索碰撞看 `collision`、`collisionParts` 与子件。非空独立碰撞盒优先于配方子件。门洞标记不会切开墙。关闭的实体门不可仅为消除告警而禁用碰撞。\n- 旧门线距离检测另读该门的 `ignoreIds`，还会按形状、类别与实体 z 过滤。纯视觉门牌可按实际需要设置 `collision:false`，如仍影响旧门线，再有针对性地排除。不可把门牌的排除规则套到墙和立柱。\n- 物理净宽、净高、角色可通行性、旧门线附近距离分别检查。旧门线按原值小于 0.60 红、0.60 至小于 0.65 黄、至少 0.65 绿。临界值不要只看四舍五入后的显示数。\n- 具体项目可另按主创给定的门侧净空与屋顶规则验收。通用工具不将这两项设为所有工程的读档条件。\n\n## 6. 多状态运算\n\n1. 有显式状态列表时优先使用，不自动增加状态。状态 ID 唯一，不用 base、不含冒号。parent 省略时接 base。父状态须存在，不能自指或成环。currentState 建议写已存在的状态 ID。\n2. 从基础场景按父链依次合并。独立副本的 detachedBase 只接 base，完整快照及 stateSkins 应由工作台维护。未知字段保留原样，不能保证外部扩展在所有导出路径中无损。\n3. 基础布局中四类实体为数组，overrides 中 items、grounds、doors、nodes 按 ID 建对象。已有目标仅写改动字段。新增须给完整实体且内部 id 与字典键一致。\n4. `{\"items\":{\"unit\":{\"y\":5}}}` 改位置。`{\"items\":{\"unit\":null}}` 从本态移除。字段级 `{\"items\":{\"unit\":{\"material\":{\"$remove\":true}}}}` 删除继承的 material。恢复继承要撤掉本态对应覆盖键。routes、parts 等其他数组整体给出。上述片段均为 overrides 内容。\n5. 逐态求值后检查失效引用。移除节点可能让当前状态的路线、机位消失。请核对警告，必要时取消并改原始定义。漏写新增 id、错误目标和父链异常可阻断。\n6. 没有显式列表时，旧 stateNames.inner、lighting54.inner、worldState=inner 或 innerDisabled=true 可触发双态识别。旧 worldState 只用 both、surface、inner。自定义状态名称不能填到旧枚举中。\n\n## 7. 贴图与交接\n\n清单使用 `atlas / grid / tiles`。atlas 仅用英文字母、数字、下划线和短横线，大小写不区分地去重。grid 为 [列,行]，每边 1–4，tiles 按行铺满，空格写 null。材质键和 sprite 目标分开去重。贴片用 `{\"mode\":\"sprite\",\"key\":\"物件ID\"}`，不要使用保留前缀 `__ent_`。图集图片名对应 atlas。清单与图片分开，导入图片再预览应用。\n\n`workbench_skin_pack/v2.2` 为皮肤包。sheets 内使用 id、name、gridX、gridY、dataUrl，格数每边 1–8，与清单的 1–4 不同。另有 matOverrides、shapeSprites、entitySprites、entityMats 及去纸底参数。dePaperTolerance=0 有效。完整移交请保留原图和工作台导出的完整备份。\n\n## 8. 常见故障与验收\n\n| 现象 | 优先处理 |\n|---|---|\n| 报错路径后显示 array → object | 检查是误写数组还是缺少对象。可选项不使用时省略 |\n| 机位报错 | 将镜头参数放在 cam 内。合法平铺参数含 dist 时可预览转换 |\n| 整体偏移 | 检查中心与西北角，注意是否把 baseZ 加了两次 |\n| 部分状态丢物件 | 看逐态统计、父级、覆盖目标 ID、移除项，先核对原件 |\n| 导入正常但模型或贴图不正确 | 对照组件目录、objKey、材质键、图集格位与清单，检查是否出现替代形状 |\n\n交付前保存完整备份，在新窗口重新导入。逐态核对物件、门洞、节点、贴图、碰撞和路线。报告只记录导入时的结果，之后的编辑需重新核对。\n"},dlg=document.createElement('dialog');
+ const t=tr6,data={"examples": {"01_minimal.json": {"schema": "universal_room_workbench_project/v4.0", "scene": {"items": []}}, "02_layout.json": {"schema": "universal_room_workbench_project/v4.0", "scene": {"items": [{"id": "Wall_N", "name": "Wall_N", "x": 5.9, "y": 0, "z": 0, "w": 0.2, "d": 3, "h": 3, "shape": "building_box", "category": "building", "material": "steel_dark", "yaw": 0, "floorId": "F1", "collision": true, "worldState": "both"}, {"id": "Wall_S", "name": "Wall_S", "x": 5.9, "y": 5, "z": 0, "w": 0.2, "d": 3, "h": 3, "shape": "building_box", "category": "building", "material": "steel_dark", "yaw": 0, "floorId": "F1", "collision": true, "worldState": "both"}, {"id": "Lintel", "name": "Lintel", "x": 5.9, "y": 3, "z": 2.4, "w": 0.2, "d": 2, "h": 0.6, "shape": "building_box", "category": "building", "material": "steel_dark", "yaw": 0, "floorId": "F1", "collision": true, "worldState": "both"}], "roomMeta": {"project": "JSON Lab", "room_id": "DEMO", "room_name": "门洞与路径", "version": "1"}, "canvasBounds": {"minX": -1, "maxX": 13, "minY": -1, "maxY": 9}, "floors": [{"id": "F1", "name": "F1", "baseZ": 0, "height": 4, "mode": "solid"}], "activeFloorId": "F1", "grounds": [{"id": "G", "name": "地坪", "floorId": "F1", "x": 0, "y": 0, "z": 0, "w": 12, "d": 8, "h": 0.14, "material": "concrete", "reachable": true}], "doors": [{"id": "D", "name": "门洞", "orient": "NS", "x": 6, "y1": 3, "y2": 5, "z": 0, "h": 2.4, "dir": 1, "floorId": "F1", "ignoreIds": []}], "nodes": [{"id": "A", "name": "A", "x": 2, "y": 4, "z": 0, "floorId": "F1", "innerDisabled": false}, {"id": "B", "name": "B", "x": 10, "y": 4, "z": 0, "floorId": "F1", "innerDisabled": false}], "groups": [], "cameraBookmarks": [{"id": "C1", "name": "Overview", "cam": {"targetX": 6, "targetY": 1, "targetZ": 4, "dist": 14, "yaw": 0.8, "pitch": 0.7, "fov": 55}}], "customPresets": [], "routes": [{"from": "A", "to": "B", "via": [{"x": 6, "y": 4}]}]}}, "03_states.json": {"stateVersion": 1, "baseScene": {"items": [{"id": "unit", "name": "unit", "x": 3, "y": 2, "z": 0, "w": 2, "d": 1, "h": 1, "shape": "box", "category": "prop", "material": "steel_dark", "yaw": 0, "floorId": "F1", "collision": true, "worldState": "both"}], "roomMeta": {"project": "JSON Lab", "room_id": "DEMO", "room_name": "继承与局部移除", "version": "1"}, "canvasBounds": {"minX": -1, "maxX": 13, "minY": -1, "maxY": 9}, "floors": [{"id": "F1", "name": "F1", "baseZ": 0, "height": 4, "mode": "solid"}], "activeFloorId": "F1", "grounds": [{"id": "G", "name": "地坪", "floorId": "F1", "x": 0, "y": 0, "z": 0, "w": 12, "d": 8, "h": 0.14, "material": "concrete", "reachable": true}], "doors": [], "nodes": [], "groups": [], "cameraBookmarks": [], "customPresets": [], "routes": []}, "currentState": "open", "states": [{"id": "open", "name": "开放", "parent": "base", "overrides": {}}, {"id": "move", "name": "移位", "parent": "open", "overrides": {"items": {"unit": {"y": 5}, "marker": {"id": "marker", "name": "marker", "x": 8, "y": 2, "z": 0, "w": 1, "d": 1, "h": 0.55, "shape": "box", "category": "prop", "material": "steel_dark", "yaw": 0, "floorId": "F1", "collision": true, "worldState": "both"}}}}, {"id": "walk", "name": "通行", "parent": "move", "overrides": {"items": {"unit": {"collision": false}, "marker": null}}}]}, "04_recipe.json": {"schema": "universal_room_workbench_project/v4.0", "scene": {"items": [{"id": "table", "name": "table", "x": 5, "y": 3, "z": 0, "w": 2, "d": 1, "h": 1, "shape": "recipe", "category": "prop", "material": "steel_dark", "yaw": 0, "floorId": "F1", "collision": true, "worldState": "both", "parts": [{"name": "台面", "shape": "box", "ox": 0, "oy": 0, "oz": 0.9, "w": 2, "d": 1, "h": 0.1, "material": "wood_aged"}, {"name": "支脚", "shape": "box", "ox": -0.85, "oy": -0.36, "oz": 0, "w": 0.12, "d": 0.12, "h": 0.9, "material": "steel_dark"}, {"name": "支脚", "shape": "box", "ox": -0.85, "oy": 0.36, "oz": 0, "w": 0.12, "d": 0.12, "h": 0.9, "material": "steel_dark"}, {"name": "支脚", "shape": "box", "ox": 0.85, "oy": -0.36, "oz": 0, "w": 0.12, "d": 0.12, "h": 0.9, "material": "steel_dark"}, {"name": "支脚", "shape": "box", "ox": 0.85, "oy": 0.36, "oz": 0, "w": 0.12, "d": 0.12, "h": 0.9, "material": "steel_dark"}], "collisionParts": [{"shape": "box", "ox": 0, "oy": 0, "oz": 0, "w": 2, "d": 1, "h": 1}]}, {"id": "label", "name": "label", "x": 5.5, "y": 3.4, "z": 1, "w": 1, "d": 0.2, "h": 0.06, "shape": "box", "category": "prop", "material": "steel_dark", "yaw": 0, "floorId": "F1", "collision": false, "worldState": "both"}], "roomMeta": {"project": "JSON Lab", "room_id": "DEMO", "room_name": "配方与图集", "version": "1"}, "canvasBounds": {"minX": -1, "maxX": 13, "minY": -1, "maxY": 9}, "floors": [{"id": "F1", "name": "F1", "baseZ": 0, "height": 4, "mode": "solid"}], "activeFloorId": "F1", "grounds": [{"id": "G", "name": "地坪", "floorId": "F1", "x": 0, "y": 0, "z": 0, "w": 12, "d": 8, "h": 0.14, "material": "concrete", "reachable": true}], "doors": [], "nodes": [], "groups": [], "cameraBookmarks": [], "customPresets": [], "routes": [], "texturePlan": [{"atlas": "demo_01", "grid": [2, 2], "tiles": ["wood_aged", "steel_dark", {"mode": "sprite", "key": "label"}, null]}]}}}, "schema": {"$schema": "https://json-schema.org/draft/2020-12/schema", "title": "Spatial Studio R7.1.2 · authoring profile", "description": "Authoring subset, not an import gate. Graph, geometry and references require preflight.", "type": "object", "$defs": {"part": {"type": "object", "properties": {"w": {"type": "number", "exclusiveMinimum": 0}, "d": {"type": "number", "exclusiveMinimum": 0}, "h": {"type": "number", "minimum": 0}, "ox": {"type": "number"}, "oy": {"type": "number"}, "oz": {"type": "number"}, "shape": {"type": "string", "minLength": 1, "pattern": "^[^<>\"\\u0000-\\u001f]+$"}, "material": {"type": "string", "minLength": 1, "pattern": "^[^<>\"\\u0000-\\u001f]+$"}, "collision": {"type": "boolean"}}, "required": ["w", "d", "h"]}, "cam": {"type": "object", "properties": {"yaw": {"type": "number"}, "pitch": {"type": "number"}, "targetX": {"type": "number"}, "targetY": {"type": "number"}, "targetZ": {"type": "number"}, "fov": {"type": "number"}, "fpvPitch": {"type": "number"}, "fpvYaw": {"type": "number"}, "fpvFov": {"type": "number"}, "dist": {"type": "number", "exclusiveMinimum": 0}, "fpvNodeId": {"anyOf": [{"type": "string", "minLength": 1, "pattern": "^[^<>\"\\u0000-\\u001f]+$"}, {"type": "null"}]}}, "required": []}, "item": {"type": "object", "properties": {"x": {"type": "number"}, "y": {"type": "number"}, "z": {"type": "number"}, "yaw": {"type": "number"}, "id": {"type": "string", "minLength": 1, "pattern": "^[^<>\"\\u0000-\\u001f]+$"}, "name": {"type": "string"}, "floorId": {"type": "string", "minLength": 1, "pattern": "^[^<>\"\\u0000-\\u001f]+$"}, "worldState": {"enum": ["both", "surface", "inner"]}, "w": {"type": "number", "exclusiveMinimum": 0}, "d": {"type": "number", "exclusiveMinimum": 0}, "h": {"type": "number", "exclusiveMinimum": 0}, "shape": {"type": "string", "minLength": 1, "pattern": "^[^<>\"\\u0000-\\u001f]+$"}, "category": {"type": "string", "minLength": 1, "pattern": "^[^<>\"\\u0000-\\u001f]+$"}, "material": {"type": "string", "minLength": 1, "pattern": "^[^<>\"\\u0000-\\u001f]+$"}, "parts": {"type": "array", "items": {"$ref": "#/$defs/part"}}, "collisionParts": {"type": "array", "items": {"$ref": "#/$defs/part"}}, "collision": {"type": "boolean"}, "objKey": {"type": "string", "minLength": 1, "pattern": "^[^<>\"\\u0000-\\u001f]+$"}, "viewRole": {"enum": ["roof", "ceiling", "structure"]}}, "required": ["id", "x", "y", "w", "d", "h"], "allOf": [{"if": {"type": "object", "properties": {"shape": {"const": "recipe"}}, "required": ["shape"]}, "then": {"required": ["parts"]}}, {"if": {"type": "object", "properties": {"shape": {"const": "obj"}}, "required": ["shape"]}, "then": {"required": ["objKey"]}}]}, "ground": {"type": "object", "properties": {"x": {"type": "number"}, "y": {"type": "number"}, "z": {"type": "number"}, "yaw": {"type": "number"}, "id": {"type": "string", "minLength": 1, "pattern": "^[^<>\"\\u0000-\\u001f]+$"}, "name": {"type": "string"}, "floorId": {"type": "string", "minLength": 1, "pattern": "^[^<>\"\\u0000-\\u001f]+$"}, "worldState": {"enum": ["both", "surface", "inner"]}, "w": {"type": "number", "exclusiveMinimum": 0}, "d": {"type": "number", "exclusiveMinimum": 0}, "h": {"type": "number", "minimum": 0}, "material": {"type": "string", "minLength": 1, "pattern": "^[^<>\"\\u0000-\\u001f]+$"}, "reachable": {"type": "boolean"}, "blockWalk": {"type": "boolean"}}, "required": ["id", "x", "y", "w", "d"]}, "node": {"type": "object", "properties": {"x": {"type": "number"}, "y": {"type": "number"}, "z": {"type": "number"}, "yaw": {"type": "number"}, "id": {"type": "string", "minLength": 1, "pattern": "^[^<>\"\\u0000-\\u001f]+$"}, "name": {"type": "string"}, "floorId": {"type": "string", "minLength": 1, "pattern": "^[^<>\"\\u0000-\\u001f]+$"}, "worldState": {"enum": ["both", "surface", "inner"]}, "innerDisabled": {"type": "boolean"}}, "required": ["id", "x", "y"]}, "door": {"type": "object", "properties": {"x": {"type": "number"}, "y": {"type": "number"}, "z": {"type": "number"}, "yaw": {"type": "number"}, "id": {"type": "string", "minLength": 1, "pattern": "^[^<>\"\\u0000-\\u001f]+$"}, "name": {"type": "string"}, "floorId": {"type": "string", "minLength": 1, "pattern": "^[^<>\"\\u0000-\\u001f]+$"}, "worldState": {"enum": ["both", "surface", "inner"]}, "x1": {"type": "number"}, "y1": {"type": "number"}, "x2": {"type": "number"}, "y2": {"type": "number"}, "h": {"type": "number"}, "orient": {"enum": ["EW", "NS"]}, "dir": {"enum": [1, -1]}, "ignoreIds": {"type": "array", "items": {"type": "string", "minLength": 1, "pattern": "^[^<>\"\\u0000-\\u001f]+$"}}}, "required": ["id", "orient"], "oneOf": [{"type": "object", "properties": {"orient": {"const": "EW"}}, "required": ["y", "x1", "x2"]}, {"type": "object", "properties": {"orient": {"const": "NS"}}, "required": ["x", "y1", "y2"]}]}, "scene": {"type": "object", "properties": {"items": {"type": "array", "items": {"$ref": "#/$defs/item"}}, "grounds": {"type": "array", "items": {"$ref": "#/$defs/ground"}}, "doors": {"type": "array", "items": {"$ref": "#/$defs/door"}}, "nodes": {"type": "array", "items": {"$ref": "#/$defs/node"}}, "roomMeta": {"type": "object"}, "frameNotes": {"type": "object"}, "explorer": {"type": "object"}, "boundary": {"type": "object"}, "openingSpec": {"type": "object"}, "lighting54": {"type": "object"}, "mapping": {"type": "object"}, "importedObjs": {"type": "object"}, "floors": {"type": "array", "items": {"type": "object", "properties": {"id": {"type": "string", "minLength": 1, "pattern": "^[^<>\"\\u0000-\\u001f]+$"}, "baseZ": {"type": "number"}, "height": {"type": "number", "exclusiveMinimum": 0}, "mode": {"enum": ["solid", "hidden", "translucent"]}}, "required": ["id", "baseZ", "height"]}}, "activeFloorId": {"type": "string", "minLength": 1, "pattern": "^[^<>\"\\u0000-\\u001f]+$"}, "soloFloorId": {"type": ["string", "null"]}, "canvasBounds": {"type": "object", "properties": {"minX": {"type": "number"}, "minY": {"type": "number"}, "maxX": {"type": "number"}, "maxY": {"type": "number"}}, "required": ["minX", "minY", "maxX", "maxY"]}, "groups": {"type": "array", "items": {"type": "object", "properties": {"memberIds": {"type": "array", "items": {"type": "string", "minLength": 1, "pattern": "^[^<>\"\\u0000-\\u001f]+$"}}}, "required": ["memberIds"]}}, "routes": {"type": "array", "items": {"type": "object", "properties": {"from": {"type": "string", "minLength": 1, "pattern": "^[^<>\"\\u0000-\\u001f]+$"}, "to": {"type": "string", "minLength": 1, "pattern": "^[^<>\"\\u0000-\\u001f]+$"}, "via": {"type": "array", "items": {"type": "object", "properties": {"x": {"type": "number"}, "y": {"type": "number"}, "z": {"type": "number"}, "yaw": {"type": "number"}}, "required": ["x", "y"]}}}, "required": ["from", "to", "via"]}}, "cameraBookmarks": {"type": "array", "items": {"type": "object", "properties": {"cam": {"$ref": "#/$defs/cam"}, "id": {"type": "string", "minLength": 1, "pattern": "^[^<>\"\\u0000-\\u001f]+$"}}, "required": ["cam"]}}, "customPresets": {"type": "array", "items": {}}, "texturePlan": {"type": "array", "items": {"type": "object", "properties": {"atlas": {"type": "string", "pattern": "^[a-zA-Z0-9_-]+$"}, "grid": {"type": "array", "items": {"type": "integer", "minimum": 1, "maximum": 4}, "minItems": 2, "maxItems": 2}, "tiles": {"type": "array", "items": {"anyOf": [{"type": "null"}, {"type": "string", "minLength": 1, "pattern": "^[^<>\"\\u0000-\\u001f]+$"}, {"type": "object", "properties": {"key": {"type": "string", "minLength": 1, "pattern": "^[^<>\"\\u0000-\\u001f]+$"}, "mode": {"enum": ["material", "sprite"]}}, "required": ["key"]}]}}}, "required": ["atlas", "grid", "tiles"]}}}, "required": ["items"]}, "state": {"type": "object", "properties": {"id": {"type": "string", "minLength": 1, "pattern": "^[^<>\"\\u0000-\\u001f]+$", "not": {"anyOf": [{"const": "base"}, {"pattern": ":"}]}}, "name": {"type": "string", "minLength": 1, "pattern": "^[^<>\"\\u0000-\\u001f]+$"}, "parent": {"type": "string", "minLength": 1, "pattern": "^[^<>\"\\u0000-\\u001f]+$"}, "detachedBase": {"$ref": "#/$defs/scene"}, "overrides": {"type": "object", "properties": {"items": {"type": "object", "additionalProperties": {"type": ["object", "null"]}}, "doors": {"type": "object", "additionalProperties": {"type": ["object", "null"]}}, "grounds": {"type": "object", "additionalProperties": {"type": ["object", "null"]}}, "nodes": {"type": "object", "additionalProperties": {"type": ["object", "null"]}}}, "required": []}}, "required": ["id"]}}, "properties": {"scene": {"$ref": "#/$defs/scene"}, "baseScene": {"$ref": "#/$defs/scene"}, "states": {"type": "array", "items": {"$ref": "#/$defs/state"}, "minItems": 1}, "currentState": {"type": "string", "minLength": 1, "pattern": "^[^<>\"\\u0000-\\u001f]+$"}, "cam3d": {"$ref": "#/$defs/cam"}, "cam2d": {"type": "object", "properties": {"zoom": {"type": "number", "exclusiveMinimum": 0}}, "required": []}}, "anyOf": [{"required": ["scene"]}, {"required": ["baseScene", "states"]}, {"$ref": "#/$defs/scene"}]}, "guide": "# 空间工作台 R7.1.2 · JSON 接口与兼容指南\n\n**独立候选版｜供布局设计、AI 生成与交接使用｜不改变项目验收规则**\n\n## v4.0 编辑工程\n在此工具编写新工程用 universal_room_workbench_project/v4.0。R6.8 的 v3.2 工程与旧 v2.2 可直接预检，无需经过 R7.0。保留原档，另存完整备份并重开。可在工程菜单的「升级核对」比较两份文件。交接与恢复走独立格式，正式恢复请选择完整备份。当前项目是否切换由主创决定。\n可选新模块包含 scene.studio4、items[].interactLink、结构构件 assembly4、collisionParts[].yaw4。后两类优先由工具生成，用 v3.2 兼容副本会丢失扩展信息。Schema 检查基础字段，扩展、状态差分和通行需在工具中实测。门侧检测至少 0.65 m，黄灯不达标。独立顶板写 viewRole，无独立顶板不要求。查看设置不进入布局。\n## 高度与兼容\n\n新稿对物件高度 h 和楼层高度 height 使用有限正数，楼层 baseZ 为有限数。旧档缺少物件高度时，给出 1 m 占位并要求确认，优先根据原始设计补真值。已明确的 0、负值、文本高度会阻断。完整描述存在的物件后，状态里仍可仅覆盖一个属性。多层缺标高或层高不猜测，需补齐。单层缺失时预览 F1 默认基准 0 m、层高 4 m。\n\n场景名菜单内有两种 AI 交接。当前状态保留 workbench_ai_handoff/v3.2。全部状态使用新增的 workbench_multi_handoff/v1，含 baseScene、states、currentState、当前快照及当前态体检摘要。全部状态包从轻量布局生成，贴图、素材原图及外部扩展数据请另行核对。恢复完整项目优先使用完整备份。\n\n## 空间查看与结构约定\n\n**入口**　先导入工程，右上角「设置 → 空间查看」始终适用于布局编辑。也可从画布视图工具、左侧楼层图标或场景大纲进入。面板可独立滚动。调整仅用于当前工作台查看，未写入房间 JSON。\n\n- **透视与正交** 切换镜头投影。墙体透视和顶棚显示是另外两项。完整建筑显示所有层并恢复实体顶棚与墙体，清除临时控制。恢复默认查看重新启用自动揭顶和前墙透视，遵循原工程楼层显示。它们均保留投影和镜头位置。\n- **楼层** 按单层设置实体、半透明或隐藏。独显某层会暂时隔离其他层，再点取消可恢复原组合。独显不改变工程的 activeFloorId。半透明物件、墙面和楼板让鼠标点选穿透，需要编辑它们时可从大纲选择或切回实体。\n- **自动揭顶** 镜头降到独立顶棚下方时显示顶棚。相机在顶棚底面上方且朝下时，编辑视图不绘制这块顶棚，平面视图自动略去。可改为隐藏、半透明或实体。透明度滑杆同时调整墙体与顶棚，不控制楼层透明度。\n- **识别优先级** 单件编辑显示优先。可在大纲选中物件，在检查器的「编辑器显示」中选择标为顶棚、强制实体、半透明或隐藏。单件调整可在「顶棚与临时调整」中取消。新稿可为独立顶板的 items 实体指定可选字段 `viewRole`，值 `ceiling` 或 `roof` 表示顶盖，`structure` 表示排除自动识别。它只影响查看，不能代替 collision、floorId、worldState 等真实属性。\n- **旧档识别** 未指定时，按物件名称或 ID 中的顶棚、天花、吊顶、屋顶、roof、ceiling 等及尺寸筛选。相对楼层 z 至少 1.6 m、面积至少 1.5 m²、厚度不超过短边的一半。对一体式 gable_factory 或配方中的局部屋面，建议用水平剖切。切勿把整个建筑标为顶棚，除非确实希望整体隐藏。\n- **水平剖切** 在 3D 主视图用滑杆或数值框指定世界高度，切掉其上的片元和拾取点。1.20、1.65、2.40 m 快捷值相对独显层或当前编辑层。剖切不生成填充截面，不切割实体，不改平面图、碰撞和体检数据。\n- **记住查看设置** 暂存本次工程的楼层、投影、墙体、顶棚、临时隐藏与剖切设置，供一键恢复。切换场景状态时沿用同一组按 ID 映射的查看设置。重载工程或刷新页面会清除这份临时记录。\n- **探索** 自动使用真实结构与透视镜头，退出后恢复编辑时的查看方式。遮挡调整不应视为拆除屋顶、打开门扇或关闭物理碰撞。照明预览保留原遮挡投影，室内较暗时可切换白模或材质预览查看细节。\n\n## 1. 先选对文件\n\n| 任务 | 文件与入口 | 保留内容 |\n|---|---|---|\n| 首次生成 | 空白页「接口说明与 JSON 模板」或左上角场景名 → 接口与模板 | 下载示例、说明、生成用 Schema 和当前组件目录。不会载入示例 |\n| 修改既有场景 | 以原 JSON 为准。维持未修改 ID、未知字段、状态数量和层级 | 不要用示例覆盖原布局 |\n| 预检 | 导入布局或把单个工程 JSON 拖到画布。查看阻断、需核对、补全与修复、提示 | 取消保留当前工程。报告可下载或复制，可在场景名菜单重新查看已导入文件的报告 |\n| 兼容转换 | 导入前选择「另存兼容副本」 | 下载预处理后的副本，不改变当前工程。子状态的动态引用清理在状态求值时执行，不会把差异补丁永久展开 |\n| 继续编辑 | 保存 → 轻量存档 | 包含布局和状态，图片数据用完整备份保存 |\n| 跨设备交接 | 保存 → 完整备份 | 优先保留场景、状态、画风和贴图。仍需重开验收 |\n| 取回输入 | 工程核对 → 下载原件 | 原始字节，不含本次兼容修复和编辑 |\n\n报告可能出现文件名、物件 ID、场景名称和报错片段，发给其他协作者前检查接收范围。工具本身不代发。\n\n## 2. 四份可下载示例\n\n| 文件名 | 内容 | 复核动作 |\n|---|---|---|\n| `01_minimal.json` | 最小空工程，只有工程外壳与 `items: []` | 预检可看到默认值，空画布属预期 |\n| `02_layout.json` | 单层地坪、两段墙、门楣、门洞、两个节点、一条路线和一个机位 | 查看 A 到 B 的路线及 x=6 的开口 |\n| `03_states.json` | 三状态继承、新增、移位、局部移除 | 开放时 unit.y=2，移位后 y=5 并增加 marker，通行时 y=5、关闭 unit 碰撞且 marker 消失 |\n| `04_recipe.json` | 一张五子件桌、独立碰撞盒、装饰牌及 2×2 清单 | 切换到贴图查看 demo_01，未附图片，缺图提示符合预期 |\n\n## 3. AI 生成规范与兼容读取\n\n`R712_Layout.schema.json` 是 JSON Schema 2020-12 的**新布局结构子集**。允许保留扩展字段。它检查数据类型和部分条件字段，不执行状态合并、跨表引用、完整几何和验收。现有文件先经工具预检，不用新模板倒推旧档是否无效。标准 JSON 禁止注释、尾随逗号和非有限数。\n\n| 级别 | 内容 |\n|---|---|\n| 必须 | 原始布局为对象，包含 `items` 数组，可以为空。物件与地坪提供有效 id、有限 x/y、正 w/d。新建物件 h 必填正数。新建楼层显式给出 baseZ 和正数 height。节点有 id、x/y |\n| 条件必填 | 门洞方向与端点、配方 parts、外网格 objKey 和资源、书签 cam、路线两端与 via。状态补丁使用四类 ID 字典 |\n| 推荐 | 房间元信息、有效画布、楼层、地坪材质、楼层归属、明确碰撞设置。应主动给出，尤其在多楼层工程中 |\n| 可选 | 机位、分组、贴图计划、路径、探索参数、边界、照明及画风。不使用就省略 |\n| 历史兼容 | 旧双态枚举、旧外壳和已识别的交接包别名。勿强制改版本号 |\n| 项目验收 | 单独核对设计要求。读档通过不代表实际可通行或项目验收合格 |\n\n**工程入口**\n\n- 新写单态可直接使用 `{\"schema\":\"universal_room_workbench_project/v4.0\",\"scene\":{\"items\":[]}}`。也能读取裸场景 `{\"items\":[]}`。文件格式版本独立于工作台版本。旧版 `universal_room_workbench_project/v2.2` 保留原件。\n- 多状态使用顶层 `baseScene / states / currentState`。不强求同时提供 `scene`。两者并存时，兼容快照也会预检，最终按基础布局与差异求值。快照和当前状态求值不一致时须确认，优先改 baseScene 或对应 overrides。\n- 完整备份 `scene_backup/v1` 要带 `skin`。R4 精简外壳 `spatial_workbench/r4` 无法无损推回原状态，入口拒绝。\n- `workbench_ai_handoff/v3.2` 可用于当前场景审校。`room_meta / frame_notes / canvas_bounds / camera_bookmarks` 可补足缺失的对应驼峰键。交接摘要不能担保携带全部状态与图像。补丁、皮肤包和独立组件不应从工程入口载入。\n\n## 4. 字段速查\n\n| 对象 | 建议字段与约束 |\n|---|---|\n| roomMeta | 对象。project、room_id、room_name、version 建议用字符串 |\n| canvasBounds | minX < maxX、minY < maxY。另查是否覆盖实际动线 |\n| frameNotes | 对象，常用 title、subtitle、leftTitle、rightTitle、col1、col4。允许省略，传数组会阻断 |\n| floors[] | id、name、baseZ、height、mode。mode 为 solid、hidden 或 translucent。activeFloorId 与非空 soloFloorId 指向已知楼层 |\n| grounds[] | id、name、x、y、z、w、d、h、material、reachable、floorId。纯装饰地面可用 reachable=false、blockWalk=false。颜色不能确定材质键 |\n| items[] | id、name、category、shape、x、y、z、w、d、h、yaw、material 或 color、floorId、collision。category 常用 building、fence、prop、anomaly。形状以当前目录为准 |\n| doors[] | id、name、orient、dir、z、h、floorId 及对应端点。dir 为 1 或 -1。ignoreIds 是 ID 数组 |\n| nodes[] | id、name、x、y、z、floorId，旧 innerDisabled 若给出须为布尔值 |\n| groups[] / routes[] | 组的 memberIds 指向实体。路线 from、to 必须是两个不同的有效节点，via 为点数组，可用 [] |\n| cameraBookmarks[] | id、name、cam。cam 常用 targetX/Y/Z、dist、yaw、pitch、fov，dist > 0。fpvNodeId 可省略或为 null，非空时指向有效节点。外壳 cam2d.zoom 和 cam3d.dist 给出时大于 0 |\n| mapping / texturePlan | mapping 为材质键到 size、angle、u、v 的对象，size ≥ 0.01。texturePlan 为图集数组，结构见第 7 节 |\n| importedObjs | 按 objKey 存放资源。positions、normals 是等长有限数数组，长度为 9 的倍数，并提供 bounds。缺网格可能显示替代外形 |\n| explorer / boundary / lighting54 / openingSpec | 对象。优先保留工作台导出的参数。openingSpec.width、height 表示物理净宽和净高要求 |\n\n四类实体在同一物化场景内 ID 不重复。跨状态沿用同一对象的 ID。推荐英文字母、数字、下划线、短横线。避开原型保留键。楼层与机位各自去重。\n\n## 5. 坐标与碰撞\n\n单位米，X 向东，Y 向南，Z 向上。地坪和物件以**未旋转矩形西北角**存 x、y。中心为 `(x+w/2, y+d/2)`。物件 yaw 用度，0° 朝东，90° 朝南。绕中心旋转，不回写旋转包围盒最小值。节点直接使用点坐标。EW 门写 y、x1、x2，NS 门写 x、y1、y2，端点不能重合。\n\n中心 (10,8)、宽 4、深 2 的物件写 x=8、y=7。旋转 90° 仍写 8、7。仅当单场景的**全部物件与地坪**确实按中心写入时，才选「改按中心换算」。程序从原件重新预检，只减半宽、半深，不移动节点与门线。混用锚点或显式状态工程应先逐项核实，禁止批量猜测。\n\n世界标高为所属楼层 baseZ 加实体 z。地坪 z 为顶面，厚度向下。物件 z 为底面，高度向上。配方子件 ox、oy 相对母体中心，随母体旋转，oz 相对母体底部。楼梯沿局部 +X 上升，另查楼板开口与高端落脚面。\n\n- 探索碰撞看 `collision`、`collisionParts` 与子件。非空独立碰撞盒优先于配方子件。门洞标记不会切开墙。关闭的实体门不可仅为消除告警而禁用碰撞。\n- 旧门线距离检测另读该门的 `ignoreIds`，还会按形状、类别与实体 z 过滤。纯视觉门牌可按实际需要设置 `collision:false`，如仍影响旧门线，再有针对性地排除。不可把门牌的排除规则套到墙和立柱。\n- 物理净宽、净高、角色可通行性、旧门线附近距离分别检查。旧门线按原值小于 0.60 红、0.60 至小于 0.65 黄、至少 0.65 绿。临界值不要只看四舍五入后的显示数。\n- 具体项目可另按主创给定的门侧净空与屋顶规则验收。通用工具不将这两项设为所有工程的读档条件。\n\n## 6. 多状态运算\n\n1. 有显式状态列表时优先使用，不自动增加状态。状态 ID 唯一，不用 base、不含冒号。parent 省略时接 base。父状态须存在，不能自指或成环。currentState 建议写已存在的状态 ID。\n2. 从基础场景按父链依次合并。独立副本的 detachedBase 只接 base，完整快照及 stateSkins 应由工作台维护。未知字段保留原样，不能保证外部扩展在所有导出路径中无损。\n3. 基础布局中四类实体为数组，overrides 中 items、grounds、doors、nodes 按 ID 建对象。已有目标仅写改动字段。新增须给完整实体且内部 id 与字典键一致。\n4. `{\"items\":{\"unit\":{\"y\":5}}}` 改位置。`{\"items\":{\"unit\":null}}` 从本态移除。字段级 `{\"items\":{\"unit\":{\"material\":{\"$remove\":true}}}}` 删除继承的 material。恢复继承要撤掉本态对应覆盖键。routes、parts 等其他数组整体给出。上述片段均为 overrides 内容。\n5. 逐态求值后检查失效引用。移除节点可能让当前状态的路线、机位消失。请核对警告，必要时取消并改原始定义。漏写新增 id、错误目标和父链异常可阻断。\n6. 没有显式列表时，旧 stateNames.inner、lighting54.inner、worldState=inner 或 innerDisabled=true 可触发双态识别。旧 worldState 只用 both、surface、inner。自定义状态名称不能填到旧枚举中。\n\n## 7. 贴图与交接\n\n清单使用 `atlas / grid / tiles`。atlas 仅用英文字母、数字、下划线和短横线，大小写不区分地去重。grid 为 [列,行]，每边 1–4，tiles 按行铺满，空格写 null。材质键和 sprite 目标分开去重。贴片用 `{\"mode\":\"sprite\",\"key\":\"物件ID\"}`，不要使用保留前缀 `__ent_`。图集图片名对应 atlas。清单与图片分开，导入图片再预览应用。\n\n`workbench_skin_pack/v2.2` 为皮肤包。sheets 内使用 id、name、gridX、gridY、dataUrl，格数每边 1–8，与清单的 1–4 不同。另有 matOverrides、shapeSprites、entitySprites、entityMats 及去纸底参数。dePaperTolerance=0 有效。完整移交请保留原图和工作台导出的完整备份。\n\n## 8. 常见故障与验收\n\n| 现象 | 优先处理 |\n|---|---|\n| 报错路径后显示 array → object | 检查是误写数组还是缺少对象。可选项不使用时省略 |\n| 机位报错 | 将镜头参数放在 cam 内。合法平铺参数含 dist 时可预览转换 |\n| 整体偏移 | 检查中心与西北角，注意是否把 baseZ 加了两次 |\n| 部分状态丢物件 | 看逐态统计、父级、覆盖目标 ID、移除项，先核对原件 |\n| 导入正常但模型或贴图不正确 | 对照组件目录、objKey、材质键、图集格位与清单，检查是否出现替代形状 |\n\n交付前保存完整备份，在新窗口重新导入。逐态核对物件、门洞、节点、贴图、碰撞和路线。报告只记录导入时的结果，之后的编辑需重新核对。\n"},dlg=document.createElement('dialog');
  const assets={version:version67,primitives:[...prim51],shapes:[...shapes51],components:asset6.map((a,i)=>({...a,en:assetsEn6[i],ja:assetsJa6[i]})),theme:ACTIVE_THEME.id,materials:Object.fromEntries(Object.entries(ACTIVE_THEME.materials).map(([k,v])=>[k,v.label||k]))};
  const rows=[
- ['R68_JSON_接口说明.md',t('接口说明 · 中文|Interface guide · Chinese|仕様書 · 中国語'),data.guide],
- ['R68_Layout.schema.json',t('生成规范 · JSON Schema|Authoring schema|作成用スキーマ'),data.schema],
- ['R68_Catalog.json',t('组件、形状与当前材质|Components, shapes & materials|部品・形状・マテリアル'),assets],
+ ['R712_JSON_接口说明.md',t('接口说明 · 中文|Interface guide · Chinese|仕様書 · 中国語'),data.guide],
+ ['R712_Layout.schema.json',t('生成规范 · JSON Schema|Authoring schema|作成用スキーマ'),data.schema],
+ ['R712_Catalog.json',t('组件、形状与当前材质|Components, shapes & materials|部品・形状・マテリアル'),assets],
  ...Object.entries(data.examples).map(([key,value],i)=>[key,t(['空白工程|Blank project|空のプロジェクト','门洞与路径|Door & route|開口と経路','三状态继承|State inheritance|状態の継承','组件配方与图集|Recipe & atlas|部品とアトラス'][i]),value])];
  dlg.className='r67';dlg.id='kit67';dlg.setAttribute('aria-label',t('接口与模板|JSON toolkit|JSON ガイド'));
  dlg.innerHTML=`<header><small>${version67}　/　JSON</small><h2>${t('接口与模板|JSON toolkit|JSON ガイド')}</h2><p>${t('模板仅下载，当前场景不会改变。Schema 用于生成新布局，旧档使用导入预检。|Downloads only. Use the schema for new layouts and import review for old files.|ダウンロードのみ。新規作成用スキーマと旧版の読み込み検査は別です。')}</p></header><main>${rows.map(([file,name],i)=>`<article class="line67"><div class="fill67"><b>${name}</b><p>${file}</p></div><button data-get="${i}">${t('下载|Download|保存')}</button></article>`).join('')}</main><footer><small class="fill67">${prim51.size} ${t('基础积木|primitives|基本形状')}　·　${shapes51.size} ${t('形状|shapes|形状')}</small><button autofocus class="primary67">${t('完成|Done|完了')}</button></footer>`;
@@ -9468,9 +9543,9 @@ async function loadFile(file,demo6=false,center67=false){
  const originalBytes=await file.arrayBuffer();
  file=new File([originalBytes],file.name,{type:file.type,lastModified:file.lastModified});
  const original67=JSON.parse((new TextDecoder('utf-8',{fatal:true}).decode(originalBytes)).replace(/^\uFEFF/,''));
- let raw=copy(original67);
+ let raw=copy(original67);if(!demo6)pending70={doc:original67,name:file.name,review};
  if(!object6(raw))fail('请选择工程 JSON 或场景对象');
- if(!demo6){scan67(raw,review,center67);if(review.rows.some(x=>x.level==='error')){await show67(review,false);return}}
+ if(!demo6){if(raw.schema===project51&&!(raw.scene||raw.baseScene&&Array.isArray(raw.states)))fail('v4.0 · scene / baseScene + states');scan67(raw,review,center67);if(review.rows.some(x=>x.level==='error')){await show67(review,false);return}}
  if(raw.schema==='spatial_workbench/r4')fail('这是 R4 简化存档。请使用原始 V2.2 或 V3.x 工程，以免合并双态。');
  let d=raw.scene?copy(raw):raw.baseScene&&Array.isArray(raw.states)?{...copy(raw),scene:copy(raw.baseScene)}:copy(raw),s=d.scene||d;
  if(s===d&&Array.isArray(d.states)){d={...d,scene:s=copy(s)}}
@@ -9668,7 +9743,7 @@ function doorMetrics(d,legacy){
  let p=stand(ns?pos:mid,ns?mid:pos,d.z),why=gapW+1e-6<cfg.margin?'净宽不足':head<-.0001?'净高不足':p.why;
  let spec=APP.scene.openingSpec,standard=spec?(width>=spec.width&&height>=spec.height?'达标':'不达标'):'未设标准';
  let info=(why||'中心可站立')+(approx?' · 近似':'')+'\n净宽 '+m2(width)+' / 高 '+m2(height)+' m · '+standard+'\n单侧余 '+m2(gapW)+' / 头顶余 '+m2(head)+' m\n旧门线附近障碍距离 '+m2(legacy.clearance)+' m（'+({red:'红',yellow:'黄',green:'绿'})[legacy.status]+'）';
- return {...legacy,oldStatus:legacy.status,oldDistance:legacy.clearance,width,height,gapW,head,standard,info,status:why?'red':approx||standard==='不达标'?'yellow':'green'}
+ return {...legacy,projectSidePass:legacy.status==='green',oldStatus:legacy.status,oldDistance:legacy.clearance,width,height,gapW,head,standard,info:info+'\n'+L('门侧 ≥ 0.65 m|Door side ≥ 0.65 m|扉側 ≥ 0.65 m')+(legacy.status==='green'?' ✓':' ×'),status:why?'red':approx||standard==='不达标'?'yellow':'green'}
 }
 function audit32(oldDoors,oldNodes){
  return query(undefined,()=>{
@@ -10022,7 +10097,7 @@ function empty52(){
  if($('blank52'))$('blank52').hidden=!!(s.items.length+s.grounds.length+s.nodes.length+s.doors.length)
 }
 function editable52(o){return o&&!o.locked&&onStage(o)&&APP.scene.items.includes(o)&&!(APP.lockFog&&isFogLikeItem(o))}
-function overlay52(c,vp,w,h,d){
+function overlay52(c,vp,w,h,d){draw70(c,vp,w,h,d);
  handles52=[];
  compass6();if(APP.cam3d.fpvNodeId||live||tool==='tape32'||gizmo6==='select')return;
  const o=APP.selectedIds.length===1&&findEntityById(APP.selectedIds[0])?.obj;
@@ -10062,6 +10137,8 @@ function init52(){
  const handle=e=>{let r=cv.getBoundingClientRect();return handles52.find(t=>t.k==='↻'?Math.abs(Math.hypot(e.clientX-r.left-t.cx,e.clientY-r.top-t.cy)-58)<11:Math.hypot(e.clientX-r.left-t.x,e.clientY-r.top-t.y)<12)};
  cv.addEventListener('mousedown',e=>{
   if(live||drag52||frozen65)return;
+  if(dragBox70&&e.button===0){e.preventDefault();dragBox70(e);return}
+  if(pick70&&e.button===0){e.preventDefault();e.stopImmediatePropagation();pick70(hit(e),e);return}
   e.preventDefault();
   let cam=APP.cam3d,op=cam.fpvNodeId?'fpv':e.button!==0||APP.keysDown.Space?'pan':'orbit';
   let h=op==='orbit'&&handle(e),obj;
@@ -10114,7 +10191,7 @@ function init52(){
  window.addEventListener('mouseup',end);window.addEventListener('blur',end);
  window.addEventListener('keydown',e=>{if(e.key==='Escape'&&drag52){let a=drag52;drag52=null;finish65();hint.textContent=normal;hint.classList.remove('tracking');if(a.obj&&moved)doUndo();else Object.assign(APP.cam3d,a.cam);requestRenderAll()}});
  cv.addEventListener('dblclick',e=>{
-  if(live||tool==='tape32'||APP.cam3d.fpvNodeId)return;
+  if(live||pick70||tool==='tape32'||APP.cam3d.fpvNodeId)return;
   let p=hit(e),o=p&&findEntityById(p.id)?.obj;if(!o)return;
   if(!moved){pickPlace65=null;focus65(o.id);sync6()}
  });
@@ -10246,14 +10323,14 @@ function relocate54(o){
  }
  return null
 }
-function world54(w,from,to){
+function world54(w,from,to){clear71();stopTour70();close70();pose70="walk";
  if(graph6){flush6();selectState6(w);w='surface';let view=cfg.view;cfg=sanitize(APP.scene.explorer||read('global',{}));cfg.view=view;syncCfg()}
  APP.worldState=w;APP.glMeshDirty=true;buildWorld(w);sync53();
  let a=nodes.map(n=>[n.id,n.id]);
  opts($('from3'),a,from);opts($('to3'),a,nodes.find(n=>n.id===to&&n.id!==$('from3').value)?.id||nodes.find(n=>n.id!==$('from3').value)?.id);
  routeLoad();sync54()
 }
-function change54(id){
+function change54(id){clear71();
  if(!live||conflict54||!multi6())return;
  let orig=current6(),target=graph6?(typeof id==='string'?id:slot6(prev6)&&prev6!==orig?prev6:graph6.states.find(s=>s.id!==orig)?.id):orig==='surface'?'inner':'surface';
  if(!target||target===orig)return;
@@ -10272,7 +10349,7 @@ function change54(id){
  $('inspect54').textContent='原位检查';
  $('conflict54').classList.remove('inspect54');sync54();mapDraw()
 }
-function resolve54(which){
+function resolve54(which){clear71();
  let a=conflict54;if(!a)return;
  if(which==='inspect'){
   a.inspect=true;a.event.inspected=true;
@@ -10452,7 +10529,7 @@ function compass6(){
  el.innerHTML=data.map(([a,b,c,t])=>`<path d="M36 36L${36+a*24} ${36+b*24}" stroke="${c}" stroke-width="1.7"/><circle fill="${c}" cx="${36+a*24}" cy="${36+b*24}" r="8"/><text fill="white" x="${36+a*24}" y="${39+a*0+b*24}" text-anchor="middle" font-size="9">${t}</text>`).join('')
 }
 
-// R6.8. Camera-space order throughout this module: east, height, south.
+// R7.1.2. Camera-space order throughout this module: east, height, south.
 // Keep a world-space pivot, with independent framing offsets along screen right/up.
 let geometry65=null, frozen65=false, pending65=false;
 const emptyBox65=()=>[Infinity,Infinity,Infinity,-Infinity,-Infinity,-Infinity];
@@ -10494,7 +10571,7 @@ function axes65(c){
  return [[b,0,-a],[-s*a,t,-s*b],[t*a,s,t*b]]
 }
 function half65(c,d=c.dist){
- return APP.proj3d==='ortho'?Math.max(3.5,d*.44):Math.tan((c.fov||42)*rad/2)*d
+ return APP.proj3d==='ortho'?Math.max(.025,d*.44):Math.tan((c.fov||42)*rad/2)*d
 }
 function size65(){
  let el=$('wrap-3d');return [el.clientWidth||innerWidth,el.clientHeight||innerHeight]
@@ -10521,7 +10598,7 @@ function fitBounds65(c,boxes,p,local=false){
  return d*1.025
 }
 function frame65(g,id=null){
- let c=APP.cam3d,b=g.bits.get(id),p=center65(b||g.box);
+ let c=APP.cam3d,b=g.bits.get(id),p=b?center65(b):center70(g);
  sane65(c);c.fpvNodeId=null;c.orbitId65=b?id:null;c.panR65=c.panU65=0;
  setPoint65(c,p);
  c.dist=fitBounds65(c,b?[b]:g.bits.size?g.bits.values():[g.box],p,!!b);
@@ -10538,32 +10615,19 @@ function focus65(id){
  const g=geo65();if(!g.bits.has(id))return false;
  const p=frame65(g,id);APP.cam2d.cx=p[0];APP.cam2d.cy=p[2];requestRenderAll();return true
 }
-function limit65(c,w,h){
- // In overview, keep the pivot inside the viewport. In close-up allow
- // an off-centre composition, but never pan beyond the actual work area.
- const y=half65(c),x=y*w/Math.max(1,h),g=geometry65;
- const b=g?.bits.get(c.orbitId65)||g?.box,[r,u]=axes65(c);
- const range=(v,t)=>b?Math.max(.86*t,Math.min(2.5*t,.5*(Math.abs(v[0])*(b[3]-b[0])+Math.abs(v[1])*(b[4]-b[1])+Math.abs(v[2])*(b[5]-b[2])))):t*.86;
- const mx=range(r,x),my=range(u,y);
- c.panR65=clamp(Number.isFinite(c.panR65)?c.panR65:0,-mx,mx);
- c.panU65=clamp(Number.isFinite(c.panU65)?c.panU65:0,-my,my)
+function center70(g){
+ const a=APP.scene,f=getFloorById(view68.solo||a.activeFloorId),l=a.grounds.filter(x=>x.reachable!==false&&(!x.floorId||x.floorId===f.id));
+ let p=center65(g.box);
+ if(l.length){
+ let mid=k=>(Math.min(...l.map(o=>o[k]))+Math.max(...l.map(o=>o[k]+o[k==='x'?'w':'d'])))/2;
+ p=[mid('x'),worldZ(l.slice().sort((a,b)=>b.w*b.d-a.w*a.d)[0])+1.65,mid('y')]
+ }return p
 }
-function centerLock65(g,legacy=false){
- let c=APP.cam3d;if(live||c.fpvNodeId)return;
- sane65(c);
- if(c.orbitId65!=null&&!g.bits.has(c.orbitId65)){frame65(g);return}
- let b=g.bits.get(c.orbitId65)||g.box,p=center65(b),maxD=Math.max(300,40*radius65(g.box));
- if(!Number.isFinite(c.dist)||c.dist<=0||c.dist>maxD){frame65(g);return}
- let old=[c.targetX,c.targetY,c.targetZ],v=subV(old,p);
- if(!old.every(Number.isFinite)||Math.hypot(...v)>Math.max(50,5*radius65(g.box))){frame65(g);return}
- if(legacy){
-  // Preserve a valid legacy view without treating its look-at target as the new pivot.
-  const [r,u,n]=axes65(c);
-  c.panR65=dotV(r,v);c.panU65=dotV(u,v);
-  if(APP.proj3d!=='ortho')c.dist+=dotV(n,v);
-  if(c.dist<.5){frame65(g);return}
- }
- setPoint65(c,p);limit65(c,...size65())
+function centerLock65(g){
+ let c=APP.cam3d;if(live||c.fpvNodeId)return;sane65(c);
+ let p=[c.targetX,c.targetY,c.targetZ],r=Math.max(300,40*radius65(g.box));
+ if(!p.every(Number.isFinite)||!(c.dist>0&&c.dist<=r)||Math.hypot(...subV(p,center65(g.box)))>r){frame65(g);return}
+ const [right,up]=axes65(c);setPoint65(c,p.map((v,i)=>v+(c.panR65||0)*right[i]+(c.panU65||0)*up[i]));c.panR65=c.panU65=0
 }
 function adopt65(){
  if(live||APP.cam3d.fpvNodeId)return;
@@ -10578,33 +10642,37 @@ function finish65(){
  if(!pending65||drag52||frozen65||live)return;
  pending65=false;APP.glMeshDirty=true;requestRenderAll()
 }
+function shift70(c,a,x,y,z=0){
+ const [r,u,n]=axes65(a);
+ setPoint65(c,[a.targetX,a.targetY,a.targetZ].map((v,i)=>v+r[i]*x+u[i]*y+n[i]*z));
+ c.panR65=c.panU65=0;c.orbitId65=null
+}
 function pan65(c,start,dx,dy,el){
  let k=2*half65(start)/Math.max(1,el.clientHeight);
- c.panR65=(start.panR65||0)-dx*k;c.panU65=(start.panU65||0)+dy*k;
- limit65(c,el.clientWidth,el.clientHeight)
+ shift70(c,start,-dx*k,dy*k);
+ const g=geometry65;if(!g)return;
+ let dv=subV([c.targetX,c.targetY,c.targetZ],center65(g.box)),a=axes65(c);
+ if(Math.abs(dotV(dv,a[0]))>radius65(g.box)+half65(c)*el.clientWidth/el.clientHeight||Math.abs(dotV(dv,a[1]))>radius65(g.box)+half65(c))showToast(tr6('Home 恢复全景|Home to fit scene|Home で全景'))
 }
 function zoom65(c,e,el,step){
- // Difference of the two view-plane extents fixes the pixel under
- // the cursor at any scene depth. No intersection with the horizon.
- let rect=el.getBoundingClientRect();if(rect.height<1||rect.width<1)return;
+ const rect=el.getBoundingClientRect(),w=rect.width,h=rect.height;if(!w||!h)return;
+ const u=(e.clientX-rect.left-w/2)*2/h,v=(rect.top+h/2-e.clientY)*2/h,ortho=APP.proj3d==='ortho';
+ let a=c.dist,z=0;
+ if(!ortho&&el.id==='canvas-3d'&&step<1){
+  const hit=ray32(e.clientX,e.clientY);
+  if(hit){const n=axes65(c)[2],t=dotV(subV([hit.x,hit.z,hit.y],[c.targetX,c.targetY,c.targetZ]),n);if(a-t>.005){a-=t;z=t}}
+ }
  const max=Math.max(300,geometry65?radius65(geometry65.box)*40:0);
- const d=clamp(c.dist*step,APP.proj3d==='ortho'?3.5/.44:1,max);
- let scale=2*(half65(c)-half65(c,d))/rect.height;
- c.panR65=(c.panR65||0)+(e.clientX-rect.left-rect.width/2)*scale;
- c.panU65=(c.panU65||0)-(e.clientY-rect.top-rect.height/2)*scale;
- c.dist=d;limit65(c,rect.width,rect.height)
+ let d=clamp(a*Math.pow(step,step<1&&a<.65?.55:1),ortho?.057:.06,max);
+ if(a<.06&&step<1)return;
+ const scale=half65(c,a)-half65(c,d);
+ shift70(c,c,u*scale,v*scale,z);c.dist=d
 }
 function orbit65(c,b,dx,dy){
  c.yaw=b.yaw+dx*.006;c.pitch=clamp(b.pitch+dy*.005,.05,1.54);
- // Return a pivot panned entirely off-screen gradually on rotation only.
- const [w,h]=size65(),k=Math.exp(-Math.hypot(dx,dy)/55),hh=half65(c);
- const restore=(v,t)=>Math.abs(v)>t?Math.sign(v)*(.8*t+(Math.abs(v)-.8*t)*k):v;
- c.panR65=restore(b.panR65||0,hh*w/h);c.panU65=restore(b.panU65||0,hh)
 }
+let pickTimer65=null,pickPlace65=null;
 
-
-// Opening an inspector between the two pointer presses must not steal the second one.
-let pickPlace65=null,pickTimer65=0;
 function routePick65(id,x,y){
  clearTimeout(pickTimer65);pickPlace65={id,x,y,until:performance.now()+620}
 }
@@ -10632,7 +10700,7 @@ function used6(def){recent6=[def.id,...recent6.filter(id=>id!==def.id)].slice(0,
 function paint6(){
  const sh=$('shell6'),page=document.body.dataset.page,empty=blank6()&&!graph6&&!new6&&!live,light=document.documentElement.classList.contains('light'),o=item6();
  document.documentElement.lang=['zh-CN','en','ja'][lang6];
- document.title=(APP.scene.roomMeta?.room_name||'')+' · '+tr6('空间工作台|Spatial Studio|空間スタジオ')+'  R6.8';
+ document.title=(APP.scene.roomMeta?.room_name||'')+' · '+tr6('空间工作台|Spatial Studio|空間スタジオ')+'  R7.1.2';
  if(live&&side6!=='walk')side6='';
  if(!live&&side6==='walk')side6='';
  if(empty&&side6)side6='';
@@ -10641,18 +10709,18 @@ function paint6(){
  sh.className=(sh.classList.contains('zen6')?'zen6 ':'')+(live?'walk6':'')+(empty?' empty6':'')+(inspect?' right6':'')+(side6?' left6':'');
  let title=blank6()&&!source51&&APP.scene.roomMeta.room_name.includes('空白')?tr6('未命名场景|Untitled scene|無題のシーン'):APP.scene.roomMeta.room_name;
  const bn=btn6;
- $('head6').innerHTML=`<div class="glass6 flex6 file6">${bn('file','cube',title?.replaceAll('|','｜')||'R6','caret title6')}${sep6}${bn('open','open','导入|Open|開く','compact6')}${bn('save','save','保存|Save|保存','compact6')}</div>
+ $('head6').innerHTML=`<div class="glass6 flex6 file6">${bn('file','cube',title?.replaceAll('|','｜')||'R7.1.2','caret title6')}${sep6}${bn('open','open','导入|Open|開く','compact6')}${bn('save','save','保存|Save|保存','compact6')}</div>
  <nav class="glass6 flex6 tabs6">${bn('layout','layout','布局|Layout|レイアウト',is6(page==='edit'))}${bn('tex','tex',names6.tex,is6(page==='tex'))}${bn('explore','explore','探索|Explore|探索',is6(live))}</nav>
  <div class="glass6 flex6 util6">${live?'':bn('undo','undo','撤销|Undo|元に戻す','only undo6','Ctrl Z')+bn('redo','redo','重做|Redo|やり直す','only undo6','Ctrl Y')+sep6}${bn('locale','globe','语言 / Language / 言語','only')}${bn('theme',light?'moon':'sun',light?'深色模式|Dark mode|ダークモード':'浅色模式|Light mode|ライトモード','only')}${bn('settings','prefs','设置|Settings|設定','only')}</div>`;
  for(let k of ['undo','redo']){let b=sh.querySelector('[data-do='+k+']');if(b)b.disabled=!APP[k+'Stack'].length}
  const rail=[['lib','library'],['layers','tree68'],['cameras','camera'],['states','states'],['audit','audit']];
  $('rail6').innerHTML=live?'':rail.map(([k,i])=>bn('side:'+k,i,names6[k],'only'+is6(k===side6))).join('')+bn('side:section68','eye',names6.section68,'only'+is6(side6==='section68'))+sep6+bn('side:help','help',names6.help,'only'+is6(side6==='help'));
  $('state6').hidden=!multi6()||live||empty;
- $('state6').innerHTML=bn('state','states',worldLabel6(APP.worldState),'caret')+(graph6?bn('gScope','',current6()==='base'?'返回状态|Back to state|状態へ':baseName6,is6(current6()==='base')):'');
- $('bottom6').innerHTML=live?bn('exit','exit','退出|Exit|終了','','Esc')+sep6+(multi6()?bn('swap','states',worldLabel6(which54()),'','T'):'')+bn('pause',paused54?'play':'pause',paused54?'继续|Resume|再開':'暂停|Pause|一時停止','only','P')+bn('power','sun','主光|Main light|主照明','only'+is6(light54().power),'L')+bn('torch','lamp','手电|Flashlight|ライト','only'+is6(torch54),'F')+bn('persp','eye',cfg.view==='third'?'第三人称|Third person|三人称':'第一人称|First person|一人称','','V')+sep6+bn('side:walk','prefs',names6.walk,'only'+is6(side6==='walk')):
+ $('state6').innerHTML=bn('state','states',worldLabel6(APP.worldState),'caret')+(graph6?bn('gScope','',current6()==='base'?'返回状态|Back to state|状態へ':baseName6,is6(current6()==='base'))+(current6()!=='base'?bn('scope70','',scope70?'智能编辑|Smart|自動':'仅本态|Local|現在のみ',is6(scope70)):''):'');
+ $('bottom6').innerHTML=live?bn('exit','exit','退出|Exit|終了','','Esc')+bn('studio:nav','layout','评审|Review|レビュー','','M')+sep6+(multi6()?bn('swap','states',worldLabel6(which54()),'','T'):'')+bn('pause',paused54?'play':'pause',paused54?'继续|Resume|再開':'暂停|Pause|一時停止','only','P')+bn('power','sun','主光|Main light|主照明','only'+is6(light54().power),'L')+bn('torch','lamp','手电|Flashlight|ライト','only'+is6(torch54),'F')+bn('persp','eye',cfg.view==='third'?'第三人称|Third person|三人称':'第一人称|First person|一人称','','V')+sep6+bn('side:walk','prefs',names6.walk,'only'+is6(side6==='walk')):
  (APP.vpMode==='2d'?bn('planpick','select','选择|Select|選択','only'+is6(APP.tool2d==='select'))+bn('planpan','move','平移|Pan|パン','only'+is6(APP.tool2d==='pan')):tools6.map(([k,l,s])=>bn('tool:'+k,k,l,'only'+is6(gizmo6===k),s)).join('')+sep6+bn('local','',local6?'局部|Local|ローカル':'世界|World|ワールド','')).concat(sep6,bn('snap','magnet','吸附|Snap|スナップ','only'+is6(APP.snapGrid>0)),bn('fit','fit','全景|Fit scene|全体表示','only','Home'),bn('props','inspect','属性|Inspector|プロパティ','only'+is6(inspect)));
  $('view6').innerHTML=bn('side:section68','eye','查看|View|表示','viewOpen68'+is6(side6==='section68'))+sep6+bn('view','',({split:'2D + 3D','2d':'2D','3d':'3D'})[APP.vpMode],'caret')+sep6+bn('mode','',modes6[mode54],'caret');
- $('status6').textContent=tr6('空间工作台|Spatial Studio|空間スタジオ')+'   /   R6.8'+(APP.zCutEnabled?'   ·   '+tr6('剖切|Cut|断面')+' '+APP.zCutHeight.toFixed(2)+' m':'');
+ $('status6').textContent=tr6('空间工作台|Spatial Studio|空間スタジオ')+'   /   R7.1.2'+(APP.zCutEnabled?'   ·   '+tr6('剖切|Cut|断面')+' '+APP.zCutHeight.toFixed(2)+' m':'');
  $('welcome6').innerHTML=`<h1>${tr6('从空白场景开始|Start a scene|シーンを作成')}</h1><p>${tr6('拖入布局 JSON，或从组件库开始搭建。|Drop a layout JSON here or start from the library.|レイアウト JSON をドロップするか、ライブラリから作成できます。')}</p><div>${bn('open','open','导入布局|Open layout|読み込む','primary6')}${bn('new','plus','新建场景|New scene|新規作成','glass6')}</div><button class="kitLink67" data-do="kit67">${tr6('接口说明与 JSON 模板|JSON guide & templates|JSON ガイドとテンプレート')}</button>`;
  $('welcome6').hidden=!empty;
  if(!empty)compass6();
@@ -10666,11 +10734,11 @@ function popup6(name){
  const el=$('pop6');menu6=name;el.hidden=!name;if(!name)return;if(name==='options66')return menu66();
  const row=(k,i,l,on=false)=>btn6(k,i,l,'opt6'+is6(on)),set=(k,s)=>row(k,'',s),head=t=>'<small>'+esc(tr6(t))+'</small>',rule='<hr>';
  const menus={
- file:()=>row('rename','','重命名场景|Rename scene|名前を変更')+row('new','plus','新建场景|New scene|新規シーン')+row('open','open','导入布局|Open layout|レイアウトを開く')+row('backup','save','完整备份|Full backup|完全バックアップ')+row('lite','upload','轻量存档|Layout only|軽量保存')+rule+(source51?.review?row('review67','audit','本次导入报告|Import report|読み込みレポート'):'')+row('handoff68','upload','AI 交接 · 全部状态|AI · All states|AI · 全状態')+row('handoff1','','AI 交接 · 当前状态|AI · Current state|AI · 現在の状態')+row('kit67','help','接口与模板|JSON toolkit|JSON ガイド')+row('side:audit','audit',names6.audit)+row('clear','trash','清空场景|Clear scene|シーンをクリア'),
- save:()=>row('backup','save','完整备份（含贴图）|Backup with textures|完全保存（画像を含む）')+row('lite','upload','仅保存布局|Layout only|レイアウトのみ')+(!graph6&&isProject51(source51)&&!source51.raw.skin?set('legacy','原格式副本|Original format|元の形式で保存'):''),
+ file:()=>row('studio:upgrade711','check','升级核对|Upgrade check|移行確認')+row('studio:cross','layers','跨层通行诊断|Vertical travel|階間移動')+row('studio:guide','help','工作台速查|Quick start|使い方')+row('studio:repair','check','工程修复中心|Repair center|修復センター')+row('studio:stairs','layers','楼梯与坡道|Stairs & ramps|階段とスロープ')+row('rename','','重命名场景|Rename scene|名前を変更')+row('new','plus','新建场景|New scene|新規シーン')+row('open','open','导入布局|Open layout|レイアウトを開く')+row('backup','save','完整备份|Full backup|完全バックアップ')+row('lite','upload','编辑存档 · v4.0|Edit file · v4.0|編集用 · v4.0')+rule+(source51?.review?row('review67','audit','本次导入报告|Import report|読み込みレポート'):'')+row('handoff68','upload','AI 交接 · 全部状态|AI · All states|AI · 全状態')+row('handoff1','','AI 交接 · 当前状态|AI · Current state|AI · 現在の状態')+row('kit67','help','接口与模板|JSON toolkit|JSON ガイド')+row('side:audit','audit',names6.audit)+row('clear','trash','清空场景|Clear scene|シーンをクリア'),
+ save:()=>row('studio:export','upload','保存与导出中心|Save & export|保存・出力')+row('backup','save','完整备份（含贴图）|Backup with textures|完全保存（画像を含む）')+row('lite','upload','编辑存档 · v4.0|Edit file · v4.0|編集用 · v4.0')+(!graph6&&isProject51(source51)&&!source51.raw.skin?set('legacy','原格式副本|Original format|元の形式で保存'):''),
  settings:()=>row('side:section68','layers',names6.section68)+row('side:view','prefs',names6.view)+row('side:states','states',names6.states)+row('side:help','help',names6.help)+row('full','full','沉浸模式|Hide controls|集中モード')+rule+row('undo','undo','撤销|Undo|元に戻す')+row('redo','redo','重做|Redo|やり直す')+row('theme','moon','明暗切换|Toggle theme|テーマ切替'),
  locale:()=>head('语言|Language|言語')+langList6.map((l,i)=>row('lang:'+i,lang6===i?'check':'',l,lang6===i)).join(''),
- view:()=>row('side:section68','layers',names6.section68)+row('v68full','cube','完整建筑|Full building|建物全体')+rule+[['3d','立体|3D view|立体'],['2d','平面|Plan|平面'],['split','平立分屏|Split view|分割表示']].map(([k,l])=>row('vp:'+k,'',l,APP.vpMode===k)).join('')+rule+row('side:view','prefs',names6.view),
+ view:()=>row('studio:cross','layers','跨层通行诊断|Vertical travel|階間移動')+row('studio:heroes','explore','角色能力|Abilities|移動能力')+row('studio:colliders','cube','碰撞与通行|Collision & travel|衝突と通行')+row('side:section68','layers',names6.section68)+row('v68full','cube','完整建筑|Full building|建物全体')+rule+[['3d','立体|3D view|立体'],['2d','平面|Plan|平面'],['split','平立分屏|Split view|分割表示']].map(([k,l])=>row('vp:'+k,'',l,APP.vpMode===k)).join('')+rule+row('side:view','prefs',names6.view),
  mode:()=>Object.entries(modes6).map(([k,l])=>row('mode:'+k,'',l,mode54===k)).join('')+rule+row('side:view','prefs',names6.view),
  state:()=>rows66(false)+rule+row('add66','plus',addName6)+row('side:states','prefs',names6.states)+(graph6?row('side:diff','layout',names6.diff):''),
  snap:()=>head('网格吸附|Grid snapping|グリッド吸着')+[0,.1,.25,.5].map(n=>row('snap:'+n,'',n?n+' m':'关闭|Off|オフ',APP.snapGrid===n)).join('')
@@ -10739,12 +10807,13 @@ function renderInspect6(show){
  const disabled=o?.locked?'disabled':'',field=(k,n)=>`<label class="num6"><span data-scrub="${k}">${n}</span><input data-num="${k}" type=number step="${k==='yaw'?1:.1}" value="${+(o[k]||0).toFixed(3)}" ${disabled}></label>`;
  const r=row6;
  let html=head6('属性|Inspector|プロパティ','closeIns');
+ if(o?.assembly4){el.innerHTML=html+context70(o,APP.scene.items.includes(o))+note70('联动结构 · 在结构工具中调整或恢复|Linked geometry · edit or restore|連動構造 · 編集または復元');return}
  if(!o){el.innerHTML=html+line6('已选|Selected|選択中',APP.selectedIds.length)+r('delete','trash','删除|Delete|削除');return}
  let item=APP.scene.items.includes(o),box=item||APP.scene.grounds.includes(o);
  html+=`<div class="id6">${esc(o.id)}</div><div class="flex6"><input class="name6" id="name6" value="${esc(o.name||o.id)}" ${disabled}>${btn6('lock',o.locked?'lock':'unlock',o.locked?'解锁|Unlock|解除':'锁定|Lock|ロック','only')}</div>`;
  if(!APP.scene.doors.includes(o))html+='<h3>'+tr6('位置|Position|位置')+' · m</h3><div class="nums6">'+field('x','X')+field('y','Y')+field('z','Z')+'</div>';
  if(box)html+='<h3>'+tr6('尺寸|Dimensions|寸法')+' · m</h3><div class="nums6">'+field('w','W')+field('d','D')+field('h','H')+'</div>';
- if(item)html+=label6('旋转|Rotation|回転',field('yaw','°'));
+ if(box)html+=context70(o,item);if(item)html+=label6('旋转|Rotation|回転',field('yaw','°'));
  html+='<hr><div class="flex6 mini6">'+Object.entries({look:'外观|Look|外観',build:'结构|Parts|構造',body:'物理|Physics|物理',state:'状态|State|状態'}).map(([k,t])=>btn6('section:'+k,'',t,is6(section6===k))).join('')+'</div>';
  if(section6==='look'){
  let key=o.material||o.color,opts=[...Object.keys(ACTIVE_THEME.materials||{}),...materials().keys()];
@@ -10810,7 +10879,7 @@ function handle68(k,v){
   if(k==='v68full'){view68.all=true;view68.roof='solid';APP.wallMode='solid'}
   else APP.wallMode='front_auto'
  }else if(k==='v68all'){view68.solo=null;view68.layers.clear();view68.all=true}
- else if(k==='v68solo'){let f=APP.scene.floors[+v];view68.solo=view68.solo===f.id?null:f.id}
+ else if(k==='v68solo'){let f=APP.scene.floors[+v];view68.solo=view68.solo===f.id?null:f.id;overview6()}
  else if(stage68>=3)roofAct68(k,v)
  redraw68()
 }
@@ -10903,7 +10972,12 @@ function sliceAct68(k,v){
 }
 
 function act6(action){
+ if($('desk70')&&!action.startsWith('studio:'))close70();
+ if(live&&['studio:stairs','studio:repair','studio:boxes'].includes(action)){showToast(L('请先退出探索|Exit exploration first|探索を終了'));return}
+ 
  let [k,v]=action.split(':'),o=item6(),s=APP.scene;
+ if(k==='scope70'){flush6();scope70=!scope70;sync6();return}
+ if(k==='studio'){popup6('');if(v!=='nav')stopTour70();studio70(v);return}
  if(k.startsWith('v68')){handle68(k,v);return}
  if(k==='more66'){menuId66=decodeURIComponent(v);popup6('options66');return}
  if(k==='op66'||k==='add66'){popup6('');dialog66(k==='add66'?'add':v,k==='add66'?'base':menuId66);return}
@@ -10927,8 +11001,9 @@ function act6(action){
  case 'closeSide':side6='';break;
  case 'closeIns':closed6=true;break;
  case 'open':click('btn-load-proj');return;
- case 'new':case 'clear':if(!blank6()||graph6){let ref=s;click('btn-reset-room');if(APP.scene===ref)return}
- new6=k==='new';side6=new6?'lib':'';break;
+ case 'new':case 'clear':if(!blank6()||graph6||source51){let ref=s;click('btn-reset-room');if(APP.scene===ref)return}
+ if(live)leave();switchLeftTab('lib');reset68();compare53=highlight53=false;layout6='lr';closed6=false;mode54='material';toolOff();
+ $('shell6').classList.remove('zen6');APP.cam3d=copy(defaultCamera51.three);APP.cam2d=copy(defaultCamera51.two);APP.vpMode='3d';APP.selectedIds=[];gizmo6='move';geometry65=null;applyViewportMode();compareLayout6();new6=k==='new';side6=new6?'lib':'';requestRenderAll();break;
  case 'backup':backup();return;
  case 'lite':save51();return;
  case 'legacy':save51(true);return;
@@ -10936,9 +11011,9 @@ function act6(action){
  case 'handoff68':{
   let doc=payload51(),payload={...doc,schema:'workbench_multi_handoff/v1',sourceSchema:doc.schema,scope:'all-states',includesImages:false,summary:JSON.parse(IO_TOOLS.buildAIHandoffPackage()).audit_summary};
   if(!graph6){payload.baseScene=copy(APP.scene);payload.states=[{id:'s1',name:tr6('当前|Current|現在'),parent:'base',overrides:{}}];payload.currentState='s1';payload.stateVersion=1}
-  delete payload.stateSkins;save('R68_all_states.json',payload);return
+  delete payload.stateSkins;save('R712_all_states.json',payload);return
  }
- case 'handoff1':save('R68_current_state.json',IO_TOOLS.buildAIHandoffPackage());return;
+ case 'handoff1':save('R712_current_state.json',IO_TOOLS.buildAIHandoffPackage());return;
  case 'kit67':kit67();return;
  case 'report':save('report.json',report51());return;
  case 'original':IO_TOOLS.downloadBlob(source51.file,source51.file.name);return;
@@ -10980,7 +11055,7 @@ function act6(action){
  case 'solid':mutate6(o,'collision',o.collision===false);break;
  case 'reach':mutate6(o,'reachable',o.reachable===false);break;
  case 'focus':focusSelected();break;
- case 'copy':if(!o?.locked)duplicateSelected();break;
+ case 'copy':duplicateSelected();break;
  case 'delete':if(!o?.locked)deleteSelectedEntities();break;
  case 'images':click('atlasfiles');return;
  case 'slot':$('slots3').children[+v]?.click();return;
@@ -10993,7 +11068,7 @@ function act6(action){
  }
  sync6()
 }
-function init6(){
+function init6(){window.addEventListener("keydown",e=>{if(e.code==="Escape"&&$("desk70")){close70();e.stopImmediatePropagation()}},true);
  let el=document.createElement('div');el.id='shell6';
  el.innerHTML=`<div id="head6"></div><div id="rail6" class="glass6"></div><div id="state6" class="glass6"></div><div id="bottom6" class="flex6 glass6"></div><div id="view6" class="flex6 glass6"></div><button id="orient6" data-do="fit" aria-label="Fit"><svg viewBox="0 0 72 72" id="axis6"></svg></button><div id="status6"></div><div id="welcome6"></div><aside id="side6" class="glass6 sheet6"></aside><aside id="ins6" class="glass6 sheet6"></aside><div id="pop6" class="glass6" hidden></div><button id="unzen6" class="glass6" data-do="full">${svg6('full')}</button>`;
  document.body.append(el);initCompare6(el);clipboardHint6();boot6=true;
@@ -11159,7 +11234,7 @@ function flush6(){
  let g=graph6,id=g.current;flushScene66(g,APP.scene);
  if(skinMark6!==skinSig())keepSkin6(id)
 }
-function selectState6(id){
+function selectState6(id){clear71();if($('desk70'))close70();
  let g=graph6;if(g.current!==id){if(other6===id)other6=g.current;prev6=g.current;}
  g.current=id;APP.scene=materialize6(id);APP.worldState='surface';APP.glMeshDirty=true;
  APP.selectedIds=APP.selectedIds.filter(k=>findEntityById(k)?.obj);
@@ -11236,6 +11311,7 @@ function flushScene66(g,s){
  const a=slot6(g.current,g);
  const prev=materialize6(a.id,g),old=a.overrides;
  if(equal6(prev,s))return;
+ smart70(g,prev,s);
  a.overrides=delta6(parentData66(a,g),s);
  // Retain explicit overrides whose values currently happen to match their parent.
  const retain=(old,before,after,next)=>{
@@ -11590,7 +11666,7 @@ function goState6(id){
  if(!live||conflict54||!graph6||!slot6(id)||id===current6())return;
  change54(id)
 }
-function walkKey6(e){
+function walkKey6(e){if(live&&specialKey70(e))return true;
  if(!graph6||!live)return false;
  let n=/^Digit[1-9]$/.test(e.code)?+e.code.slice(-1):0;
  if(n){if(!e.repeat)goState6(graph6.states[n-1]?.id);return true}
@@ -11657,7 +11733,861 @@ function clipboardHint6(){
 }
 
 
-return {mesh65,adopt65,focus65,overview6,peerRun6,tint6,hidden6,states6:()=>graph6,tr6,inspect6,used6,drawer6,overlay52,thumb55,get state54(){return {world:APP.worldState,player:{...P},nodes:nodes.map(n=>n.id),paused:paused54,conflict:!!conflict54,log:events54.slice(),mode:mode54,arm,fade:fade54,lights:light54(),torch:torch54}},get performance54(){return motion52||live},light54,get flash54(){return torch54&&live},get mode54(){return live?'light':mode54},get compare53(){return compare53&&!live},sync53,get highlight53(){return highlight53&&!live},differences53,ray32,get handles(){return handles52},save51,report51,stand51,selectUI,graph,drawTools,dragSnap,uvs,rowTools,diagnose,audit32,allocate,cleanup,confirmRemove,patchCheck,mark,skinLoad,record,safeDelete,precheck,init,bind,partUI,matKeys,tab,refresh,check,reset,snapshot,restore,get active(){return live},get physical(){return physical},camera,actor,overlay};})();
+// R7 tool sheets, local preview and reversible commits
+const L=tr6,tools70={},actions70={},get70=k=>$('i70'+k),val70=k=>get70(k)?.value,nn70=k=>{let el=get70(k),v=el?.valueAsNumber;if(!Number.isFinite(v)||!el.checkValidity())throw Error(el?.parentElement.innerText||k);return v};
+function fld70(k,l,v='',min=-1e5,max=1e5,step='any'){
+ return '<label><span>'+esc(L(l))+'</span><input id="i70'+k+'" '+(typeof v==='number'?'type="number" min="'+min+'" max="'+max+'" step="'+step+'"':'type="text"')+' value="'+esc(v)+'"></label>'
+}
+function sel70(k,l,options,v){return '<label><span>'+esc(L(l))+'</span><select id="i70'+k+'">'+Object.entries(options).map(([id,n])=>'<option value="'+esc(id)+'" '+(String(v)===id?'selected':'')+'>'+esc(L(n))+'</option>').join('')+'</select></label>'}
+const bt70=(k,t,main=false)=>'<button type="button" data-k="'+esc(k)+'" class="'+(main?'main':'')+'">'+esc(L(t))+'</button>',note70=t=>'<p>'+esc(L(t))+'</p>',row70=(...x)=>'<div class="row70">'+x.join('')+'</div>';
+let resume70=null,bye70=null,preview70=null,pick70=null,shut70=false;
+function close70(){let f=bye70;bye70=null;preview70=pick70=null;$('desk70')?.remove();if(f)f();if(resume70!=null){paused54=resume70;resume70=null;if(live)sync6()}requestRenderAll()}
+function desk70(title,body,act,update,bye){clear71();
+ close70();if(live){resume70=paused54;paused54=true;keys={};drag=false}if(document.pointerLockElement)document.exitPointerLock();
+ const el=document.createElement('aside');el.id='desk70';el.setAttribute('role','dialog');el.setAttribute('aria-label',L(title));el.className='glass6';el.innerHTML='<header><strong>'+esc(L(title))+'</strong><button data-k="close" title="Esc" aria-label="Close">×</button></header><article>'+body+'</article><output></output>';document.body.append(el);bye70=bye;
+ const run=f=>{try{msg70('');f?.()}catch(e){msg70(e.message||String(e),true)}};
+ el.onclick=e=>{const k=e.target.closest('button')?.dataset.k;if(k)run(()=>k==='close'?close70():act(k,e))};
+ el.oninput=e=>run(()=>update?.(e));el.onchange=e=>{if(e.target.type==='file')run(()=>update?.(e))};run(update)
+}
+function msg70(t,error=false){let o=document.querySelector('#desk70 output');if(o){o.classList.toggle('bad',error);o.textContent=t}}
+function studio70(v){try{tools70[v]?.()}catch(e){showToast(e.message)}}
+function edit70(reason,change,ids){
+ let tmp=copy(APP.scene);change(tmp);precheck(tmp);
+ if(graph6){let g=copy(graph6);flushScene66(g,tmp);precheck(g.base);for(let a of g.states)precheck(materialize6(a.id,g))}
+ pushUndo(reason);APP.scene=tmp;APP.selectedIds=ids||APP.selectedIds;sanitizeSelection();APP.glMeshDirty=true;close70();refreshAllUI();requestRenderAll();showToast(reason)
+}
+
+let scope70=true,drawer70=[],paint70=[];
+const fmt70=x=>Math.round(x*1000)/1000,uid70=prefix=>prefix+'_'+Date.now().toString(36)+'_'+Math.random().toString(36).slice(2,7),geom70=['x','y','z','w','d','h','yaw','floorId','material','color','collision','collisionParts','name'];
+function inherited70(g,k,id,key){return !chain6(g.current,g).some(a=>a.detachedBase||Object.hasOwn(a.overrides?.[k]?.[id]||{},key))}
+function smart70(g,prev,s){
+ if(!scope70)return;
+ for(const k of families6){
+ const old=byId6(prev[k]),bs=byId6(g.base[k]);
+ for(let o of s[k])if(bs[o.id]&&old[o.id]&&!o.assembly4&&!old[o.id].assembly4)for(let key of geom70)if(Object.hasOwn(o,key)&&!equal6(old[o.id][key],o[key])&&inherited70(g,k,o.id,key))bs[o.id][key]=copy(o[key])
+ }
+}
+function context70(o,item){
+ const b=(k,l)=>btn6('studio:'+k,'',l,'opt6');
+ let z=item&&!o.assembly4?b('array','批量布置|Array|一括配置'):'';
+ if(graph6&&item&&!o.assembly4){
+ let base=graph6.base.items.some(x=>x.id===o.id),keys=geom70.filter(k=>!inherited70(graph6,'items',o.id,k));
+ z+='<small>'+esc(L(current6()==='base'?'基础布局|Base|基本':scope70&&base&&!o.assembly4?'共用属性写入基础 · 覆盖项保留|Base except overrides|共有は基本を編集':'仅当前状态|Current only|現在のみ'))+(keys.length?' · '+keys.join(', '):'')+'</small>'+b('sync','位置与状态同步|Sync transform|位置の同期')
+ }
+ return '<div class="ctx70">'+z+drawer70.map(f=>f(b,o,item)).join('')+'</div>'
+}
+tools70.sync=()=>{
+ flush6();const g=graph6,o=item6(),ids=g.states.filter(a=>a.id!==g.current&&materialize6(a.id).items.some(t=>t.id===o.id)),kv=['x','y','z','yaw','floorId'],base=g.base.items.find(t=>t.id===o.id);
+ desk70('同步位置与方向|Sync transform|位置と向き',note70('基础同步保留其他状态的独立差异。勾选目标将明确覆盖其坐标。|Base respects overrides. Checked targets receive explicit values.|基本同期は差分を維持。選択先は上書き。')+ids.map((a,i)=>'<label>'+esc(a.name)+'<input type="checkbox" id="i70s'+i+'"></label>').join('')+bt70('sel','同步到所选状态|Apply selection|選択に反映')+(base?bt70('base','提升坐标到基础布局|Promote to base|基本に反映',true):''),key=>{
+ const next=copy(g);
+ function apply(x){for(let k of kv)if(o[k]!==undefined)x[k]=o[k]}
+ if(key==='base'){apply(next.base.items.find(x=>x.id===o.id));let m=slot6(g.current,next)?.overrides?.items?.[o.id];if(m)kv.forEach(k=>delete m[k])}
+ else ids.forEach((a,i)=>{if(get70('s'+i).checked)apply(((slot6(a.id,next).overrides.items??={})[o.id]??={}))});
+ const affected=gList6().filter(id=>!equal6(materialize6(id,g),materialize6(id,next)));if(!affected.length)throw Error(L('无变化|No changes|変更なし'));
+ for(let id of affected)precheck(materialize6(id,next));if(!confirm(L('影响范围|Affected|影響')+' · '+affected.join(', ')))return;
+ pushUndo('Sync');graph6=next;selectState6(next.current);close70();refreshAllUI()
+ })
+}
+function draw70(c,vp,w,h,d){
+ if(!preview70&&!paint70.length)return;
+ c.save();c.scale(d,d);c.lineWidth=1.7;
+ const proj=(x,y,z)=>MAT4.projectPoint(vp,x,z,y,w/d,h/d);
+ function line(a,b,col){if(!a||!b)return;c.beginPath();c.strokeStyle=col;c.moveTo(a.sx,a.sy);c.lineTo(b.sx,b.sy);c.stroke()}
+ function box(o,col='#008bf9'){
+ let a=(o.yaw||0)*rad,t=worldZ(o),p=[];
+ for(let i=0;i<8;i++){let u=(i&1?.5:-.5)*o.w,v=(i&2?.5:-.5)*o.d;p.push(proj(o.x+o.w/2+u*Math.cos(a)-v*Math.sin(a),o.y+o.d/2+u*Math.sin(a)+v*Math.cos(a),t+(i&4?o.h:0)))}
+ for(let i=0;i<8;i++)for(let j of [1,2,4])if(!(i&j))line(p[i],p[i+j],col)
+ }
+ for(let o of preview70||[])box(o,o.invalid?'#ff6546':'#169aff');
+ for(let fn of paint70)fn(c,proj,box,line);c.restore()
+}
+function xy70(o,u=0,v=0){let a=(o.yaw||0)*rad;return [o.x+o.w/2+u*Math.cos(a)-v*Math.sin(a),o.y+o.d/2+u*Math.sin(a)+v*Math.cos(a)]}
+function overlap70(o,t){
+ if(o.collision===false||t.collision===false||worldZ(t)+t.h<=worldZ(o)+.001||worldZ(o)+o.h<=worldZ(t)+.001)return false;
+ let [x,y]=xy70(o),[u,v]=xy70(t),a=(o.yaw||0)*rad,b=(t.yaw||0)*rad;
+ return [a,b,a+PI/2,b+PI/2].every(r=>Math.abs((x-u)*Math.cos(r)+(y-v)*Math.sin(r))<(Math.abs(Math.cos(a-r))*o.w+Math.abs(Math.sin(a-r))*o.d+Math.abs(Math.cos(b-r))*t.w+Math.abs(Math.sin(b-r))*t.d)/2-.001)
+}
+const opts70=a=>Object.fromEntries(a.map(t=>[t.id,t.name||t.id]));
+tools70.array=()=>{
+ let o=item6(),s=APP.scene,obs=s.items.filter(t=>t.id!==o.id),pool=obs.concat(s.grounds),routes=s.routes||[],arr=[],warnings=0;
+ if(!o||!s.items.includes(o))return;
+ function update(){
+ arr=[];preview70=null;requestRenderAll();let mode=val70('mode'),n=nn70('n'),dx=nn70('dx'),dy=nn70('dy'),r=nn70('r'),cols=nn70('cols'),a=nn70('a')*rad,seed=nn70('seed'),rand=()=>((seed=(1664525*seed+1013904223)>>>0)/4294967296),wall=pool.find(t=>t.id===val70('target')),rt=routes[+val70('route')];
+ let path;if(mode==='path'){
+ if(!rt)throw Error(L('请先保存节点路径|Save a route first|経路が必要です'));let find=id=>s.nodes.find(x=>x.id===id);
+ path=[find(rt.from),...(rt.via||[]),find(rt.to)];if(!path[0]||!path.at(-1))throw Error('Route');
+ }
+ warnings=0;
+ for(let i=0;i<n;i++){
+ let t=copy(o),[x,y]=xy70(o),u=dx*(i+1),v=0;
+ detachInstance712(t);delete t.collisionParts?.assembly4;t.id=uid70('copy');t.name=(o.name||o.id)+' '+(i+1);
+ if(mode==='grid'){u=((i+1)%cols)*dx;v=Math.floor((i+1)/cols)*dy}
+ if(mode==='circle'){u=r*Math.cos(2*PI*i/n);v=r*Math.sin(2*PI*i/n);t.yaw=(o.yaw||0)+i*360/n+a/rad}
+ if(mode==='scatter'){u=(rand()-.5)*dx;v=(rand()-.5)*dy;t.yaw=360*rand()}
+ if(mode==='wall'){
+ if(!wall)throw Error(L('请选择墙体|Pick a wall|壁を選択'));
+ let along=wall.w>=wall.d,len=along?wall.w:wall.d,th=along?wall.d:wall.w;
+ let l=(i-(n-1)/2)*dx,m=(th+o.d)/2*+val70('face');[x,y]=xy70(wall,along?l:m,along?m:l);t.yaw=(wall.yaw||0)+(along?0:90);t.floorId=wall.floorId;t.z=(wall.z||0)+nn70('z');u=v=0;if(Math.abs(l)+o.w/2>len/2)t.invalid=true
+ }
+ if(path){
+ let lens=path.slice(1).map((t,j)=>Math.hypot(t.x-path[j].x,t.y-path[j].y)),d=lens.reduce((a,b)=>a+b,0)*(n===1?.5:i/(n-1)),j=0;
+ while(j<lens.length-1&&d>lens[j])d-=lens[j++];let l=path[j],h=path[j+1],k=d/(lens[j]||1);
+ x=l.x+(h.x-l.x)*k;y=l.y+(h.y-l.y)*k;t.yaw=Math.atan2(h.y-l.y,h.x-l.x)/rad;u=v=0
+ }
+ t.x=fmt70(x+u*Math.cos(a)-v*Math.sin(a)-t.w/2);t.y=fmt70(y+u*Math.sin(a)+v*Math.cos(a)-t.d/2);
+ if(mode!=='wall'&&wall){t.floorId=wall.floorId;t.z=(wall.z||0)+(s.items.includes(wall)?wall.h:0)+nn70('z')}
+ if(t.invalid||[...s.items,...arr].some(b=>overlap70(t,b))){warnings++;t.invalid=true}
+ arr.push(t)
+ }
+ preview70=arr;requestRenderAll();msg70(L('保留原件 · 新增|Keep source · copies|元を維持 · 追加')+' '+arr.length+'   /   '+L('疑似重叠或越界|Check overlap|重複の可能性')+' '+warnings,!!warnings)
+ }
+ desk70('批量布置|Array|一括配置',sel70('mode','排列|Pattern|配置',{line:'直线|Line|直線',grid:'矩阵|Grid|格子',wall:'沿墙|Wall|壁沿い',path:'沿路径|Route|経路',circle:'环形|Circle|円形',scatter:'随机范围|Scatter|散布'})+row70(fld70('n','新增数量|Copies|個数',4,1,200,1),fld70('cols','矩阵列|Columns|列',3,1,200,1))+row70(fld70('dx','间距 / 区宽 m|Pitch / W|間隔 / 幅',fmt70(o.w+.25),.01),fld70('dy','行距 / 区深 m|Row / D|行間 / 奥行',fmt70(o.d+.25),.01))+row70(fld70('a','方向 °|Angle °|角度',0),fld70('r','半径 m|Radius|半径',3,.01),fld70('seed','种子|Seed|シード',19,0,99999,1))+sel70('target','吸附面 / 墙|Surface|吸着面',{'':'原高度|Keep Z|高さ維持',...opts70(pool)})+row70(fld70('z','离面高度 m|Offset|高さ差',0),sel70('face','墙面|Face|壁面',{'1':'+','-1':'−'}))+sel70('route','路径|Route|経路',Object.fromEntries(routes.map((t,i)=>[i,t.from+' → '+t.to])))+bt70('go','确认布置|Place copies|配置',true),()=>{
+ update();if(warnings&&!confirm(L('存在重叠或越界，仍然布置？|Place despite overlap?|重複したまま配置？')))return;
+ arr.forEach(o=>delete o.invalid);edit70('Array',s=>s.items.push(...arr),arr.map(x=>x.id))
+ },update)
+}
+
+
+drawer70.push((b,o,item)=>{
+ if(o.assembly4)return b(o.assembly4.type,L('修改结构|Edit assembly|構造編集'))+b('restore','恢复原件|Restore|元に戻す');
+ return item&&['box','building_box',undefined].includes(o.shape)?b('opening','门窗开洞|Openings|開口'):!item?b('stairs','楼梯与坡道|Stairs|階段'):''
+})
+function source70(o){return o?.assembly4?.source||o}
+function unmake70(){
+ let o=APP.selectedIds.map(id=>findEntityById(id)?.obj).find(o=>o?.assembly4);if(!o)return;
+ if(confirm(L('移除整组并恢复原墙或原楼板？|Restore the entire source?|元の壁・床を復元？')))edit70('Restore',s=>remove70(s,o.assembly4),[o.assembly4.source.id])
+}
+tools70.restore=unmake70;
+function remove70(s,a){
+ for(let k of ['items','grounds','doors'])s[k]=s[k].filter(t=>t.assembly4?.id!==a.id);
+ let k=a.type==='opening'?'items':'grounds';if(!s[k].some(t=>t.id===a.source.id))s[k].push(copy(a.source))
+}
+function assembly70(type,src,body,generate){
+ let old=item6()?.assembly4;if(old?.type!==type)old=null;
+ let id=old?.id||uid70(type),result,source=old?.source||src;
+ const read=()=>Object.fromEntries([...$('desk70').querySelectorAll('input,select')].map(el=>[el.id.slice(3),el.type==='number'?nn70(el.id.slice(3)):el.value]));
+ let ready=false;
+ const update=()=>{
+ if(!ready&&old)for(let [k,v] of Object.entries(old.params||{})){let el=get70(k);if(el)el.value=v}ready=true;
+ result=null;preview70=null;requestRenderAll();let params=read(),g=generate(params),a={type,id,source:g.src||source,params};
+ let count=0;for(let k of ['items','grounds','doors'])for(let t of g[k]||[]){
+  t.id=t.id||id+'_'+(++count);t.assembly4=a;t.locked=true
+ }
+ if(!g.items.length)throw Error('Empty');
+ if(type==='opening')for(let d of g.doors||[])d.ignoreIds=g.items.map(o=>o.id);
+ 
+ preview70=g.items.concat((g.grounds||[]).map(o=>({...o,z:(o.z||0)-(o.h||.14),h:o.h||.14})));
+ result={g,a};msg70(g.info);requestRenderAll()
+ };
+ desk70(type==='opening'?'门窗开洞|Openings|開口':'楼梯与坡道|Stair builder|階段設計',body+note70('蓝线预览 · 确认后切分，选择任意联动件可修改或还原。|Preview in blue. Select a part to edit or restore.|青線がプレビュー。部品選択で復元可能。')+bt70('go','应用结构|Build|作成',true),()=>{
+ update();let {g,a}=result;
+ if(!confirm(L('确认应用切分？|Apply cuts?|分割しますか？')+'\n'+g.info))return;
+ edit70('Structure',s=>{
+ if(old)remove70(s,old);
+ let k=type==='opening'?'items':'grounds';
+ if(!g.keep)s[k]=s[k].filter(t=>t.id!==a.source.id);
+ for(let f of ['items','doors','grounds'])s[f].push(...g[f]||[])
+ },[g.items[0].id])
+ },update)
+}
+function req70(ok,t){if(!ok)throw Error(L(t))}
+tools70.opening=()=>{
+ const src=source70(item6()),across=src.w>=src.d,len=across?src.w:src.d,th=across?src.d:src.w;
+ req70(!src.locked,'请先解锁|Unlock first|ロック解除');
+ assembly70('opening',src,sel70('kind','类型|Kind|種類',{door:'门洞|Door|ドア',window:'窗洞|Window|窓',dec:'装饰窗|Panel|飾り窓'})+
+ row70(fld70('count','数量|Count|個数',1,1,40,1),fld70('gap','中心距 m|Spacing|中心間隔',1.8,.05))+
+ row70(fld70('width','净宽 m|Width|幅',1.2,.05),fld70('height','净高 m|Height|高さ',Math.min(src.h-.1,2.2),.05))+
+ row70(fld70('offset','中心偏移 m|Offset|中心差',0),fld70('sill','窗台高 m|Sill|窓台',.8,0))+
+ sel70('side','检测侧 / 装饰面|Side|向き',{'1':'+X / +Y','-1':'−X / −Y'}),p=>{
+ let {kind,count,gap,width,height,offset,sill}=p,door=kind==='door',real=kind!=='dec',dir=+p.side;
+ if(door)sill=0;
+ let ang=(src.yaw||0)+(across?0:90),ns=Math.abs(Math.sin(ang*rad))>.5;
+ req70(!real||!door||Math.abs(ang/90-Math.round(ang/90))<1e-6,'门线需沿 X 或 Y 轴|Door line must be axial|ドアは軸方向のみ');
+ req70(len/2>Math.abs(offset)+(width+(count-1)*gap)/2&&height+sill<=src.h+.0001&&(count===1||gap>width),'超出墙面或开口相交|Outside wall or overlapping|壁外または重なり');
+ let items=[],doors=[],prev=-len/2;
+ function piece(lo,hi,z,h,panel=false){
+ if(h<.0001||hi-lo<.0001)return;
+ let u=(hi+lo)/2,v=panel?dir*(th/2+.017):0,[x,y]=xy70(src,across?u:v,across?v:u),w=hi-lo,d=panel?.034:th;
+ let t={...src,id:items.length?null:src.id,x:x-w/2,y:y-d/2,z:(src.z||0)+z,w,d,h,yaw:ang,category:'prop',shape:'box',name:(src.name||src.id)+' '+(items.length+1),material:src.material||src.color||'plaster_wall'};
+ delete t.collisionParts;if(panel){t.collision=false;t.material='glass_dark'}items.push(t)
+ }
+ if(!real)items.push({...src});
+ for(let i=0;i<count;i++){
+ let u=offset+(i-(count-1)/2)*gap,l=u-width/2,r=u+width/2;
+ if(real){
+ piece(prev,l,0,src.h);piece(l,r,0,sill);piece(l,r,sill+height,src.h-sill-height);
+ if(door){let [x,y]=xy70(src,across?u:0,across?0:u);
+ doors.push({name:(src.name||src.id)+' / '+(i+1),floorId:src.floorId||APP.scene.activeFloorId,orient:ns?'NS':'EW',dir,z:src.z||0,h:height,ignoreIds:[],...(ns?{x,y1:y-width/2,y2:y+width/2}:{y,x1:x-width/2,x2:x+width/2})})}
+ }else piece(l,r,sill,height,true);prev=r
+ }
+ if(real)piece(prev,len/2,0,src.h);
+ return {items,doors,info:src.id+' · '+count+' × '+width+' × '+height+' m · '+items.length+L(' 件| parts| 部品')}
+ })
+}
+function rect70(g,x1,y1,x2,y2){
+ let x=g.x,y=g.y,r=x+g.w,b=y+g.d,l=Math.max(x1,x),t=Math.max(y1,y),u=Math.min(x2,r),v=Math.min(y2,b);
+ if(u<=l||v<=t)return [g];
+ return [[x,y,l-x,g.d],[u,y,r-u,g.d],[l,y,u-l,t-y],[l,v,u-l,b-v]].filter(q=>q[2]>.0001&&q[3]>.0001).map(([x,y,w,d])=>({...g,x,y,w,d,id:null}))
+}
+tools70.stairs=()=>{
+ let s=APP.scene,old=item6()?.assembly4,all=s.grounds.filter(t=>!t.assembly4&&!t.locked);if(old?.type==='stairs')all.push(old.source);
+ req70(all.length,'请先添加地坪|Add a ground first|床を追加');
+ let low=s.grounds.includes(item6())&&!old?item6():all[0],hi=all.find(o=>worldZ(o)>worldZ(low))||low;
+ assembly70('stairs',hi,sel70('type','形状|Type|形状',{stairs:'直梯|Straight|直線',ramp:'斜坡|Ramp|スロープ',L:'L 形|L turn|L 型',U:'折返|Return|折返し'})+
+ sel70('floor','起点层|Start level|開始階',opts70(s.floors),low.floorId)+sel70('top','目标板|Landing|到着床',opts70(all),hi.id)+
+ row70(fld70('x','起点 X|Start X|開始 X',low.x+1),fld70('y','起点 Y|Start Y|開始 Y',low.y+1),fld70('z','层内 Z|Local Z|階内 Z',low.z||0))+
+ row70(sel70('yaw','上升 °|Heading|向き',{'0':'0° →','90':'90° ↓','180':'180° ←','270':'270° ↑'}),fld70('run','总跑长 m|Run|走り',5,.4,180),fld70('d','净宽 m|Width|幅',1.2,.3))+
+ row70(fld70('rise','同层高差 m|Rise|段差',1.2,.1),sel70('rail','护栏|Rails|手すり',{yes:'双侧|Both|両側',no:'无|None|なし'}))+
+ sel70('cut','上板开洞|Cut slab|床開口',{yes:'预览开洞|Cut|開口',no:'不切板|Keep|維持'})+
+ note70('跨层自动取目标板标高。起点为低端中点，终点由方向与跑长确定。|Rise follows upper slab. Start at low edge center.|上階床高を使用。起点は下端中央。'),p=>{
+ const top=all.find(t=>t.id===p.top),base=getFloorById(p.floor).baseZ+p.z,z=worldZ(top),rise=z>base+.001?z-base:p.rise,turn=['L','U'].includes(p.type),R=turn?p.run/2:p.run,d=p.d,a=+p.yaw,c=Math.round(Math.cos(a*rad)),s=Math.round(Math.sin(a*rad)),items=[],holes=[];
+ const point=(u,v)=>[p.x+c*u-s*v,p.y+s*u+c*v];
+ function piece(u,v,w,dep,b,h,shape,rot=0,cut=true){
+ const [x,y]=point(u,v),ang=a+rot,sw=ang%180!==0,X=(sw?dep:w)/2,Y=(sw?w:dep)/2;
+ let o={name:shape+' '+(items.length+1),floorId:p.floor,x:x-w/2,y:y-dep/2,z:p.z+b,w,d:dep,h,yaw:ang,shape,category:'prop',material:'concrete',collision:true};items.push(o);
+ if(cut)holes.push([x-X,y-Y,x+X,y+Y])
+ }
+ const sep=d+.18;
+ function flight(u,v,b,h,r){
+ piece(u,v,R,d,b,h,p.type==='ramp'?'ramp':'stairs',r);
+ if(p.rail==='yes')for(let side of [-1,1])for(let i=0;i<Math.ceil(R/.28);i++){
+ let f=(i+.5)/Math.ceil(R/.28),t=(f-.5)*R,m=side*(d/2+.035),co=Math.round(Math.cos(r*rad)),si=Math.round(Math.sin(r*rad));
+ piece(u+t*co-m*si,v+t*si+m*co,R/Math.ceil(R/.28),.055,b+h*f,1,'box',r,false)
+ }
+ }
+ let end=point(R,0);
+ flight(R/2,0,0,turn?rise/2:rise,0);
+ if(turn){
+ const back=p.type==='U',v=back?sep/2:0;
+ piece(R+d/2,v,d,back?d+sep:d,rise/2-.12,.12,'box');
+ if(back){flight(R/2,sep,rise/2,rise/2,180);end=point(0,sep)}
+ else{flight(R+d/2,d/2+R/2,rise/2,rise/2,90);end=point(R+d/2,d/2+R)}
+ }
+ if(z>base+.001&&p.cut==='yes'){
+ req70(holes.some(([l,t,r,b])=>r>top.x&&b>top.y&&l<top.x+top.w&&t<top.y+top.d),'梯段未触及目标楼板|No slab intersection|床と交差しません')
+ }
+ let keep=p.cut==='no'||z<=base+.001,grounds=keep?[]:holes.reduce((g,h)=>g.flatMap(o=>rect70(o,...h)),[top]);
+ if(!keep){req70(grounds.length,'开口超出整板|Cut removes whole slab|床が消えます');grounds[0]={...grounds[0],id:top.id}}
+ let steps=Math.ceil(rise/(turn?2:1)/.18)*(turn?2:1);
+ return {src:top,items,grounds,keep,info:L('高端|End|終点')+' ('+end.map(fmt70).join(', ')+') Z '+fmt70(base+rise)+' m · '+(p.type==='ramp'?Math.round(100*rise/p.run)+'%':steps+L(' 级| steps| 段'))+' · '+L('楼板分片|Slab parts|床分割')+' '+grounds.length}
+ })
+}
+
+
+let wire70=false,dragBox70=null;
+drawer70.push((b,o,item)=>item&&!o.assembly4?b('boxes','碰撞编辑|Colliders|衝突編集'):'');
+function bshape70(b){
+ return {x:b.x-b.w/2,y:b.y-b.d/2,w:b.w,d:b.d,h:b.h,z:b.z-APP.scene.floors[0].baseZ,yaw:Math.atan2(b.s,b.c)/rad}
+}
+paint70.push((c,proj,box,line)=>{
+ if(live)return;
+ const o=item6();
+ if(o&&['stairs','ramp'].includes(o.shape)){
+ const p=(u,v,z)=>proj(...xy70(o,u,v),worldZ(o)+z+.1),end=p(o.w/2,0,o.h);
+ c.lineWidth=3;line(p(-o.w/2,0,0),end,'#05a477');for(let i of [-1,1])line(p(o.w*.25,i*o.d*.28,o.h*.75),end,'#05a477')
+ }
+ if(!wire70)return;
+ query(undefined,()=>{
+ for(let t of APP.scene.items)if(t.collision===false)box(t,'#899aaf80');
+ for(let g of APP.scene.grounds)box({...g,z:(g.z||0)-.025,h:.025},g.reachable===false?'#f04c52':'#07947790');
+ for(let b of solids)box(bshape70(b),b.id===o?.id?'#007fff':b.approx?'#ec8146bd':'#cb9725ad')
+ })
+})
+tools70.colliders=()=>{
+ let stats=query(undefined,()=>[solids.length,solids.filter(t=>t.approx).length,APP.scene.items.filter(o=>o.collision!==false&&o.category!=='anomaly'&&!solids.some(t=>t.id===o.id))]);
+ desk70('碰撞与通行|Collision & travel|衝突と通行',bt70('wire',wire70?'隐藏线框|Hide wire|枠を隠す':'显示线框|Show wire|枠を表示',true)+note70('蓝色选中 · 金色实体 · 橙色近似 · 灰色无碰撞 · 绿色地坪|Blue selected · Gold solid · Orange approximate · Gray disabled · Green ground|青 選択 · 金 実体 · 橙 近似 · 灰 無効 · 緑 床')+
+ note70(stats[0]+' / '+stats[1])+sel70('step','楼梯通行|Stair model|階段判定',{smooth:'平滑坡面|Smooth|滑らか',steps:'逐级验证|Steps|段ごと'},APP.scene.studio4?.stairMode)+bt70('apply','应用通行方式|Apply|適用')+
+ note70('未生成实体碰撞体|No physical solid|衝突体なし')+stats[2].map((x,i)=>bt70('obj'+i,x.name||x.id)).join(''),k=>{
+ if(k==='wire'){wire70=!wire70;requestRenderAll();tools70.colliders()}
+ else if(k==='apply'){let m=val70('step');edit70('Stairs',s=>(s.studio4??={}).stairMode=m)}
+ else{close70();let x=stats[2][+k.slice(3)];choose([x.id]);focus65(x.id)}
+ })
+}
+tools70.boxes=()=>{
+ const o=item6();if(!o||o.locked)throw Error(L('请先解锁|Unlock first|ロック解除'));
+ const def=()=>({shape:'box',ox:0,oy:0,oz:0,w:o.w,d:o.d,h:o.h,yaw4:0,collision:true});
+ let data=copy(o.collisionParts?.length?o.collisionParts:o.shape==='recipe'&&o.parts?.length?o.parts:[def()]),idx=0;
+ function render(){
+ let t=data[idx],keys=['ox','oy','oz','yaw4','w','d','h'];
+ function update(){
+ let tmp=copy(data),obj=tmp[idx];if(obj){for(let k of keys)obj[k]=nn70(k);obj.collision=val70('use')==='yes';obj.shape=val70('kind')}
+ data=tmp;
+ preview70=tmp.map((b,i)=>{let [x,y]=xy70(o,b.ox||0,b.oy||0);return {...b,x:x-b.w/2,y:y-b.d/2,z:(o.z||0)+(b.oz||0),floorId:o.floorId,yaw:(o.yaw||0)+(b.yaw4||0),invalid:i!==idx||b.collision===false}});
+ msg70(L('生效盒数|Active|有効')+' '+tmp.filter(t=>t.collision!==false).length+' / '+tmp.length);requestRenderAll()
+ }
+ const num=k=>fld70(k,k==='yaw4'?'Yaw °':k,t[k]??0,['w','h','d'].includes(k)?.001:-9999);
+ desk70('碰撞编辑|Collider editor|衝突編集',note70((o.collisionParts?.length?'collisionParts':o.shape==='recipe'?'parts':'box')+' · '+o.id)+
+ (t?sel70('which','子件|Part|部品',Object.fromEntries(data.map((t,i)=>[i,(i+1)+' · '+(t.name||t.shape||'box')])),idx)+row70(sel70('use','碰撞|Solid|衝突',{yes:'开启|On|有効',no:'关闭|Off|無効'},t.collision===false?'no':'yes'),sel70('kind','形状|Shape|形状',Object.fromEntries([...new Set(['box','cyl_v','ramp','stairs',t.shape||'box'])].map(x=>[x,x])),t.shape))+
+ row70(...keys.slice(0,3).map(num))+row70(...keys.slice(4).map(num))+num('yaw4')+sel70('drag','左拖画布|Drag|ドラッグ',{xy:'移动 XY|Move XY|移動',z:'上下 Z|Height|上下',yaw:'旋转|Rotate|回転',size:'宽深|Size|幅・奥行',height:'高度|Resize Z|高さ'}):'')+
+ row70(bt70('add','新增|Add|追加'),bt70('remove','移除|Remove|削除'))+bt70('reset','恢复默认碰撞|Reset|既定に戻す')+bt70('apply','保存独立碰撞|Apply|適用',true),k=>{
+ update();if(k==='add'){data.push(def());idx=data.length-1;render()}else if(k==='remove'){data.splice(idx,1);idx=0;render()}else{
+ edit70('Collision',s=>{let a=s.items.find(x=>x.id===o.id);
+ if(k==='reset'){delete a.collisionParts;delete a.collision}
+ else{a.collisionParts=data;a.collision=data.some(t=>t.collision!==false)}})}
+ },e=>{if(e?.target.id==='i70which'){idx=+val70('which');render()}else update()},()=>{dragBox70=null});
+ if(t)dragBox70=e=>{
+ const base={...data[idx]},z=worldZ(o)+(base.oz||0),a=ray32(e.clientX,e.clientY,z),k=val70('drag'),ang=(o.yaw||0)*rad;
+ const set=(n,x)=>get70(n).value=fmt70(x);
+ const move=f=>{
+ if(!$('desk70')||!get70('ox'))return;
+ let x=f.clientX-e.clientX,y=e.clientY-f.clientY,s=Math.min(.05,2*half65(APP.cam3d)/$('canvas-3d').clientHeight),b=ray32(f.clientX,f.clientY,z);
+ if(k==='xy'&&a&&b){let dx=b.x-a.x,dy=b.y-a.y;set('ox',(base.ox||0)+dx*Math.cos(ang)+dy*Math.sin(ang));set('oy',(base.oy||0)-dx*Math.sin(ang)+dy*Math.cos(ang))}
+ if(k==='yaw')set('yaw4',(base.yaw4||0)+x*.6);
+ if(k==='z')set('oz',(base.oz||0)+y*s);
+ if(k==='height')set('h',Math.max(.01,base.h+y*s));
+ if(k==='size'){set('w',Math.max(.01,base.w+x*s));set('d',Math.max(.01,base.d+y*s))}update()
+ };window.addEventListener('mousemove',move);window.addEventListener('mouseup',()=>window.removeEventListener('mousemove',move),{once:true})
+ }
+ }
+ render()
+}
+
+
+let pose70='walk',hintTime70=0;
+const abilities70={
+ crouch:[1.2,1,.27,1.35,.27],crawl:[.62,.4,.28,.62,.76],side:[1.72,1.58,.16,.8,.33],vault:[.35,1.08,.9,.22,.96]},
+ poseNames70={walk:'站立|Stand|立つ',crouch:'下蹲|Crouch|しゃがむ',crawl:'爬行|Crawl|ほふく',side:'侧身|Squeeze|横歩き',vault:'翻越|Vault|乗り越え'};
+const baseHero70=()=>({name:'Player',link:true,...Object.fromEntries(Object.entries(abilities70).map(([k,v])=>[k,{on:true,v:v.slice()}]))});
+function checkHero70(h){
+ req70(h&&typeof h.name==='string'&&h.name.trim()&&typeof h.link==='boolean','角色名称 / link|Profile / link|名前 / link');
+ for(let k in abilities70){let p=h[k],a=p?.v;req70(typeof p?.on==='boolean'&&Array.isArray(a)&&a.length===5&&a.every(v=>Number.isFinite(v)&&v>=.01&&v<=12)&&(k==='vault'?a[0]<=a[1]&&a[2]<=4:a[1]<=a[0]&&a[4]>=a[2]&&a[2]>=.04&&a[4]<=3),k+' · '+L('检查尺寸及眼高|Check dimensions|寸法を確認'))}
+ return h
+}
+function validate6x70(s){
+ if(s.studio4?.reviews!=null)req70(Array.isArray(s.studio4.reviews)&&s.studio4.reviews.every(a=>a&&typeof a.id==='string'&&typeof a.text==='string'&&[a.x,a.y,a.z,a.yaw].every(Number.isFinite)),'studio4.reviews');
+ 
+ let m=s.studio4;
+ if(m?.profiles!=null){req70(Array.isArray(m.profiles)&&m.profiles.length&&Number.isInteger(m.active)&&m.profiles[m.active],'studio4.profiles / active');m.profiles.forEach(checkHero70)}
+ for(let o of s.items||[])if(o.interactLink!=null){
+ let l=o.interactLink;if(l.top&&l.bottom&&!l.a&&!l.b)l=o.interactLink={enabled:true,both:l.bidirectional!==false,reach:l.radius??1.2,type:'ladder',...l,a:l.top,b:l.bottom};
+ req70(typeof l.enabled==='boolean'&&typeof l.both==='boolean'&&Number.isFinite(l.reach)&&l.reach>0&&l.reach<=5&&['ladder','lift','passage'].includes(l.type)&&[l.a,l.b].every(p=>p&&s.floors.some(f=>f.id===p.floorId)&&[p.x,p.y,p.z,p.yaw].every(Number.isFinite)),o.id+' · interactLink')
+ }
+}
+let personal70;
+ try{personal70=checkHero70(read('motion70',null))}catch{personal70=baseHero70()}
+ function hero70(){let m=APP.scene.studio4;return m?.profiles?.[m.active]||personal70}
+function as70(h,k,orig=cfg){
+ if(k==='walk')return orig;let [height,eye,radius,walk,len]=h[k].v;
+ return {...orig,height,eye,radius,walk,run:walk,step:Math.min(orig.step,height*.35),spread70:len-radius}
+}
+function stand(x,y,z){
+ let p=baseStand70(x,y,z);if(p.why||!cfg.spread70)return p;
+ for(let d of [-1,1])for(let i=1,n=Math.ceil(cfg.spread70/cfg.radius);i<=n;i++){
+ let u=d*cfg.spread70*i/n,q=baseStand70(x+u*Math.cos(P.yaw||0),y+u*Math.sin(P.yaw||0),z);
+ if(q.why||Math.abs(q.z-p.z)>cfg.step+.001)return {...p,why:q.why||L('支撑不足|Unsupported|足場不足')}
+ }return p
+}
+function withCfg70(c,fn){let old=cfg;try{cfg=c;return fn()}finally{cfg=old}}
+const bool70={yes:'启用|On|有効',no:'禁用|Off|無効'},yn70=b=>b?'yes':'no';
+tools70.heroes=()=>{
+ const m=APP.scene.studio4||{},list=copy(m.profiles||[hero70()]);let i=m.active||0;
+ function page(){
+ let h=list[i];
+ function scan(){
+ let r={name:val70('hn').trim(),link:val70('link')==='yes'};
+ for(let k in abilities70)r[k]={on:val70(k)==='yes',v:abilities70[k].map((_,j)=>nn70(k+j))};
+ return list[i]=checkHero70(r)
+ }
+ let num=['净高 m|Height m|高さ m','眼高 m|Eye m|目線 m','半宽 m|Half width m|半幅 m','速度 m/s|Speed m/s|速度 m/s','半长 m|Half length m|半長 m'],vn=['最低 m|Min m|最小 m','最高 m|Max m|最大 m','最厚 m|Depth m|奥行 m','着地余量 m|Landing m|余裕 m','收身高度 m|Tucked m|屈み m'];
+ desk70('角色能力|Abilities|移動能力',row70(sel70('who','角色|Role|役割',Object.fromEntries(list.map((r,j)=>[j,r.name])),i),bt70('new','复制|Copy|複製'),bt70('del','删除|Delete|削除'))+fld70('hn','名称|Name|名前',h.name)+sel70('link','交互连接|Links|接続',bool70,yn70(h.link))+Object.keys(abilities70).map(k=>'<details><summary>'+L(poseNames70[k])+'</summary>'+sel70(k,'允许|Allow|許可',bool70,yn70(h[k].on))+h[k].v.map((v,j)=>fld70(k+j,(k==='vault'?vn:num)[j],v,.01,12)).join('')+'</details>').join('')+note70('站立参数沿用探索设置。半长沿视线方向。|Standing uses explorer settings. Length follows gaze.|立位は探索設定。長さは視線方向。')+row70(bt70('apply','应用到当前状态|Apply|適用',true),bt70('default','个人默认|My default|既定値'))+row70(bt70('out','导出|Export|出力'),bt70('in','导入|Import|取込'),bt70('test','节点对照|Compare|比較'))+'<input id="roleFile70" type="file" accept=".json" hidden>'+row70(...['a','b'].map((k,j)=>sel70('node'+k,k.toUpperCase(),opts70(APP.scene.nodes),APP.scene.nodes[j]?.id))),k=>{
+ if(k==='in')return $('roleFile70').click();
+ if(k==='del'){req70(list.length>1,'至少一个角色|Keep one|一つ必要');list.splice(i,1);i=0;return page()}
+ let r=scan();
+ if(k==='new'){i=list.push({...copy(r),name:r.name+' '+(list.length+1)})-1;return page()}
+ if(k==='out')return save('abilities.json',{schema:'workbench_abilities/v1',profile:r});
+ if(k==='default'){if(write('motion70',r)){personal70=copy(r);msg70('✓')}return}
+ if(k==='test')return query(undefined,()=>{
+ let [a,b]=['a','b'].map(t=>nodes.find(o=>o.id===val70('node'+t)));
+ req70(a&&b&&a!==b,'选择两个节点|Choose two nodes|二点を選択');
+ let yaw=P.yaw;try{P.yaw=Math.atan2(b.y-a.y,b.x-a.x);msg70(list.map(r=>r.name+' · '+['walk','crouch','crawl','side'].filter(g=>g==='walk'||r[g].on).map(g=>L(poseNames70[g])+(withCfg70(as70(r,g),()=>verify(a,b,[])).bad?' ×':' ✓')).join(' ')).join('\n'))}finally{P.yaw=yaw}
+ });
+ edit70(L('角色能力|Abilities|移動能力'),s=>Object.assign(s.studio4??={},{profiles:list,active:i}))
+ },e=>{if(e?.target===get70('who')){scan();i=nnSelect70('who');page()}});
+ $('roleFile70').onchange=async e=>{try{let t=JSON.parse(await e.target.files[0].text());req70(t.schema==='workbench_abilities/v1','schema');i=list.push(checkHero70(t.profile))-1;page()}catch(x){msg70(x.message,true)}}
+ }page()
+};
+const nnSelect70=k=>Number(val70(k));
+drawer70.push((b,o,item)=>item&&!o.assembly4?b('connector','交互连接|Travel link|移動リンク'):'');
+const linkTypes70={ladder:'爬梯|Ladder|はしご',lift:'升降|Lift|昇降',passage:'通道|Passage|通路'};
+function anchor70(a){return {...a,z:worldZ(a)}}
+const safe70=a=>{let p=stand(a.x,a.y,a.z);return !p.why&&Math.abs(p.z-a.z)<=.08};
+tools70.connector=()=>{
+ let o=item6(),l=o.interactLink||{},html=sel70('kind','类型|Type|種類',linkTypes70,l.type)+row70(sel70('enabled','',bool70,yn70(l.enabled!==false)),sel70('both','',{yes:'双向|Both|双方向',no:'A → B'},yn70(l.both!==false)))+fld70('reach','触发半径 m|Reach m|距離 m',l.reach||1.2,.1,5);
+ for(let k of ['a','b']){
+ let a=l[k]||{floorId:o.floorId,x:o.x+o.w/2,y:o.y+(k==='a'?-1:o.d+1),z:o.z||0,yaw:90};
+ html+='<hr>'+row70(sel70(k+'f',k.toUpperCase(),opts70(APP.scene.floors),a.floorId),bt70(k,'拾取|Pick|取得'))+row70(...['x','y'].map(t=>fld70(k+t,t,fmt70(a[t]))))+row70(fld70(k+'z','Z',a.z),fld70(k+'yaw','°',a.yaw))
+ }
+ function readLink(){return {type:val70('kind'),enabled:val70('enabled')==='yes',both:val70('both')==='yes',reach:nn70('reach'),...Object.fromEntries(['a','b'].map(k=>[k,{floorId:val70(k+'f'),...Object.fromEntries(['x','y','z','yaw'].map(t=>[t,nn70(k+t)]))}]))}}
+ function check(){let r=readLink();return query(undefined,()=>{for(let p of [r.a,r.b])req70(!r.enabled||safe70(anchor70(p)),'端点无法站立，请检查层与标高|Unsafe endpoint|端点が危険');return r})}
+ desk70('交互连接|Travel link|移動リンク',html+note70('Z 相对所选楼层。探索靠近后按 E。|Z relative to floor. E to use.|階相対 Z。E で使用。')+row70(bt70('go','应用|Apply|適用',true),bt70('remove','解除|Remove|解除')),k=>{
+ if(k==='a'||k==='b'){msg70(L('点击 3D 表面|Pick a surface|面を選択'));pick70=p=>{if(!p)return;let f=getFloorById(val70(k+'f'));for(let t of ['x','y','z'])get70(k+t).value=fmt70(p[t]-(t==='z'?f.baseZ:0));pick70=null;get70(k+'x').dispatchEvent(new Event('input',{bubbles:true}))};return}
+ let r=k==='go'?check():null;edit70(L('交互连接|Travel link|移動リンク'),s=>{let t=s.items.find(v=>v.id===o.id);if(r)t.interactLink=r;else delete t.interactLink})
+ },()=>{check();msg70('A → B ✓')})
+};
+
+// R7.1.2 • vertical travel. All geometry uses world metres except serialized z.
+function suspect71(o){
+ if(['stairs','ramp'].includes(o.shape))return false;
+ const label=o.id+' '+(o.name||'').split(/[（(]/)[0],parts=Array.isArray(o.parts)?o.parts:[],
+ rails=parts.filter(p=>p.h>=o.h*.72&&Math.max(p.w,p.d)<.23),
+ rungs=new Set(parts.filter(p=>p.h<.18&&Math.max(p.w,p.d)>.21).map(p=>Math.round(p.oz*10)));
+ return /爬梯|直梯|竖梯|ladder|はしご/i.test(label)||
+ (o.h>=1.2&&Math.max(o.w,o.d)<=1.5&&!/窗|window|栅栏|fence/i.test(label)&&rails.length>=2&&rungs.size>=3&&Math.min(o.w,o.d)<.46)||
+ (/竖井|梯井|shaft|井口/i.test(label)&&!/(rail|护栏|挡墙|封墙|管梁|料架|rack|wall|pier|beam|lamp)/i.test(label)&&o.h>=1.2)
+}
+function candidates71(){
+ return APP.scene.items.filter(o=>belongs53(o,APP.worldState==='inner'?'inner':'surface')&&(o.interactLink||suspect71(o)))
+}
+function fault71(a){
+ let p=stand(a.x,a.y,a.z);
+ if(p.why){
+ if(/支撑|足場|support|地坪边界/i.test(p.why))return '支撑不足或标高不符 · '+p.why;
+ return '落脚受阻或净空不足 · '+p.why
+ }
+ return Math.abs(p.z-a.z)>.08?'标高不符，实际支撑 '+fmt70(p.z)+' m':''
+}
+function center71(o){return {x:o.x+o.w/2,y:o.y+o.d/2}}
+function propose71(o){
+ let c=center71(o),z=worldZ(o),fs=APP.scene.floors,lo=getFloorById(o.floorId)||fs[0],
+ high=fs.filter(f=>f.baseZ>z+.35).sort((a,b)=>Math.abs(a.baseZ-z-o.h)-Math.abs(b.baseZ-z-o.h))[0];
+ let hi=high||lo,zt=high?hi.baseZ:z+o.h;
+ let best,score=-Infinity;
+ for(let turn of [0,180,90,270]){
+ let yaw=(o.yaw||0)+(o.w>=o.d?90:0)+turn,dx=Math.cos(yaw*rad),dy=Math.sin(yaw*rad);
+ let pt=(sign,d,t,f,h)=>({x:fmt70(c.x+sign*dx*d-dy*t),y:fmt70(c.y+sign*dy*d+dx*t),floorId:f.id,z:fmt70(h-f.baseZ),yaw:fmt70((yaw+(sign<0?180:0)+720)%360)});
+ for(let t of [0,.18,-.18,.35,-.35]){
+ // Test the throat separately: an empty landing beyond a closed handrail is unsafe.
+ for(let signB of [-1,1]){
+ let ends=[],s=(turn<90||turn===180?2:0)-Math.abs(t)*3+(signB<0?.3:0);
+ for(let [sign,f,h] of [[1,hi,zt],[signB,lo,z]]){
+ let pick,top=-Infinity;
+ for(let d of [.62,.48,.78,.94,1.12,1.32]){
+ let p=pt(sign,d,t,f,h),a=anchor70(p);
+ let blocked=opening71(o,p);
+ let w=(fault71(a)?-100:0)-(blocked?30:0)-Math.abs(d-.62)*4;
+ for(let off of [-.13,.13])if(!fault71(anchor70(pt(sign,d,t+off,f,h))))w+=.4;
+ if(w>top){pick=p;top=w}
+ }
+ s+=top;ends.push(pick)
+ }
+ if(s>score){score=s;best={type:'ladder',enabled:true,both:true,reach:.95,a:ends[0],b:ends[1]}}
+ }
+ }
+ }
+ return best
+}
+function check71(r){
+ let a=anchor70(r.a),b=anchor70(r.b),issues=[];
+ if(Math.abs(a.z-b.z)<.35&&r.type==='ladder')issues.push('标高异常 · 两端高差不足 0.35 m');
+ for(let [k,p] of [['A',a],['B',b]]){
+ let problem=fault71(p);if(problem)issues.push(k+' '+problem)
+ }
+ return issues
+}
+function map71(o,p,k){
+ let a=anchor70(p),c=center71(o),w=Math.max(3.6,dist(a,c)*2.5),x=c.x-w/2,y=c.y-w/2;
+ let rect=(u,v,b,d,t,col)=>'<rect x="'+(u-b/2)+'" y="'+(v-d/2)+'" width="'+b+'" height="'+d+'" fill="'+col+'" transform="rotate('+t+' '+u+' '+v+')"/>';
+ return '<div style="flex:1;min-width:0">'+k+' · '+esc(p.floorId)+' · '+fmt70(a.z)+' m<svg style="display:block;width:100%;background:#182333;border-radius:8px;margin-top:5px" viewBox="'+[x,y,w,w].join(' ')+'">'+
+ grounds.filter(g=>g.reachable!==false&&Math.abs(g.z-a.z)<.08).map(g=>rect(g.x+g.w/2,g.y+g.d/2,g.w,g.d,0,'#426079')).join('')+
+ solids.filter(b=>b.z<a.z+cfg.height&&b.z+b.h>a.z+.05&&dist(c,b)<w+b.ext).map(b=>rect(b.x,b.y,b.w,b.d,Math.atan2(b.s,b.c)/rad,'#ab7873')).join('')+
+ rect(c.x,c.y,o.w,o.d,o.yaw||0,'#ffc269')+'<circle cx="'+a.x+'" cy="'+a.y+'" r="'+cfg.radius+'" fill="'+(fault71(a)?'#fd6464':'#60e1bb')+'"/><path stroke="white" stroke-width=".04" d="M'+a.x+' '+a.y+'l'+.43*Math.cos(p.yaw*rad)+' '+.43*Math.sin(p.yaw*rad)+'"/></svg></div>'
+}
+tools70.cross=()=>{
+ let list=candidates71(),title='跨层通行诊断|Vertical travel|階間移動';
+ function index(){
+ desk70(title,(live?note70('当前位置 · '+reason71(hero70(),nearLink70(hero70()))):'')+note70('当前布局 · '+(graph6?current6():APP.worldState)+' · 缺连接 '+list.filter(o=>!o.interactLink).length+' / 共 '+list.length)+
+ (APP.scene.validateActiveOnly?note70('注意 · 当前仅验证活动层，请先关闭单层验证。'):'')+note70(live?'探索中只读。退出探索后可补全。':'选择疑似模型预览。已有连接仅检查，普通步阶不需要 E。')+
+ query(undefined,()=>list.map((o,i)=>{
+ let r=o.interactLink;
+ return '<hr>'+bt70('id'+i,o.name||o.id)+note70(r?((r.enabled?'已有':'已禁用')+' · '+(r.both?'双向':'单向')+' · '+r.reach+' m '+(check71(r).join(' / ')||'端点可站立')):'缺连接 · '+(live?'退出探索后处理':'预览建议 →'))
+ }).join('')),k=>detail(list[+k.slice(2)]))
+ }
+ function detail(o){
+ const saved=o.interactLink,r=saved||query(undefined,()=>propose71(o)),ro=live||!!saved;
+ let body=row70(bt70('list','‹ 返回列表'),'<strong>'+esc(o.name||o.id)+'</strong>')+
+ '<div id="maps71" class="row70"></div>'+note70('俯视 · 黄为模型，蓝为支撑面，棕为碰撞体，圆点为站位，白线为朝向。')+
+ '<fieldset style="padding:0;border:0;min-width:0" '+(ro?'disabled':'')+'>';
+ for(let k of ['a','b'])body+=sel70(k+'f',k.toUpperCase()+' 楼层',opts70(APP.scene.floors),r[k].floorId)+row70(...['x','y','z','yaw'].map((t,i)=>fld70(k+t,['X','Y','相对 Z','朝向 °'][i],r[k][t]??0)));
+ body+=fld70('reach','触发半径 m',r.reach,.1,5)+'</fieldset>'+note70('只验证站位，未验证到达路线。'+(ro?'只读检查。':'双向爬梯 · 写入 '+(graph6?current6():APP.worldState)+'，子状态按继承关系生效。'))+
+ (ro?'':row70(bt70('reset','重算'),bt70('apply','确认补全',true)));
+ function read(){
+ let v=copy(r);v.reach=nn70('reach');
+ for(let k of ['a','b']){v[k].floorId=val70(k+'f');for(let t of ['x','y','z','yaw'])v[k][t]=nn70(k+t)}
+ return v
+ }
+ function preview(){
+ return query(undefined,()=>{
+ let v=read(),bad=saved?check71(v):issues71(o,v);
+ $('maps71').innerHTML=map71(o,v.a,'A')+map71(o,v.b,'B');
+ msg70(bad.join(' / ')||'✓ 两端可站立 · 高差 '+fmt70(Math.abs(worldZ(v.a)-worldZ(v.b)))+' m',!!bad.length);
+ return bad.length?null:v
+ })
+ }
+ desk70(title,body,k=>{
+ if(k==='list')return index();
+ if(k==='reset')return detail(o);
+ if(k!=='apply'||ro)return;
+ let v=preview();if(!v)return;if(APP.scene.validateActiveOnly)throw Error('请先关闭仅验证活动层');
+ impact71(o,v);
+ edit70('已补全双向连接 · 可撤销',s=>{
+ let t=s.items.find(a=>a.id===o.id);if(!t||t.interactLink)throw Error('对象已变更，请重新检查');t.interactLink=v
+ })
+ },preview)
+ }
+ index()
+}
+
+function clear71(){
+ let el=$('hint70');if(el){el.hidden=true;el.textContent=''}
+ hintTime70=-Infinity
+}
+function reason71(h,n){
+ if(!h.link)return '能力限制 · 请在角色能力中启用交互连接';
+ if(pose70!=='walk')return '姿态限制 · 请先恢复站立再按 E';
+ if(n)return fault71(n.to)||'可按 E 通行';
+ const options=[];
+ for(let o of candidates71()){
+ let r=o.interactLink;
+ if(!r){options.push({d:dist(P,center71(o)),why:'缺连接 · 请退出探索，在跨层通行诊断中补全'});continue}
+ for(let k of ['a','b']){
+ let a=anchor70(r[k]),d=dist(a,P),dz=Math.abs(a.z-P.z);
+ let why=!r.enabled?'连接已禁用':k==='b'&&!r.both?'单向连接 · 仅允许从 A 出发':
+ dz>.34?'标高不符 · 高差 '+dz.toFixed(2)+' m，容差 0.34 m':
+ '超出触发距离 · 当前 '+d.toFixed(2)+' m，半径 '+r.reach+' m';
+ options.push({d:d+(dz>.34?Math.min(1,dz):0),why})
+ }
+ }
+ return options.sort((a,b)=>a.d-b.d)[0]?.why||'附近无可用连接 · 请检查场景状态和楼层'
+}
+
+// Enforce a clear approach for new suggestions, preserving legacy travel semantics.
+function opening71(o,p){
+ let c=center71(o),a=anchor70(p),steps=Math.min(80,Math.ceil(dist(c,a)/.09));
+ return solids.find(b=>{
+ if(b.id===o.id||b.z>=a.z+cfg.height||b.z+b.h<=a.z+cfg.step)return false;
+ for(let i=1;i<=steps;i++){
+ let q=local(b,c.x+(a.x-c.x)*i/steps,c.y+(a.y-c.y)*i/steps,Math.min(cfg.radius*.68,dist(c,a)*i/steps*.72));
+ if(q&&q.top>a.z+cfg.step)return true
+ }
+ })
+}
+function issues71(o,v){
+ let bad=check71(v);
+ for(let k of ['a','b']){
+ let b=opening71(o,v[k]);if(b)bad.push(k.toUpperCase()+' 开口受阻 · '+b.name)
+ }
+ return bad
+}
+// Simulate the native state delta on a clone before making one undoable edit.
+function impact71(o,v){
+ if(!graph6)return;
+ let g=copy(graph6),s=copy(APP.scene),previous=APP.scene;
+ flushScene66(g,s);
+ let before=copy(g);
+ s.items.find(t=>t.id===o.id).interactLink=v;flushScene66(g,s);
+ for(let id of gList6()){
+ if(id===g.current)continue;
+ let next=materialize6(id,g),obj=next.items.find(t=>t.id===o.id);
+ if(!obj?.interactLink)continue;
+ let old=materialize6(id,before).items.find(t=>t.id===o.id);
+ if(sameLink71(old?.interactLink,obj.interactLink))continue;
+ if(old?.interactLink)throw Error(id+' 已有不同连接，请分别在目标状态补全');
+ if(['x','y','w','d','h','yaw','floorId','z'].some(k=>obj[k]!==o[k]))throw Error(id+' 模型位置或尺寸不同，请分别在目标状态补全');
+ try{
+ APP.scene=next;
+ let bad=query(undefined,()=>issues71(obj,obj.interactLink));
+ if(bad.length)throw Error(id+' · '+bad.join(' / ')+'，请分别在目标状态补全')
+ }finally{APP.scene=previous}
+ }
+}
+// State merges can reorder keys even when all serialized values are identical.
+function sameLink71(a,b){
+ if(a===b)return true;
+ if(!a||!b||typeof a!=='object'||typeof b!=='object'||Array.isArray(a)!==Array.isArray(b))return false;
+ let keys=Object.keys(a);
+ return keys.length===Object.keys(b).length&&keys.every(k=>Object.hasOwn(b,k)&&sameLink71(a[k],b[k]))
+}
+
+function nearLink70(h){
+ if(!h.link)return;
+ let best,near=Infinity;
+ for(let o of APP.scene.items){let r=o.interactLink;if(!r?.enabled||!belongs53(o,APP.worldState==='inner'?'inner':'surface'))continue;
+ for(let k of r.both?['a','b']:['a']){let a=anchor70(r[k]),d=dist(P,a);if(d>r.reach||Math.abs(P.z-a.z)>.34||d>=near)continue;near=d;best={o,r,to:anchor70(k==='a'?r.b:r.a)}}
+ }return best
+}
+function jump70(p){clear71();lastHeading70=null;
+ let yaw=Number.isFinite(p.yaw)?p.yaw*rad:P.yaw;Object.assign(P,{x:p.x,y:p.y,z:p.z,yaw,ty:yaw,face:yaw,vx:0,vy:0});keys={};travel=null;smoothZ54=null;hit=null;arm=cfg.distance;follow=yaw;pose70='walk';
+ $('canvas-3d').animate?.([{opacity:.12},{opacity:1}],{duration:280})
+}
+function passage70(h){
+ let c=Math.cos(P.yaw),s=Math.sin(P.yaw),v=h.vault.v,top=0,front=null,end=0,roof=Infinity;
+ for(let d=0;d<=1.05+v[2]+cfg.radius*2+v[3];d+=.045){
+ let x=P.x+d*c,y=P.y+d*s,high=0;
+ for(let g of grounds)if(x>=g.x&&x<=g.x+g.w&&y>=g.y&&y<=g.y+g.d){
+ if(g.z>P.z+cfg.step)roof=Math.min(roof,g.z-(g.h||.14)-P.z);
+ else if(g.reachable===false&&forbidden(g,x,y,P.z,cfg.radius))return
+ }
+ for(let b of solids){
+ let a=local(b,x,y,cfg.radius+cfg.margin);if(!a||a.top<=P.z+cfg.step)continue;
+ if(b.z>=P.z+cfg.height){roof=Math.min(roof,b.z-P.z);continue}
+ high=Math.max(high,a.top-P.z)
+ }
+ if(high>0){if(front==null)front=d;top=Math.max(top,high);end=d;if(top>v[1]||end-front>v[2]+2*(cfg.radius+cfg.margin)+.05)return}
+ if(front==null&&d>.96)return;
+ if(front!=null&&d-end>=v[3]&&top>=v[0]&&top+v[4]+.03<=roof){let a=stand(x,y,P.z);if(!a.why&&Math.abs(a.z-P.z)<=cfg.step)return a;return}
+ }}
+function specialKey70(e){
+ if(e.code==='KeyM'&&!conflict54){if(!e.repeat)$('desk70')?close70():tools70.nav();return true}
+ if(tour70&&!e.repeat)stopTour70();
+ 
+ const k=({KeyC:'crouch',KeyX:'crawl',KeyZ:'side',Space:'vault',KeyE:'link'})[e.code];if(!k||paused54||conflict54)return false;if(e.repeat)return true;if(travel){if(k==='link')showToast('正在沿路径移动，请停稳后按 E');return true}
+ let h=hero70(),bad=()=>showToast(L('当前空间或能力不允许|Insufficient space or ability|空間・能力不足'));
+ if(k==='link'){
+ let n=nearLink70(h);
+ if(pose70!=='walk'||!h.link||!n||!safe70(n.to))showToast(reason71(h,n));
+ else jump70(n.to);
+ return true
+ }
+ if(k==='vault'){
+ let p=h.vault.on&&safe70(P)&&passage70(h);
+ if(p&&pose70==='walk'&&safe70(p))jump70(p);else bad()
+ }else{
+ let t=k===pose70?'walk':k;
+ if((t==='walk'||h[t].on)&&withCfg70(as70(h,t),()=>safe70(P))){pose70=t;P.vx=P.vy=0;smoothZ54=null}else bad()
+ }return true
+}
+function hint70(now){
+ if(paused54||conflict54||travel){clear71();return}
+ const throttle=now-hintTime70<180;
+ let el=$('hint70');if(!el){el=document.createElement('div');el.id='hint70';el.className='glass6';document.body.append(el)}
+ let h=hero70(),l=nearLink70(h),a=[];
+ if(pose70!=='walk')a.push(L(poseNames70[pose70])+' · '+L('再按同键起身|Repeat to stand|同じキーで立つ'));
+ else if(l)a.push(safe70(l.to)?'E '+L(linkTypes70[l.r.type])+' · '+(l.o.name||l.o.id)+' → '+l.to.floorId+' / '+fmt70(l.to.z)+' m':'E · '+reason71(h,l));
+ else if(hit&&!travel){if(throttle&&!el.textContent.startsWith("E"))return;hintTime70=now;
+ let t={x:P.x+Math.cos(P.yaw)*.42,y:P.y+Math.sin(P.yaw)*.42};
+ for(let [k,key] of [['crouch','C'],['crawl','X'],['side','Z']])if(h[k].on&&withCfg70(as70(h,k),()=>safe70(P)&&!trace(P,t).why))a.push(key+' '+L(poseNames70[k]));
+ if(h.vault.on&&passage70(h))a.push('Space '+L(poseNames70.vault))
+ }
+ el.hidden=!a.length;let text=a.join(' · ');if(el.textContent!==text)el.textContent=text
+}
+
+let pins70=[],prior70=null,tour70=null;
+function stopTour70(){clearInterval(tour70);tour70=null}
+const spot70=()=>({x:P.x,y:P.y,z:P.z,yaw:P.yaw/rad,state:which54()});
+function review70(){
+ let reviews=APP.scene.studio4?.reviews||[];
+ return {schema:'workbench_review/v1',state:which54(),room:APP.scene.roomMeta,units:'m',navigationOnly:true,reviews}
+}
+function reviewFile70(md){
+ let r=review70();
+ if(!md)return save('review.json',r);
+ save('review.md','# '+L('空间评审|Spatial review|空間レビュー')+' · '+r.state+'\n\n'+L('坐标为世界米。切位不计通行验收。|World metres. Teleports do not verify paths.|世界座標 m。移動は経路検証外。')+'\n\n'+r.reviews.map(a=>'## '+a.id+' · '+(a.target||'')+'\n\n'+[a.x,a.y,a.z].map(fmt70).join(', ')+' m / '+fmt70(a.yaw)+'°\n\n'+a.text.replaceAll('<','&lt;')).join('\n\n'))
+}
+tools70.nav=()=>{
+ if(!live||conflict54)return;
+ stopTour70();
+ let list=[],level='',f=APP.scene.floors.slice().sort((a,b)=>Math.abs(a.baseZ-P.z)-Math.abs(b.baseZ-P.z))[0];
+ level=f.id;
+ const visit=a=>{
+ req70(a&&safe70(a),'无法在此站立，请换落点|No safe landing|着地不可');
+ prior70=spot70();jump70(a);showToast(L('评审切位 · 未验证路径|Review jump · path untested|経路未検証'))
+ };
+ function draw(){
+ let floor=getFloorById(level),on=o=>o.floorId===level||(!o.floorId&&floor===APP.scene.floors[0]),gs=grounds.filter(on),ns=nodes.filter(on),other=APP.scene.items.filter(on),arr=gs.length?gs:[{x:P.x-5,y:P.y-5,w:10,d:10}];
+ let x=Math.min(...arr.map(o=>o.x)),y=Math.min(...arr.map(o=>o.y)),w=Math.max(...arr.map(o=>o.x+o.w))-x,h=Math.max(...arr.map(o=>o.y+o.d))-y,r=Math.max(w,h)/75;
+ let rect=(o,t)=>'<rect x="'+o.x+'" y="'+o.y+'" width="'+o.w+'" height="'+o.d+'" transform="rotate('+(o.yaw||0)+' '+(o.x+o.w/2)+' '+(o.y+o.d/2)+')" fill="'+t+'"/>',dot=(a,col)=>'<circle cx="'+a.x+'" cy="'+a.y+'" r="'+r+'" fill="'+col+'"/>';
+ let svg='<svg id="map70" viewBox="'+[x-r,y-r,w+r*2,h+r*2].join(' ')+'">'+gs.map(g=>rect(g,g.reachable===false?'#d67d6666':'#77a8d533')).join('')+other.filter(o=>o.collision!==false&&o.viewRole!=='ceiling'&&o.viewRole!=='roof').map(o=>rect(o,'#76869966')).join('')+ns.map(o=>dot(o,'#1979e7')).join('')+((APP.scene.studio4?.reviews||[]).filter(on).map(o=>dot(o,'#dc753d')).join(''))+dot(P,'#19ad80')+'</svg>';
+ list=ns.map(o=>({...o,z:o.z,name:o.name||o.id})).concat(pins70.filter(o=>o.state===which54()&&on(o)),(APP.scene.studio4?.reviews||[]).filter(on).map(o=>({...o,name:o.text.slice(0,35)})));
+ for(let b of APP.scene.cameraBookmarks||[]){
+ let c=b.cam||{},q=ns.find(a=>a.id===c.fpvNodeId)||{x:c.targetX,y:c.targetZ,z:floor.baseZ};
+ if([q.x,q.y,q.z].every(Number.isFinite))list.push({...q,name:'⌖ '+b.name})
+ }
+ const planes=(u,v)=>gs.filter(g=>g.reachable!==false&&u>=g.x&&u<=g.x+g.w&&v>=g.y&&v<=g.y+g.d).sort((a,b)=>b.z-a.z);
+ desk70('空间评审|Review|空間レビュー',sel70('floor','地图|Map|マップ',opts70(APP.scene.floors),level)+svg+note70('点击地坪切位，绿色为当前位置投影。书签取焦点投影。切位不验证路径。|Pick ground. Green shows position. Bookmarks use target. No path test.|床を選択。緑は現在地。視点の注視点に移動。経路未検証。')+row70(bt70('back','返回|Back|戻る'),bt70('pin','临时标点|Pin|仮地点'),bt70('tour','巡检|Tour|巡回'))+list.map((o,i)=>bt70('jump'+i,o.name||o.id)).join(' ')+fld70('comment','此处批注|Note here|注釈','')+row70(bt70('note','记录|Record|記録',true),bt70('md','Markdown'),bt70('json','JSON'))+note70('节点巡检每 4 秒切位，任意键停止。|Tour every 4s, key to stop.|4秒ごとに移動。キーで停止。'),k=>{
+ if(k==='back'){req70(prior70&&prior70.state===which54(),'本态无记录|No history|履歴なし');visit(prior70);return close70()}
+ if(k==='pin'){pins70.push({...spot70(),floorId:f.id,name:L('临时|Pin|仮')+' '+(pins70.length+1)});level=f.id;return draw()}
+ if(k==='md'||k==='json')return reviewFile70(k==='md');
+ if(k==='note'){
+ let text=val70('comment').trim();req70(text,'请输入批注|Add text|入力してください');
+ let target=APP.scene.items.filter(o=>Math.abs(worldZ(o)-P.z)<2.5).map(o=>({id:o.id,d:Math.hypot(o.x+o.w/2-P.x,o.y+o.d/2-P.y)})).sort((a,b)=>a.d-b.d)[0];
+ let a={...spot70(),text,id:uid70('review'),floorId:f.id,target:target?.d<2?target.id:null};
+ pushUndo('Review');((APP.scene.studio4??={}).reviews??=[]).push(a);if(graph6)flush6();level=f.id;draw();msg70(a.id);return
+ }
+ if(k==='tour'){
+ let tour=ns.filter(safe70);req70(tour.length,'无安全节点|No safe node|有効な地点なし');close70();
+ const next=()=>{if(!live||paused54||!tour.length||!safe70(tour[0]))return stopTour70();visit(tour.shift());if(!tour.length)stopTour70()};
+ tour70=setInterval(next,4000);next();return
+ }
+ visit(list[+k.slice(4)]);close70()
+ },e=>{if(e?.target===get70('floor')){level=val70('floor');draw()}});
+ $('map70').onclick=e=>{let svg=$('map70'),p=new DOMPoint(e.clientX,e.clientY).matrixTransform(svg.getScreenCTM().inverse());try{let a=planes(p.x,p.y).map(g=>({x:p.x,y:p.y,z:g.z})).find(safe70);visit(a);close70()}catch(x){msg70(x.message,true)}}
+ }draw()
+}
+
+let pending70=null;
+// R7.1.2 • Read-only comparison of two selected local files. No scene installation.
+function inspect711(d){
+ const schema=d?.schema||'scene',full=schema==='scene_backup/v1';
+ if(!object6(d)||(!full&&schema!=='scene'&&!/^universal_room_workbench_project\/v(2\.2|3\.2|4\.0)$/.test(schema)))throw Error('请选择布局工程或完整备份。交接、评审、皮肤包和差异报告不能用于恢复。');
+ if(full&&(!object6(d.skin)||!Array.isArray(d.skin.sheets)||!d.scene))throw Error('备份缺少 scene 或 skin.sheets，请重新导出。');
+ let s=d.baseScene??d.scene??d;
+ if(!Array.isArray(s?.items)||(d.states!=null&&!Array.isArray(d.states)))throw Error('布局缺少 items 或状态结构无效。');
+ const states=d.states??s.states??[], skins=d.stateSkins||{};
+ return {schema,full,states:states.map(a=>a.id),current:d.currentState??null,items:s.items.length,grounds:s.grounds?.length||0,nodes:s.nodes?.length||0,doors:s.doors?.length||0,sheets:d.skin?.sheets?.length??null,stateSkins:Object.keys(skins)}
+}
+function compare711(a,b){
+ let first=inspect711(a),second=inspect711(b);
+ if(!second.full)throw Error('第二份请选择新下载的完整备份（含贴图）。');
+ let result={schema:'workbench_migration_review/v1',version:'R7.1.2',first,second,added:0,removed:0,changed:0,paths:[],omitted:0};
+ function diff(x,y,path,depth){
+ if(x===y)return;
+ if(depth>120)throw Error('嵌套层次过深，请检查 JSON。');
+ if(x&&y&&typeof x==='object'&&typeof y==='object'&&Array.isArray(x)===Array.isArray(y)){
+ for(let k of new Set([...Object.keys(x),...Object.keys(y)])){
+ if((!path&&k==='saved_at')||(k==='exported_at'&&(/^\/skin$|^\/stateSkins\/[^/]+$/.test(path))))continue;
+ diff(Object.hasOwn(x,k)?x[k]:undefined,Object.hasOwn(y,k)?y[k]:undefined,path+'/'+k.replaceAll('~','~0').replaceAll('/','~1'),depth+1)
+ }
+ return
+ }
+ const kind=x===undefined?'added':y===undefined?'removed':'changed';result[kind]++;
+ if(result.paths.length<300)result.paths.push({kind,path});else result.omitted++
+ }
+ diff(a.scene||a.baseScene?a:{scene:a},b,'',0);
+ return result
+}
+tools70.upgrade711=()=>{
+ let report,seq=0;
+ const mk=(i,t)=>'<label style="display:block">'+t+'<input style="width:100%;display:block;margin:6px 0" type="file" accept=".json" id="compare711'+i+'"></label>';
+ desk70('升级核对 · R7.1.2|Upgrade check|移行確認',
+ note70('从 R6.8 直接导入原工程或完整备份，无需经过 R7.0。保留原档和素材，先核对导入预检，再另存完整备份并重开。')+
+ '<details><summary>格式与回退说明</summary>'+note70('v2.2 / v3.2 旧档可直接预检。R7 编辑用 v4.0，恢复用 scene_backup/v1。交接包不含完整资源。v3.2 兼容副本会移除连接、结构联动、能力和碰撞相对旋转。回退优先打开旧版原备份。')+'</details>'+
+ note70('建议比较迁移前后两份完整备份。只读取本地文件，不替换工作区。')+
+ mk(0,'① 原工程或旧备份')+mk(1,'② 新完整备份')+
+ '<div id="summary711" style="overflow-wrap:anywhere"></div>'+row70(bt70('run','核对差异',true),bt70('save','下载报告'))+
+ note70('忽略保存和皮肤导出时间。按数组顺序核对，新增默认值也会列出。报告只列路径，最多 300 项。仍须重开并检查贴图及通行。'),k=>{
+ if(k==='save'){if(!report)throw Error('请先完成核对。');save('R712_migration_review.json',report);return}
+ const summary=$('summary711'),id=++seq,files=[0,1].map(i=>$('compare711'+i).files[0]);
+ report=null;summary.textContent='';
+ if(!files.every(Boolean))throw Error('请先选择两份 JSON 文件。');
+ msg70('正在核对…');
+ Promise.all(files.map(f=>f.text().then(t=>JSON.parse(t.replace(/^\uFEFF/,''))))).then(([a,b])=>{
+ if(!summary.isConnected||seq!==id)return;
+ let r=compare711(a,b);report=r;
+ const desc=v=>esc(v.schema)+'<br>基础或单态物件 '+v.items+' · 显式状态 '+v.states.length+' · 主图集 '+(v.sheets??'未提供');
+ let rows=r.paths.slice(0,12).map(q=>'<div>'+({removed:'−',added:'+',changed:'Δ'})[q.kind]+' '+esc(q.path)+'</div>').join('');
+ summary.innerHTML='<hr>① '+desc(r.first)+'<hr>② '+desc(r.second)+'<hr><div style="font:11px/1.6 monospace">'+rows+'</div>';
+ msg70('新增 '+r.added+' · 缺失 '+r.removed+' · 变化 '+r.changed+(r.first.full?'':'。源文件为布局，无法证明贴图完整。')+(r.omitted?' 另有 '+r.omitted+' 项未列出。':''),!!(r.removed||r.changed));
+ }).catch(()=>{if(summary.isConnected&&seq===id){report=null;msg70('文件无法核对，请检查 JSON 格式及文件类型。第二份须为完整备份。',true)}})
+ },()=>{seq++;report=null;$('summary711').textContent=''})
+}
+
+function prep70(k){
+ let warn=[],doc;
+ if(k==='backup')doc=complete51();
+ else if(k==='current')doc=JSON.parse(IO_TOOLS.buildAIHandoffPackage());
+ else if(k==='report')doc={...review70(),audit:AUDIT_ENGINE.computeAudit()};
+ else if(k==='role')doc={schema:'workbench_abilities/v1',profile:hero70()};
+ else {
+ doc=copy(payload51());
+ if(k==='all'){
+ Object.assign(doc,{schema:'workbench_multi_handoff/v1',sourceSchema:project51,scope:'all-states',includesImages:false,summary:JSON.parse(IO_TOOLS.buildAIHandoffPackage()).audit_summary});
+ if(!graph6)Object.assign(doc,{baseScene:copy(APP.scene),states:[{id:'s1',name:'1',parent:'base',overrides:{}}],currentState:'s1',stateVersion:1})
+ }
+ if(k==='clean'||k==='old'){
+ let d={schema:k==='old'?v32:project51};
+ for(let t of doc.baseScene&&doc.states?['stateVersion','currentState','baseScene','states']:['scene'])d[t]=doc[t];
+ function unview(sc){if(!sc)return;delete sc.soloFloorId}
+ unview(d.scene);unview(d.baseScene);
+ for(let a of d.states||[]){unview(a.detachedBase);unview(a.overrides)}
+ for(let t in doc)if(!Object.hasOwn(d,t)&&!['saved_at','cam2d','cam3d','theme_id','scene'].includes(t))warn.push(t);
+ doc=d;
+ if(k==='old'){
+ const strip=o=>{if(!o||typeof o!=='object')return;
+ for(let t of Object.keys(o))if(['studio4','assembly4','interactLink','yaw4'].includes(t)){warn.push(t);delete o[t]}else strip(o[t])};
+ strip(doc)
+ }
+ }
+ }
+ if(['clean','edit','old','backup','all'].includes(k)){
+ let r=new67({name:k});scan67(copy(doc),r);let bad=r.rows.find(t=>t.level==='error');
+ if(bad)throw Error(bad.path+' · '+bad.message);
+ for(let a of r.rows)if(a.level==='warn'&&r.ack)warn.push(a.path)
+ }
+ return {doc,warn:[...new Set(warn)]}
+}
+tools70.export=()=>{
+ let plan;
+ let options={clean:'洁净工程 v4.0|Clean v4.0|設計用 v4.0',edit:'编辑存档 v4.0|Editing v4.0|編集用 v4.0',backup:'完整备份|Full backup|完全バックアップ',current:'AI · 当前状态|AI · Current|AI · 現在',all:'AI · 全部状态|AI · All|AI · 全状態',report:'评审与检查|Review & audit|レビュー',role:'角色能力|Abilities|能力',old:'兼容副本 v3.2|Compatibility v3.2|互換用 v3.2'};
+ desk70('保存与导出|Save & export|保存・出力',sel70('format','文件|File|種類',options,'edit')+note70('正式恢复请选完整备份。交接与编辑存档不含完整贴图资源。v3.2 将失去结构联动、动作和碰撞盒相对旋转等扩展。|Use full backup for recovery. Handoffs and editing omit images. v3.2 drops links, abilities and box rotation.|復元には完全バックアップ。編集・引き継ぎは画像なし。v3.2 は拡張を除外。')+bt70('go','下载 JSON|Download JSON|JSON 出力',true),()=>{
+ if(!plan)return;if(plan.warn.length&&!confirm(L('请核对警告与排除项，继续？|Review warnings and exclusions. Continue?|警告と除外項目を確認しましたか？')))return;
+ save(getRoomSlug()+'_R712_'+val70('format')+'.json',plan.doc);close70()
+ },()=>{plan=null;let k=val70('format'),r=prep70(k);plan=r;msg70((r.doc.schema||k)+' · '+Math.ceil(new Blob([JSON.stringify(r.doc,null,2)]).size/1024)+' KB'+(r.warn.length?'\n'+L('警告 / 排除项|Warnings / exclusions|警告・除外')+' '+r.warn.join(', '):''),!!r.warn.length)})
+};
+tools70.repair=()=>repair70(copy(complete51()),false,source51?.review);
+function repair70(doc,incoming,report){
+ try{
+ const original=copy(doc),tasks=[],num=(p,o,k,id,pos=true)=>{
+ tasks.push({path:p+'.'+k,id,numeric:true,pos,why:L('须填设计真值|Design value required|設計値を入力'),apply:v=>o[k]=v})
+ },positive=v=>Number.isFinite(v)&&v>0;
+ const rows=report?.rows||[],each=x=>Array.isArray(x)?x:[],root=doc.baseScene||doc.scene||doc;
+ function inspect(s,path,patch=false){
+ let items=patch?Object.values(s.items||{}):each(s.items),ids=new Set(items.map(a=>a?.id));
+ for(let [i,o] of items.entries())if(o&&(!patch||o.id)){
+ let p=path+'.items['+(patch?o.id:i)+']';
+ if(!positive(o.h)||(!incoming&&o.h===1&&rows.some(t=>t.level==='fix'&&t.path.endsWith('.h')&&t.message.startsWith(o.id+' ·'))))num(p,o,'h',o.id);
+ if(o.shape==='stairs'&&(o.w/Math.ceil(o.h/.18)<.28||o.d<.56))tasks.push({path:p,id:o.id,why:L('踏面短或宽度小，检查端部、净高与实走|Short tread or narrow flight. Check landings.|踏面・幅を確認')})
+ }
+ if(patch)return;
+ for(let [i,f] of each(s.floors).entries())if(f&&s.floors.length>1){
+ if(!Number.isFinite(f.baseZ))num(path+'.floors['+i+']',f,'baseZ',f.id,false);
+ if(!positive(f.height))num(path+'.floors['+i+']',f,'height',f.id)
+ }
+ for(let d of each(s.doors))if(d&&Array.isArray(d.ignoreIds))for(let id of new Set(d.ignoreIds)){
+ if(ids.has(id))continue;
+ let states=each(doc.states).filter(st=>st?.overrides?.items?.[id]?.id===id);
+ tasks.push({path:path+'.doors.'+d.id+'.ignoreIds → '+id,id:d.id,why:states.length?L('移到新增该物件的状态|Move to defining states|追加状態に移す')+' '+states.map(a=>a.id).join(' / '):L('移除失效引用，先排查拼写|Remove missing ID, verify spelling|参照削除、綴りを確認'),apply:()=>{
+ d.ignoreIds=d.ignoreIds.filter(x=>x!==id);
+ for(let t of states){
+ let ds=t.overrides.doors??={};if(ds[d.id]===null||ds[d.id]?.$remove)continue;
+ let a=ds[d.id]??={};a.ignoreIds=[...new Set([...(a.ignoreIds||d.ignoreIds.filter(x=>ids.has(x))),id])]
+ }
+ }})
+ }
+ }
+ inspect(root,doc.baseScene?'baseScene':'scene');
+ for(let st of each(doc.states))if(st){if(st.detachedBase)inspect(st.detachedBase,st.id+'.detachedBase');if(st.overrides)inspect(st.overrides,st.id+'.overrides',true)}
+ if(!incoming)for(let d of AUDIT_ENGINE.computeAudit().doors)if(!d.projectSidePass||d.status!=='green')tasks.push({path:d.id,id:d.id,why:d.info});
+ let affected=tasks.map(a=>({path:a.path,id:a.id,issue:a.why}));
+ function review(x){let r=new67({name:'review'});try{scan67(copy(x),r)}catch(e){issue67(r,'error','$',e.message)}return r.rows.filter(a=>['warn','error'].includes(a.level))}
+ let initial=review(doc);
+ desk70('工程修复中心|Repairs|修復センター',note70(incoming?'待导入副本。修改后须重新核对。|Incoming copy. Review again.|取込前のコピー。再確認が必要。':'当前工程副本。门侧项目线 ≥ 0.65 m。|Active copy. Door side ≥ 0.65 m.|現在のコピー。扉側 ≥ 0.65 m。')+row70(bt70('report','AI 报告|AI report|AI 報告'),bt70('batch','勾选引用修复|Select ID fixes|参照修正を選択'))+tasks.map((a,i)=>'<section><code>'+esc(a.path)+'</code> '+(a.id?esc(a.id):'')+note70(a.why)+(a.apply?'<label><input type="checkbox" id="pick70'+i+'">'+L('应用本项|Include|適用')+'</label>':'')+(a.numeric?fld70('fix'+i,'m',''):'')+(!incoming&&a.id?bt70('at'+i,'定位|Locate|位置'):'')+'</section>').join('')+initial.map(a=>note70(a.level+' · '+a.path+' · '+a.message)).join('')+(!initial.length&&!tasks.length?note70('此项扫描未发现问题。仍需实走验收。|No findings. Walk-test required.|検出なし。歩行確認が必要。'):'')+row70(bt70('preview','预检|Check|検証'),bt70('copy','下载副本|Copy|コピー'),bt70('apply','复核导入|Review import|再確認',true)),k=>{
+ if(k==='report')return save('repair_report.json',{issues:affected,checks:initial,importLog:rows});
+ if(k.startsWith('at')){let id=tasks[+k.slice(2)].id;req70(findEntityById(id),'请切换到对应状态|Switch state|状態を切替');choose([id]);focus65(id);return}
+ if(k==='batch'){tasks.forEach((a,i)=>{if(a.apply&&!a.numeric)$('pick70'+i).checked=true});return}
+ let n=0;
+ const restore=(dst,src)=>{for(let k of Object.keys(dst))if(!Object.hasOwn(src,k))delete dst[k];for(let k in src){if(src[k]&&typeof src[k]==='object'&&dst[k]&&typeof dst[k]==='object')restore(dst[k],src[k]);else dst[k]=copy(src[k])}if(Array.isArray(src))dst.length=src.length};
+ restore(doc,original);
+ tasks.forEach((a,i)=>{if(!$('pick70'+i)?.checked)return;let v=val70('fix'+i);if(a.numeric)req70(v.trim()&&Number.isFinite(+v)&&(!a.pos||+v>0),a.path);a.apply(+v);n++});
+ let draft=copy(doc);
+ if(n&&draft.states&&draft.baseScene&&draft.scene)delete draft.scene;
+ let issues=review(draft),errors=issues.filter(a=>a.level==='error'),status=L('已选|Selected|選択')+' '+n+' · '+L('阻断|Errors|エラー')+' '+errors.length+'\n'+issues.slice(0,4).map(a=>a.path+' · '+a.message).join('\n');
+ if(k==='preview'||errors.length)return msg70(status,!!errors.length);
+ if(k==='copy')return save('repaired_copy.json',draft);
+ close70();loadFile(new File([JSON.stringify(draft)],'repaired.json',{type:'application/json'}))
+ })
+ }catch(e){showToast(e.message)}
+}
+
+let lastHeading70=null;
+tools70.guide=()=>desk70('工作台速查|Quick start|使い方',[
+'观察|View|表示','左拖旋转，右拖平移，滚轮跟随指针。双击聚焦，Home 回到全景，Shift 拖动物件。|Drag to orbit, right drag to pan, scroll at pointer. Double click to focus, Home to frame. Shift-drag moves objects.|左ドラッグで回転、右で平行移動。ホイールで拡大。ダブルクリックで注視、Home で全体。Shift で移動。',
+'搭建|Build|構築','选中物件进行阵列、碰撞或连接编辑。墙体用门窗开洞，地坪用楼梯与坡道。智能编辑会改动共用属性，单独调整前请切换仅本态。|Select an item for arrays, collision or links. Select a wall to cut openings or ground for stairs. Smart edits affect shared fields. Choose Local for isolated changes.|物件選択で配列・衝突・接続。壁に開口、床に階段。共有属性を変えない場合は現在のみを選択。',
+'探索|Explore|探索','WASD 行走，V 切换视角，M 评审，E 交互，C 蹲，X 爬，Z 侧身，空格翻越。再按姿态键起身。查看菜单可设置角色能力。|WASD move · V view · M review · E link · C crouch · X crawl · Z squeeze · Space vault. Repeat to stand. Configure abilities in View.|WASD 移動 · V 視点 · M レビュー · E 接続 · C しゃがむ · X ほふく · Z 横歩き · Space 乗り越え。同じキーで立つ。表示から能力を設定。',
+'数据|Data|データ','导入前可进入工程修复中心。完整备份用于正式恢复，其他副本按用途导出。|Inspect and repair before import. Use Full backup for recovery.|読み込み前に点検。復元には完全バックアップを使用。'
+].map((s,i)=>i%2?note70(s):'<strong>'+esc(L(s))+'</strong>').join('')+bt70('export','保存与导出|Save & export|保存・出力',true),()=>tools70.export());
+
+
+return {mesh65,adopt65,player70:()=>({...P,pose70}),testRoute70:(a,b,v=[])=>query(undefined,()=>verify(a,b,v)),unmake70,focus65,overview6,peerRun6,tint6,hidden6,states6:()=>graph6,tr6,inspect6,used6,drawer6,overlay52,thumb55,get state54(){return {world:APP.worldState,player:{...P},nodes:nodes.map(n=>n.id),paused:paused54,conflict:!!conflict54,log:events54.slice(),mode:mode54,arm,fade:fade54,lights:light54(),torch:torch54}},get performance54(){return motion52||live},light54,get flash54(){return torch54&&live},get mode54(){return live?'light':mode54},get compare53(){return compare53&&!live},sync53,get highlight53(){return highlight53&&!live},differences53,ray32,get handles(){return handles52},save51,report51,stand51,selectUI,graph,drawTools,dragSnap,uvs,rowTools,diagnose,audit32,allocate,cleanup,confirmRemove,patchCheck,mark,skinLoad,record,safeDelete,precheck,init,bind,partUI,matKeys,tab,refresh,check,reset,snapshot,restore,get active(){return live},get physical(){return physical},camera,actor,overlay};})();
 </script>
 </body>
 </html>
