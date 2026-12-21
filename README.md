@@ -140,7 +140,7 @@ R7.1.2 replaces the previous R6.8 universal base. The repository keeps a single 
 Lock the whitebox before the skin. Do not rewrite the HTML for one scene. Do not generate images or video unless the lead creator has given explicit written confirmation.
 
 1. Align the scene goal, zones, and connections in a one-page brief.
-2. Open `index.html` and import or create the layout. Adjust floors, walls, doorways, and states.
+2. Open `index.html` and import or create the layout. Adjust floors, walls, doorways, and states. Specify positive heights for new objects, and set `baseZ` / `height` for multi-floor layouts.
 3. Check doorways against the 0.65 m pass line, then walk the route. A yellow mark (0.60–0.65 m) is not a pass.
 4. Build textures only after the structure is locked.
 5. Lock the scene with **Save → Backup with textures**. The download name ends in `_R712_backup.json`, and the schema is still `scene_backup/v1`. Formal restore uses the full backup. An optional all-states AI handoff package is not a substitute. The default edit file is **Save → Edit file · v4.0**, schema `universal_room_workbench_project/v4.0`.
