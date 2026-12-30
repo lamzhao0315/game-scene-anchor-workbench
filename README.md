@@ -3,7 +3,7 @@
 
 [![Pure Offline](https://img.shields.io/badge/Offline-Single%20HTML%20File-2f483e)](./index.html)
 [![Zero Dependencies](https://img.shields.io/badge/Dependencies-Zero%20CDN%20%7C%20WebGL%201.0-4e6e61)](#quick-start)
-[![License: MIT](https://img.shields.io/badge/License-MIT-9a7b4f.svg)](./LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-9a7b4f.svg)](./LICENSE)
 
 **[简体中文](#简体中文) | [English](#english)**
 
@@ -73,7 +73,7 @@ R7.1.2 接替原来的 R6.8 通用底座。仓库里只保留这一份工作台 
 | `examples/example_room_gallery_courtyard_r7_1_2.json` | 通用示例场景（室内有顶的展馆、露天庭院、可展开的两个状态；外壳仍是 `v3.2`） |
 | `examples/example_theme_warm_sandstone.json` | 画风卡带示例 |
 | `examples/example_recipe_kiosk.json` | 微型组件配方示例 |
-| `LICENSE` | MIT 开源协议 |
+| `LICENSE` | MITNC-1.0（MIT + NO CLAUDE，Source-Available，排除 Anthropic PBC 及 Claude 相关产品与管线，其他所有人仍可免费商用与修改） |
 
 ---
 
@@ -158,7 +158,7 @@ States, inheritance, and JSON fields are documented in `docs/workbench_r7_1_2_un
 | `examples/example_room_gallery_courtyard_r7_1_2.json` | Generic example scene (roofed indoor hall, open courtyard, two expandable states; shell remains `v3.2`) |
 | `examples/example_theme_warm_sandstone.json` | Theme-cartridge sample |
 | `examples/example_recipe_kiosk.json` | Micro-component recipe sample |
-| `LICENSE` | MIT License |
+| `LICENSE` | MITNC-1.0 (MIT + NO CLAUDE; Source-Available; excludes Anthropic PBC and Claude-related products and pipelines; everyone else may still freely use, modify, and commercially use the work) |
 
 ---
 
@@ -184,5 +184,5 @@ This workbench is the spatial base for the open-source multi-AI game workflow **
 
 ### License
 
-Released under the [MIT License](./LICENSE).  
+Released under [MITNC-1.0 (MIT + NO CLAUDE)](./LICENSE): Source-Available. Anthropic PBC and Claude-related products and pipelines are excluded; everyone else may still freely use, modify, and commercially use the work.  
 Copyright (c) 2026 **lamzhao0315 (烧肉)**.
